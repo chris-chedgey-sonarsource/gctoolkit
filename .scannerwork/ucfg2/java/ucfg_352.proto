@@ -1,0 +1,21 @@
+
+^com.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummary#isEmpty()Zs
+iIT/src/main/java/com/microsoft/gctoolkit/integration/aggregation/HeapOccupancyAfterCollectionSummary.java ("1*Ò
+1 (°
+­
+ (
+%0java.util.Map"__id*…
+
+__unknown_file (i*gU
+Scom.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummary"
+aggregationssq
+ (%
+%1boolean"java.util.Map#isEmpty()Z*1
+
+__unknown_file (
+
+%0java.util.Map2	isEmpty()"
+ (&
+
+%1booleanBWU
+Scom.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummaryHX

@@ -1,0 +1,170 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219876*java2.BÕ
+V
+QIT/src/main/java/com/microsoft/gctoolkit/integration/shared/OneRuntimeReport.java2
+	
+type3
+	
+MAIN4
+
+package6
+/
+*com.microsoft.gctoolkit.integration.shared7
+@
+;com.microsoft.gctoolkit.integration.shared.OneRuntimeReport9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(19:2)14
+
+simple-name15
+
+OneRuntimeReport16
+/
+)Recovered#typeBindingLSharedAggregation;018
+
+unknown19
+
+extends20
+
+Collates22
+
+annotated by23
+&
+ Recovered#typeBindingLCollates;025
+
+
+uses26
+2
+,Recovered#typeBindingLOneRuntimeAggregator;028
+O
+Icom.microsoft.gctoolkit.integration.shared.OneRuntimeReport#hasWarning()Z30
+
+method31
+
+(9:5)-(12:6)32
+
+
+hasWarning33
+
+java.lang.Override34
+L
+Fcom.microsoft.gctoolkit.integration.shared.OneRuntimeReport#isEmpty()Z37
+
+(14:5)-(17:6)38
+
+isEmpty39J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÛ
+
+21
+212219
+
+35
+353419
+U
+36O
+363731 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+38
+
+
+15
+39R
+
+34
+U
+29O
+293031 *
+1
+ 
+(28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+33R
+
+34
+
+17
+171819
+
+24
+242519
+
+27
+272819
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16rî
+
+81720*
+1' (8
+
+82123*
+1 (&
+
+82426*
+1 (
+
+
+82726*
+1 (
+
+81726*
+1' (8
+
+293523*
+1	 	(
+
+293526*
+1	 	(
+
+363523*
+1 (
+
+363526*
+1 (

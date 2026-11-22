@@ -1,0 +1,134 @@
+
+rcom.microsoft.gctoolkit.parser.GCLogTrace#getMetaspaceSummary(I)Lcom/microsoft/gctoolkit/event/jvm/PermGenSummary;O
+Cparser/src/main/java/com/microsoft/gctoolkit/parser/GCLogTrace.java¯ ¯(-"8*W
+4
+´ ´(;"F
+
+´ ´(;8
+6
+%50com.microsoft.gctoolkit.event.jvm.PermGenSummary*’
+5
+³ ³(-L
+J
+
+³ ³(-
+sizelong"__id*(
+
+__unknown_file (
+
+
+%4longxv
+
+´ ´(%6
+%50com.microsoft.gctoolkit.event.jvm.PermGenSummary"0com.microsoft.gctoolkit.event.jvm.PermGenSummary±
+®
+
+´ ´(:
+%6"=com.microsoft.gctoolkit.event.jvm.PermGenSummary#<init>(JJJ)V*T
+
+__unknown_file (8
+6
+%50com.microsoft.gctoolkit.event.jvm.PermGenSummary*,
+
+__unknown_file (
+
+beforelong*+
+
+__unknown_file (
+
+afterlong**
+
+__unknown_file (
+
+sizelong*
+4*¬
+6
+² ²(.M
+K
+
+² ²(.
+afterlong"__id*(
+
+__unknown_file (
+
+
+%2longn
+l
+
+³! ³(+	
+%3int"__calculate*
+
+³( ³()
++*
+
+³! ³('
+
+offsetint*
+
+³* ³(+2ÔÑ
+
+³ ³(,
+
+%4long"6com.microsoft.gctoolkit.parser.GCLogTrace#toKBytes(I)J*I
+
+__unknown_file (-+
+)com.microsoft.gctoolkit.parser.GCLogTrace*'
+
+__unknown_file (
+	
+%3int2toKBytes(I)*
+5*­
+7
+± ±(+N
+L
+
+± ±(+
+beforelong"__id*(
+
+__unknown_file (
+
+
+%0longn
+l
+
+²" ²(,	
+%1int"__calculate*
+
+²) ²(*
++*
+
+²" ²((
+
+offsetint*
+
+²+ ²(,2ÔÑ
+
+² ²(-
+
+%2long"6com.microsoft.gctoolkit.parser.GCLogTrace#toKBytes(I)J*I
+
+__unknown_file (-+
+)com.microsoft.gctoolkit.parser.GCLogTrace*'
+
+__unknown_file (
+	
+%1int2toKBytes(I)*
+6*ñ
+8
+± ±("ØÕ
+
+± ±(*
+
+%0long"6com.microsoft.gctoolkit.parser.GCLogTrace#toKBytes(I)J*I
+
+__unknown_file (-+
+)com.microsoft.gctoolkit.parser.GCLogTrace*+
+
+__unknown_file (
+
+offsetint2toKBytes(I)*
+7:
+
+¯. ¯(8
+offsetintB-+
+)com.microsoft.gctoolkit.parser.GCLogTraceH

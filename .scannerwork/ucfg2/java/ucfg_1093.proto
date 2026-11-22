@@ -1,0 +1,59 @@
+
+ocom.microsoft.gctoolkit.parser.GCParseRule#parse(Ljava/lang/String;)Lcom/microsoft/gctoolkit/parser/GCLogTrace;N
+Dparser/src/main/java/com/microsoft/gctoolkit/parser/GCParseRule.java ("3*«
+2!" !()hf
+! !(!/
+%3)com.microsoft.gctoolkit.parser.GCLogTrace")com.microsoft.gctoolkit.parser.GCLogTraceò
+ï
+! !(*
+%4"Lcom.microsoft.gctoolkit.parser.GCLogTrace#<init>(Ljava/util/regex/Matcher;)V*M
+
+__unknown_file (1
+/
+%3)com.microsoft.gctoolkit.parser.GCLogTrace*@
+
+__unknown_file ($
+"
+matcherjava.util.regex.Matcher"=
+! !(+1
+/
+%3)com.microsoft.gctoolkit.parser.GCLogTrace*Æ
+3 (!‹
+ˆ
+ (!
+%0java.util.regex.Pattern"__id*W
+
+__unknown_file (;*9,
+*com.microsoft.gctoolkit.parser.GCParseRule"	
+pattern™–
+ (0
+%1java.util.regex.Matcher"Rjava.util.regex.Pattern#matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;*;
+
+__unknown_file (
+
+%0java.util.regex.Pattern*7
+
+__unknown_file (
+
+tracejava.lang.String2!matcher(Ljava/lang/CharSequence;)s
+q
+ (1"
+matcherjava.util.regex.Matcher"__id*;
+
+__unknown_file (
+
+%1java.util.regex.Matcher‡„
+   (
+%2boolean"java.util.regex.Matcher#find()Z*@
+
+__unknown_file ($
+"
+matcherjava.util.regex.Matcher2find()*
+1
+2*!
+1# #("
+# #(
+"":%
+ ((
+tracejava.lang.StringB.,
+*com.microsoft.gctoolkit.parser.GCParseRuleH

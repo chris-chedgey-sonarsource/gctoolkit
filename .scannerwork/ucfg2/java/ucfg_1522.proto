@@ -1,0 +1,73 @@
+
+xcom.microsoft.gctoolkit.parser.ZGCParserTest#checkMemorySummary(Lcom/microsoft/gctoolkit/event/zgc/ZGCMemorySummary;JJ)ZR
+Fparser/src/test/java/com/microsoft/gctoolkit/parser/ZGCParserTest.javaª ª(&"3*ğ
+2
+«@ «(GÖÓ
+
+«@ «([
+
+%2long"Gcom.microsoft.gctoolkit.event.zgc.ZGCMemorySummary#getOccupancyAfter()J*[
+
+__unknown_file (?
+=
+summary2com.microsoft.gctoolkit.event.zgc.ZGCMemorySummary2getOccupancyAfter()
+}
+
+«@ «(j
+%3boolean"	__compare*
+
+«\ «(^
+==*
+
+«@ «([
+
+
+%2long*#
+
+«_ «(j
+
+relocateEndlong*
+1*ş
+3
+« «(ØÕ
+
+« «(+
+
+%0long"Hcom.microsoft.gctoolkit.event.zgc.ZGCMemorySummary#getOccupancyBefore()J*[
+
+__unknown_file (?
+=
+summary2com.microsoft.gctoolkit.event.zgc.ZGCMemorySummary2getOccupancyBefore()
+
+
+« «(<
+%1boolean"	__compare*
+
+«, «(.
+==*
+
+« «(+
+
+
+%0long*%
+
+«/ «(<
+
+relocateStartlong*
+1
+2*%
+1
+« «(k"
+
+« «(k
+"":K
+
+ª' ª(@=
+summary2com.microsoft.gctoolkit.event.zgc.ZGCMemorySummary:#
+
+ªA ª(T
+relocateStartlong:!
+
+ªU ª(e
+relocateEndlongB0.
+,com.microsoft.gctoolkit.parser.ZGCParserTestX

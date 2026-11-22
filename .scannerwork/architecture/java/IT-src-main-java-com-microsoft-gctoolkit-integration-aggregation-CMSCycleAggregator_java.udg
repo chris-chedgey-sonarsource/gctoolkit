@@ -1,0 +1,401 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218185*java2.B…
+]
+XIT/src/main/java/com/microsoft/gctoolkit/integration/aggregation/CMSCycleAggregator.java2
+	
+type3
+	
+MAIN4
+
+package6
+4
+/com.microsoft.gctoolkit.integration.aggregation7
+G
+Bcom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregator9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(11:1)-(38:2)14
+
+simple-name15
+
+CMSCycleAggregator16
+3
+-com.microsoft.gctoolkit.aggregator.Aggregates17
+(
+"Recovered#typeBindingLAggregator;019
+
+unknown20
+
+extends21
+
+annotated by23
+
+
+uses24
+4
+.com.microsoft.gctoolkit.aggregator.EventSource26
+A
+;com.microsoft.gctoolkit.aggregator.EventSource.GENERATIONAL28
+
+
+references29
+1
++Recovered#typeBindingLCMSCycleAggregation;031
+X
+Rcom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregator.lastInitialMark33
+
+field34
+
+private35
+
+(14:5)-(14:48)36
+
+lastInitialMark37
+
+InitialMark39
+
+is type40
+S
+Mcom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregator.lastRemark42
+
+(15:5)-(15:41)43
+
+
+lastRemark44
+:
+4com.microsoft.gctoolkit.event.generational.CMSRemark46
+g
+acom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregator#<init>(LCMSCycleAggregation;)V48
+
+method49
+
+(16:5)-(21:6)50
+
+	has param51
+
+calls52
+)
+#Recovered#typeBindingLInitialMark;054
+0
+*Recovered#typeBindingLCMSConcurrentEvent;056
+^
+Xcom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregator#count(LInitialMark;)V58
+
+(23:5)-(27:6)59
+
+count60
+à
+Åcom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregator#count(Lcom/microsoft/gctoolkit/event/generational/CMSRemark;)V62
+
+(29:5)-(33:6)63
+
+java.lang.Object65
+2
+,java.lang.Object#equals(Ljava/lang/Object;)Z67
+e
+_com.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregator#count(LCMSConcurrentEvent;)V69
+
+(35:5)-(37:6)70J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768já
+
+27
+272820
+M
+47G
+474849 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+50
+
+
+15
+16
+M
+32G
+323334 *
+1 ((28:5B$
+
+
+11
+35
+
+
+13
+36
+
+
+15
+37
+
+66
+666749
+M
+41G
+414234 *
+1 (!28:5B$
+
+
+11
+35
+
+
+13
+43
+
+
+15
+44
+O
+8J
+8910 *
+1 ( :5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16R
+
+17
+M
+57G
+575849 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+59
+
+
+15
+60
+M
+68G
+686949 *
+1# #(28:5B$
+
+
+11
+12
+
+
+13
+70
+
+
+15
+60
+
+53
+535420
+
+18
+181920
+
+22
+221720
+
+30
+303120
+
+64
+646520
+
+38
+383920
+
+55
+555620
+M
+61G
+616249 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+63
+
+
+15
+60
+
+45
+454620
+
+25
+252620rÀ	
+
+81821*
+1) (H
+
+82223*
+1 ((
+
+82224*
+1 (
+
+82524*
+1 (
+
+82524*
+1 (&
+
+82729*
+1 (&
+
+81824*
+1) (3
+
+83024*
+14 (G
+
+323840*
+1 (
+
+323824*
+1 (
+
+323824*
+1 ((
+
+414540*
+1 (
+
+414524*
+1 (
+
+414524*
+1 (!
+
+473051*
+1 (2
+
+47852*
+1 (
+
+473040*
+13 (:
+
+473024*
+1 (2
+
+475324*
+1 (
+
+47824*
+1% ()
+
+47829*
+1% ()
+
+474524*
+1 (
+
+47824*
+1# ('
+
+47829*
+1# ('
+
+475524*
+1 ($
+
+47824*
+1, (0
+
+47829*
+1, (0
+
+575351*
+1 ("
+
+575340*
+1# ((
+
+575324*
+1 ("
+
+573824*
+1 (*
+
+573229*
+1 (*
+
+573824*
+1	 (
+
+573229*
+1	 (
+
+614551*
+1 ( 
+
+614540*
+1! (&
+
+614524*
+1 ( 
+
+616429*
+1 (
+
+616652*
+1 (
+
+614524*
+1 (%
+
+614129*
+1 (%
+
+614524*
+1	 (
+
+614129*
+1	 (
+
+685551*
+1# #()
+
+685540*
+1#* #(/
+
+685524*
+1# #()

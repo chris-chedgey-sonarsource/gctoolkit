@@ -1,0 +1,13 @@
+
+Hcom.microsoft.gctoolkit.event.jvm.Safepoint#toString()Ljava/lang/String;L
+Bapi/src/main/java/com/microsoft/gctoolkit/event/jvm/Safepoint.javaZ Z("1*Š
+1[ [(ÔÑ
+[ [($
+%0java.lang.String"Ncom.microsoft.gctoolkit.event.jvm.Safepoint#getVmOperation()Ljava/lang/String;*K
+
+__unknown_file (/-
++com.microsoft.gctoolkit.event.jvm.Safepoint2getVmOperation()"$
+[ [(%
+
+%0java.lang.StringB/-
++com.microsoft.gctoolkit.event.jvm.SafepointH

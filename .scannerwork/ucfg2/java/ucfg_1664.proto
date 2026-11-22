@@ -1,0 +1,14 @@
+
+Pcom.microsoft.gctoolkit.parser.io.SafepointLogFile#endOfData()Ljava/lang/String;V
+Lparser/src/main/java/com/microsoft/gctoolkit/parser/io/SafepointLogFile.java( (("1*•
+1) )(`
+^
+) )(-
+%0java.lang.String"__id*4
+
+__unknown_file (
+END_OF_DATA_SENTINEL"$
+) )(.
+
+%0java.lang.StringB64
+2com.microsoft.gctoolkit.parser.io.SafepointLogFileH

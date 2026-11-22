@@ -1,0 +1,168 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571216990*java2.BÅ
+\
+Wapi/src/main/java/com/microsoft/gctoolkit/event/generational/ConcurrentModeFailure.java2
+	
+type3
+	
+MAIN4
+
+package6
+/
+*com.microsoft.gctoolkit.event.generational7
+E
+@com.microsoft.gctoolkit.event.generational.ConcurrentModeFailure9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(9:1)-(14:2)14
+
+simple-name15
+
+ConcurrentModeFailure16
+$
+Recovered#typeBindingLFullGC;018
+
+unknown19
+
+extends20
+9
+3com.microsoft.gctoolkit.event.generational.CMSPhase22
+
+
+implements23
+
+
+uses24
+i
+ccom.microsoft.gctoolkit.event.generational.ConcurrentModeFailure#<init>(LDateTimeStamp;LGCCause;D)V26
+
+method27
+
+(11:5)-(13:6)28
++
+%Recovered#typeBindingLDateTimeStamp;030
+
+	has param31
+%
+Recovered#typeBindingLGCCause;033
+
+calls34
+
+is type35
+:
+4com.microsoft.gctoolkit.event.GarbageCollectionTypes37
+P
+Jcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentModeFailure39
+
+
+references40J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j
+M
+25G
+252627 *
+1 (!28:5B$
+
+
+11
+12
+
+
+13
+28
+
+
+15
+16
+
+17
+171819
+
+32
+323319
+
+36
+363719
+
+21
+212219
+
+38
+383919
+
+29
+293019
+G
+8B
+8910 *
+1	 	(#:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16rõ
+
+81720*
+1	, 	(2
+
+82123*
+1	> 	(F
+
+81724*
+1	, 	(2
+
+82124*
+1	> 	(F
+
+252931*
+1" (/
+
+253231*
+1; (B
+
+25834*
+1 (!
+
+252935*
+10 (9
+
+252924*
+1" (/
+
+253235*
+1C (H
+
+253224*
+1; (B
+
+253624*
+1 (0
+
+253624*
+11 (F
+
+253840*
+11 (F

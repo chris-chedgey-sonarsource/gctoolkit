@@ -1,0 +1,62 @@
+
+<com.microsoft.gctoolkit.time.DateTimeStamp#toMilliseconds()DM
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.java­ ­( "3*ë
+2
+¯ ¯("»¸
+
+¯ ¯($
+%2double"=com.microsoft.gctoolkit.time.DateTimeStamp#toEpochInMillis()D*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2toEpochInMillis()"
+
+¯ ¯(%
+
+%2double*«
+3
+® ®(¶³
+
+® ®(
+%0boolean":com.microsoft.gctoolkit.time.DateTimeStamp#hasTimeStamp()Z*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2hasTimeStamp()Q
+O
+
+® ®(
+%1boolean"__not*+
+
+__unknown_file (
+
+%0boolean*
+1
+2* 
+1
+° °(}
+{
+
+° °(
+%3double"__id*Y
+
+__unknown_file (=*;,
+*com.microsoft.gctoolkit.time.DateTimeStamp"
+	timeStampr
+p
+
+° °("
+%4double"__calculate*
+
+° °(
+**
+
+° °(
+
+%3double*
+
+° °("
+"""
+
+° °(#
+
+%4doubleB.,
+*com.microsoft.gctoolkit.time.DateTimeStampHX

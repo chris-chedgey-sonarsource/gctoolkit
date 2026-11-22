@@ -1,0 +1,492 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220111*java2.Bö
+F
+Aapi/src/main/java/com/microsoft/gctoolkit/event/zgc/ZGCPhase.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.zgc7
+/
+*com.microsoft.gctoolkit.event.zgc.ZGCPhase9
+
+
+enum10
+
+access11
+
+public12
+
+
+full-range13
+
+(6:1)-(28:2)14
+
+simple-name15
+
+ZGCPhase16
+f
+`com.microsoft.gctoolkit.event.zgc.ZGCPhase#values()[Lcom/microsoft/gctoolkit/event/zgc/ZGCPhase;18
+
+method19
+
+values20
+x
+rcom.microsoft.gctoolkit.event.zgc.ZGCPhase#valueOf(Ljava/lang/String;)Lcom/microsoft/gctoolkit/event/zgc/ZGCPhase;22
+
+valueOf23
+5
+/com.microsoft.gctoolkit.event.zgc.ZGCPhase.FULL25
+
+field26
+
+(7:5)-(7:16)27
+
+
+FULL28
+
+calls29
+<
+6com.microsoft.gctoolkit.event.zgc.ZGCPhase.MAJOR_YOUNG31
+
+(8:5)-(8:22)32
+
+MAJOR_YOUNG33
+:
+4com.microsoft.gctoolkit.event.zgc.ZGCPhase.MAJOR_OLD35
+
+(9:5)-(9:20)36
+
+	MAJOR_OLD37
+<
+6com.microsoft.gctoolkit.event.zgc.ZGCPhase.MINOR_YOUNG39
+
+(10:5)-(10:22)40
+
+MINOR_YOUNG41
+6
+0com.microsoft.gctoolkit.event.zgc.ZGCPhase.phase43
+
+private44
+
+(12:5)-(12:32)45
+
+phase46
+
+java.lang.String48
+
+unknown49
+
+is type50
+
+
+uses51
+_
+Ycom.microsoft.gctoolkit.event.zgc.ZGCPhase#<init>(Ljava/lang/String;ILjava/lang/String;)V53
+
+(14:5)-(16:6)54
+
+	has param55
+
+
+references56
+M
+Gcom.microsoft.gctoolkit.event.zgc.ZGCPhase#getPhase()Ljava/lang/String;58
+
+(18:5)-(20:6)59
+
+getPhase60
+
+returns61
+t
+ncom.microsoft.gctoolkit.event.zgc.ZGCPhase#get(Ljava/lang/String;)Lcom/microsoft/gctoolkit/event/zgc/ZGCPhase;63
+
+(22:5)-(27:6)64
+	
+get65
+
+java.util.Optional67
+E
+?java.util.Optional#orElse(Ljava/lang/Object;)Ljava/lang/Object;69
+
+java.util.stream.Stream71
+=
+7java.util.stream.Stream#findFirst()Ljava/util/Optional;73
+]
+Wjava.util.stream.Stream#filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;75
+
+java.util.Arrays77
+K
+Ejava.util.Arrays#stream([Ljava/lang/Object;)Ljava/util/stream/Stream;79
+
+java.lang.Class81
+;
+5java.lang.Class#getEnumConstants()[Ljava/lang/Object;83
+
+java.util.Objects85
+E
+?java.util.Objects#equals(Ljava/lang/Object;Ljava/lang/Object;)Z87J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j‡
+
+76
+767749
+A
+21;
+212219 *
+1 (28:5B
+
+
+13
+14
+
+
+15
+23
+A
+34;
+343526 *
+1	 	(28:5B
+
+
+13
+36
+
+
+15
+37
+A
+17;
+171819 *
+1 (28:5B
+
+
+13
+14
+
+
+15
+20
+A
+38;
+383926 *
+1
+ 
+(28:5B
+
+
+13
+40
+
+
+15
+41
+A
+30;
+303126 *
+1 (28:5B
+
+
+13
+32
+
+
+15
+33
+M
+42G
+424326 *
+1 (28:5B$
+
+
+11
+44
+
+
+13
+45
+
+
+15
+46
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+52G
+525319 *
+1 (28:5B$
+
+
+11
+44
+
+
+13
+54
+
+
+15
+16
+
+72
+727319
+
+84
+848549
+
+70
+707149
+M
+57G
+575819 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+59
+
+
+15
+60
+M
+62G
+626319 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+64
+
+
+15
+65
+
+68
+686919
+
+78
+787919
+
+66
+666749
+
+74
+747519
+
+86
+868719
+
+80
+808149
+
+47
+474849
+
+82
+828319
+A
+24;
+242526 *
+1 (	28:5B
+
+
+13
+27
+
+
+15
+28rê
+
+
+24829*
+1 (	
+
+24829*
+1 (	
+
+30829*
+1 (
+
+30829*
+1 (
+
+34829*
+1	 	(
+
+34829*
+1	 	(
+
+38829*
+1
+ 
+(
+
+38829*
+1
+ 
+(
+
+424750*
+1 (
+
+424751*
+1 (
+
+424751*
+1 (
+
+524755*
+1 (
+
+52829*
+1 (
+
+524750*
+1 (
+
+524751*
+1 (
+
+52851*
+1	 (
+
+52856*
+1	 (
+
+524751*
+1 (
+
+524256*
+1 (
+
+574761*
+1 (
+
+574751*
+1 (
+
+574751*
+1 (
+
+574256*
+1 (
+
+62861*
+1 (
+
+624755*
+1  (&
+
+62851*
+1 (
+
+624750*
+1' (,
+
+624751*
+1  (&
+
+62861*
+1 (
+
+626656*
+1 (
+
+626829*
+1 (
+
+626661*
+1 (
+
+627056*
+1 (
+
+627229*
+1 (
+
+627061*
+1 (
+
+627056*
+1 (
+
+627429*
+1 (
+
+627061*
+1 (
+
+627656*
+1 (
+
+627829*
+1 (
+
+627651*
+1 (
+
+62861*
+1 (=
+
+628056*
+1 (=
+
+628229*
+1- (=
+
+62851*
+1 (&
+
+62850*
+1 (
+
+628456*
+1" (0
+
+628629*
+1* (0
+
+628451*
+1" ()
+
+624761*
+11 (?
+
+62856*
+11 (?
+
+625729*
+17 (?

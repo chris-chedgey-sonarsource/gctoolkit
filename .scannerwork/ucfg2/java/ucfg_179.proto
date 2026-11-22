@@ -1,0 +1,15 @@
+
+Kcom.microsoft.gctoolkit.event.jvm.SurvivorRecord#getMaxTenuringThreshold()IQ
+Gapi/src/main/java/com/microsoft/gctoolkit/event/jvm/SurvivorRecord.java5 5(&"1*³
+16 6(Š
+‡
+6 6((	
+%0int"__id*j
+
+__unknown_file (N*L2
+0com.microsoft.gctoolkit.event.jvm.SurvivorRecord"
+maxTenuringThreshold"
+6 6()
+	
+%0intB42
+0com.microsoft.gctoolkit.event.jvm.SurvivorRecordHX

@@ -1,0 +1,624 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219935*java2.BÃ
+L
+Gparser/src/main/java/com/microsoft/gctoolkit/parser/SharedPatterns.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.microsoft.gctoolkit.parser7
+2
+-com.microsoft.gctoolkit.parser.SharedPatterns9
+
+	interface10
+
+access11
+
+public12
+
+
+full-range13
+
+(10:1)-(36:2)14
+
+simple-name15
+
+SharedPatterns16
+.
+(Recovered#typeBindingLPreUnifiedTokens;018
+
+unknown19
+
+
+implements20
+
+
+uses21
+B
+<com.microsoft.gctoolkit.parser.SharedPatterns.WEAK_REF_BLOCK23
+
+field24
+
+(12:5)-(12:95)25
+
+WEAK_REF_BLOCK26
+
+java.lang.String28
+
+is type29
+I
+Ccom.microsoft.gctoolkit.parser.SharedPatterns.CLASS_UNLOADING_BLOCK31
+
+(13:5)-(13:97)32
+
+CLASS_UNLOADING_BLOCK33
+L
+Fcom.microsoft.gctoolkit.parser.SharedPatterns.STRING_TABLE_SCRUB_BLOCK35
+
+(14:5)-(14:103)36
+
+STRING_TABLE_SCRUB_BLOCK37
+L
+Fcom.microsoft.gctoolkit.parser.SharedPatterns.SYMBOL_TABLE_SCRUB_BLOCK39
+
+(15:5)-(15:103)40
+
+SYMBOL_TABLE_SCRUB_BLOCK41
+Q
+Kcom.microsoft.gctoolkit.parser.SharedPatterns.STRING_AND_SYMBOL_SCRUB_BLOCK43
+
+(16:5)-(16:118)44
+#
+STRING_AND_SYMBOL_SCRUB_BLOCK45
+M
+Gcom.microsoft.gctoolkit.parser.SharedPatterns.OCCUPANCY_CONFIGURED_RULE47
+
+(18:5)-(18:112)48
+
+OCCUPANCY_CONFIGURED_RULE49
+
+GCParseRule51
+G
+Acom.microsoft.gctoolkit.parser.SharedPatterns.MEMORY_SUMMARY_RULE53
+
+(19:5)-(19:103)54
+
+MEMORY_SUMMARY_RULE55
+V
+Pcom.microsoft.gctoolkit.parser.SharedPatterns.BEFORE_AFTER_CONFIGURED_PAUSE_RULE57
+
+(20:5)-(20:139)58
+(
+"BEFORE_AFTER_CONFIGURED_PAUSE_RULE59
+<
+6com.microsoft.gctoolkit.parser.SharedPatterns.WEAK_REF61
+
+(21:5)-(21:72)62
+
+WEAK_REF63
+
+
+references64
+C
+=com.microsoft.gctoolkit.parser.SharedPatterns.CLASS_UNLOADING66
+
+(22:5)-(22:93)67
+
+CLASS_UNLOADING68
+F
+@com.microsoft.gctoolkit.parser.SharedPatterns.STRING_TABLE_SCRUB70
+
+(23:5)-(23:102)71
+
+STRING_TABLE_SCRUB72
+F
+@com.microsoft.gctoolkit.parser.SharedPatterns.SYMBOL_TABLE_SCRUB74
+
+(24:5)-(24:102)75
+
+SYMBOL_TABLE_SCRUB76
+K
+Ecom.microsoft.gctoolkit.parser.SharedPatterns.STRING_AND_SYMBOL_SCRUB78
+
+(25:5)-(25:117)79
+
+STRING_AND_SYMBOL_SCRUB80
+D
+>com.microsoft.gctoolkit.parser.SharedPatterns.TENURING_DETAILS82
+
+(29:5)-(29:188)83
+
+TENURING_DETAILS84
+E
+?com.microsoft.gctoolkit.parser.SharedPatterns.PERM_SPACE_RECORD86
+
+(32:5)-(32:87)87
+
+PERM_SPACE_RECORD88
+E
+?com.microsoft.gctoolkit.parser.SharedPatterns.META_SPACE_RECORD90
+
+(35:5)-(35:87)91
+
+META_SPACE_RECORD92J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jı
+
+M
+77G
+777824 *
+1 ((28:5B$
+
+
+11
+12
+
+
+13
+79
+
+
+15
+80
+M
+34G
+343524 *
+1 ($28:5B$
+
+
+11
+12
+
+
+13
+36
+
+
+15
+37
+M
+56G
+565724 *
+1 (328:5B$
+
+
+11
+12
+
+
+13
+58
+
+
+15
+59
+M
+60G
+606124 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+62
+
+
+15
+63
+M
+73G
+737424 *
+1 (#28:5B$
+
+
+11
+12
+
+
+13
+75
+
+
+15
+76
+
+50
+505119
+M
+81G
+818224 *
+1 (!28:5B$
+
+
+11
+12
+
+
+13
+83
+
+
+15
+84
+M
+42G
+424324 *
+1 ()28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+45
+G
+8B
+8910 *
+1
+ 
+( :5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+52G
+525324 *
+1 ($28:5B$
+
+
+11
+12
+
+
+13
+54
+
+
+15
+55
+M
+30G
+303124 *
+1 (!28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+33
+M
+46G
+464724 *
+1 (*28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+49
+M
+85G
+858624 *
+1   ("28:5B$
+
+
+11
+12
+
+
+13
+87
+
+
+15
+88
+M
+22G
+222324 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+26
+M
+65G
+656624 *
+1 ( 28:5B$
+
+
+11
+12
+
+
+13
+67
+
+
+15
+68
+M
+38G
+383924 *
+1 ($28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+41
+
+17
+171819
+
+27
+272819
+M
+69G
+697024 *
+1 (#28:5B$
+
+
+11
+12
+
+
+13
+71
+
+
+15
+72
+M
+89G
+899024 *
+1# #("28:5B$
+
+
+11
+12
+
+
+13
+91
+
+
+15
+92r“
+
+81720*
+1
+) 
+(9
+
+81721*
+1
+) 
+(9
+
+222729*
+1 (
+
+222721*
+1 (
+
+222721*
+1 (
+
+302729*
+1 (
+
+302721*
+1 (
+
+302721*
+1 (!
+
+342729*
+1 (
+
+342721*
+1 (
+
+342721*
+1 ($
+
+382729*
+1 (
+
+382721*
+1 (
+
+382721*
+1 ($
+
+422729*
+1 (
+
+422721*
+1 (
+
+422721*
+1 ()
+
+465029*
+1 (
+
+465021*
+1 (
+
+465021*
+1 (*
+
+525029*
+1 (
+
+525021*
+1 (
+
+525021*
+1 ($
+
+565029*
+1 (
+
+565021*
+1 (
+
+565021*
+1 (3
+
+605029*
+1 (
+
+605021*
+1 (
+
+605021*
+1 (
+
+602721*
+18 (F
+
+602264*
+18 (F
+
+655029*
+1 (
+
+655021*
+1 (
+
+655021*
+1 ( 
+
+652721*
+1F ([
+
+653064*
+1F ([
+
+695029*
+1 (
+
+695021*
+1 (
+
+695021*
+1 (#
+
+692721*
+1L (d
+
+693464*
+1L (d
+
+735029*
+1 (
+
+735021*
+1 (
+
+735021*
+1 (#
+
+732721*
+1L (d
+
+733864*
+1L (d
+
+775029*
+1 (
+
+775021*
+1 (
+
+775021*
+1 ((
+
+772721*
+1V (s
+
+774264*
+1V (s
+
+815029*
+1 (
+
+815021*
+1 (
+
+815021*
+1 (!
+
+855029*
+1   (
+
+855021*
+1   (
+
+855021*
+1   ("
+
+895029*
+1# #(
+
+895021*
+1# #(
+
+895021*
+1# #("

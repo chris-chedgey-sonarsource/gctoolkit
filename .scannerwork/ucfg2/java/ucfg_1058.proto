@@ -1,0 +1,267 @@
+
+_com.microsoft.gctoolkit.time.DateTimeStamp#minus(Lcom/microsoft/gctoolkit/time/DateTimeStamp;)DM
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.java∑ ∑("7*µ
+2
+ª+ ª(6‹Ÿ
+
+ª+ ª(8
+%7java.time.ZonedDateTime"Qcom.microsoft.gctoolkit.time.DateTimeStamp#getDateTime()Ljava/time/ZonedDateTime;*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2getDateTime()†ù
+
+ª+ ª(H
+
+%8long"5java.time.chrono.ChronoZonedDateTime#toEpochSecond()J*;
+
+__unknown_file (
+
+%7java.time.ZonedDateTime2toEpochSecond()‹Ÿ
+
+ªU ª(b
+%9java.time.ZonedDateTime"Qcom.microsoft.gctoolkit.time.DateTimeStamp#getDateTime()Ljava/time/ZonedDateTime;*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2getDateTime()áÑ
+
+ªU ª(l
+
+%10int""java.time.ZonedDateTime#getNano()I*;
+
+__unknown_file (
+
+%9java.time.ZonedDateTime2	getNano()n
+l
+
+ªU ª(x
+
+%11int"__calculate*
+
+ªm ª(n
+/*
+
+ªU ª(l
+
+
+%10int*
+
+ªo ª(x2¿Ñ=s
+q
+ªK ª(Ñ
+%12double"__calculate*
+
+ª{ ª(|
+/*
+
+ªK ª(z
+
+
+%11int*
+ª} ª(Ñ
+""|
+z
+ª# ª(Ñ
+%13double"__calculate*
+
+ªI ª(J
++*
+
+ª# ª(H
+
+
+%8long*
+ªK ª(Ñ
+
+%12double[
+Y
+ª ª(Ö
+thisInSecondsdouble"__id*+
+
+__unknown_file (
+
+%13double‰·
+
+º, º(?
+%14java.time.ZonedDateTime"Qcom.microsoft.gctoolkit.time.DateTimeStamp#getDateTime()Ljava/time/ZonedDateTime;*Q
+
+__unknown_file (5
+3
+other*com.microsoft.gctoolkit.time.DateTimeStamp2getDateTime()¢ü
+
+º, º(O
+%15long"5java.time.chrono.ChronoZonedDateTime#toEpochSecond()J*<
+
+__unknown_file ( 
+
+%14java.time.ZonedDateTime2toEpochSecond()‰·
+
+º\ º(o
+%16java.time.ZonedDateTime"Qcom.microsoft.gctoolkit.time.DateTimeStamp#getDateTime()Ljava/time/ZonedDateTime;*Q
+
+__unknown_file (5
+3
+other*com.microsoft.gctoolkit.time.DateTimeStamp2getDateTime()àÖ
+
+º\ º(y
+
+%17int""java.time.ZonedDateTime#getNano()I*<
+
+__unknown_file ( 
+
+%16java.time.ZonedDateTime2	getNano()p
+n
+º\ º(Ö
+
+%18int"__calculate*
+
+ºz º({
+/*
+
+º\ º(y
+
+
+%17int*
+º| º(Ö2¿Ñ=w
+u
+ºR º(ë
+%19double"__calculate*
+ºà º(â
+/*
+ºR º(á
+
+
+%18int*
+ºä º(ë
+""}
+{
+º$ º(ë
+%20double"__calculate*
+
+ºP º(Q
++*
+
+º$ º(O
+
+%15long*
+ºR º(ë
+
+%19double\
+Z
+º º(í
+otherInSecondsdouble"__id*+
+
+__unknown_file (
+
+%20doubleì
+ê
+
+Ω Ω(1
+%21double"__calculate*
+
+Ω! Ω("
+-*'
+
+Ω Ω( 
+
+thisInSecondsdouble*(
+
+Ω# Ω(1
+
+otherInSecondsdouble"
+
+Ω Ω(2
+
+%21double*ﬂ
+3
+∫ ∫(#Ω∫
+
+∫ ∫(2
+%6boolean":com.microsoft.gctoolkit.time.DateTimeStamp#hasDateStamp()Z*Q
+
+__unknown_file (5
+3
+other*com.microsoft.gctoolkit.time.DateTimeStamp2hasDateStamp()*
+1
+2*ÿ
+4
+∫ ∫(∂≥
+
+∫ ∫(
+%5boolean":com.microsoft.gctoolkit.time.DateTimeStamp#hasDateStamp()Z*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2hasDateStamp()*
+1
+3*†
+5
+π π(µ≤
+
+π π(!
+%2double":com.microsoft.gctoolkit.time.DateTimeStamp#getTimeStamp()D*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2getTimeStamp()ºπ
+
+π$ π(8
+%3double":com.microsoft.gctoolkit.time.DateTimeStamp#getTimeStamp()D*Q
+
+__unknown_file (5
+3
+other*com.microsoft.gctoolkit.time.DateTimeStamp2getTimeStamp()z
+x
+
+π π(8
+%4double"__calculate*
+
+π" π(#
+-*
+
+π π(!
+
+%2double*
+
+π$ π(8
+
+%3double"
+
+π π(9
+
+%4double*ﬂ
+6
+∏ ∏(#Ω∫
+
+∏ ∏(2
+%1boolean":com.microsoft.gctoolkit.time.DateTimeStamp#hasTimeStamp()Z*Q
+
+__unknown_file (5
+3
+other*com.microsoft.gctoolkit.time.DateTimeStamp2hasTimeStamp()*
+4
+5*ÿ
+7
+∏ ∏(∂≥
+
+∏ ∏(
+%0boolean":com.microsoft.gctoolkit.time.DateTimeStamp#hasTimeStamp()Z*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2hasTimeStamp()*
+4
+6*w
+1
+ø ø(G
+E
+
+ø ø(
+%22double"__id*"
+
+__unknown_file (
+"""
+
+ø ø(
+
+%22double:A
+
+∑ ∑(+3
+other*com.microsoft.gctoolkit.time.DateTimeStampB.,
+*com.microsoft.gctoolkit.time.DateTimeStampHX

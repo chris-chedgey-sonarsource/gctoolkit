@@ -1,0 +1,193 @@
+
+Pcom.microsoft.gctoolkit.parser.G1GCForwardReference#toString()Ljava/lang/String;Y
+Mparser/src/main/java/com/microsoft/gctoolkit/parser/G1GCForwardReference.javaÓ Ó("7*°
+2Ôê Ô(ö¬ø
+Ôê Ô(ú
+%15"Ecom.microsoft.gctoolkit.parser.ForwardReference#getGCCause()LGCCause;*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.G1GCForwardReference2getGCCause()B
+@
+Ôê Ô(ß
+%12"__id*#
+
+__unknown_file (
+
+%14*
+1*n
+3Ôá Ô(çT
+R
+Ôá Ô(ç
+%12"__id*5
+
+__unknown_file (
+
+%13java.lang.String*
+1*Ù
+4
+Ô Ô(b\
+Z
+
+Ô Ô(b
+%8"__concat*
+
+Ô Ô(0
+
+%1*&
+
+Ô3 Ô(b
+
+%4java.lang.StringK
+I
+
+Ô Ô(j
+%9"__concat*
+
+Ô Ô(b
+
+%8*
+
+Ôe Ô(j
+ : ¿Ω
+
+Ôo Ô({
+%10"Ecom.microsoft.gctoolkit.parser.ForwardReference#getGCCause()LGCCause;*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.G1GCForwardReference2getGCCause()e
+c
+Ôo Ô(É
+%11"	__compare*
+
+Ô| Ô(~
+==*
+
+Ôo Ô({
+
+%10*
+Ô Ô(É
+""*
+2
+3*Ï
+5
+ÔP Ô(V≤
+Ø
+
+ÔP Ô(V:
+%74com.microsoft.gctoolkit.event.GarbageCollectionTypes"__id*_
+
+__unknown_file (C*A5
+3com.microsoft.gctoolkit.parser.G1GCForwardReference"
+gcType∫∑
+
+ÔP Ô(a
+%6java.lang.String"+java.lang.Enum#toString()Ljava/lang/String;*X
+
+__unknown_file (<
+:
+%74com.microsoft.gctoolkit.event.GarbageCollectionTypes2
+toString()b
+`
+
+ÔP Ô(a
+%4java.lang.String"__id*4
+
+__unknown_file (
+
+%6java.lang.String*
+4*z
+6
+ÔG Ô(Mb
+`
+
+ÔG Ô(M
+%4java.lang.String"__id*4
+
+__unknown_file (
+
+%5java.lang.String*
+4*ë
+7
+Ô Ô(…∆
+
+Ô Ô(
+%0"Mcom.microsoft.gctoolkit.parser.ForwardReference#getStartTime()LDateTimeStamp;*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.G1GCForwardReference2getStartTime()K
+I
+
+Ô Ô(0
+%1"__concat*
+
+Ô Ô((
+""*
+
+Ô+ Ô(0
+ : ≤
+Ø
+
+Ô5 Ô(;:
+%24com.microsoft.gctoolkit.event.GarbageCollectionTypes"__id*_
+
+__unknown_file (C*A5
+3com.microsoft.gctoolkit.parser.G1GCForwardReference"
+gcType°
+û
+
+Ô5 Ô(C
+%3boolean"	__compare*
+
+Ô< Ô(>
+==*J
+
+Ô5 Ô(;<
+:
+%24com.microsoft.gctoolkit.event.GarbageCollectionTypes*
+
+Ô? Ô(C
+""*
+5
+6*ü
+1Ô Ô(®f
+d
+Ô Ô(®
+%16"__calculate*
+
+Ôk Ô(l
++*
+
+Ô Ô(j
+
+%9*
+Ôm Ô(®
+
+%12Q
+O
+Ô Ô(∞
+%17"__concat*
+Ô Ô(®
+
+%16*
+Ô´ Ô(∞
+ : ƒ¡
+Ô≥ Ô(¿
+%18double">com.microsoft.gctoolkit.parser.ForwardReference#getDuration()D*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.G1GCForwardReference2getDuration()s
+q
+Ô Ô(¿
+%19"__calculate*
+Ô± Ô(≤
++*
+Ô Ô(∞
+
+%17*
+Ô≥ Ô(¿
+
+%18double"
+Ô Ô(¡
+
+%19B75
+3com.microsoft.gctoolkit.parser.G1GCForwardReferenceH

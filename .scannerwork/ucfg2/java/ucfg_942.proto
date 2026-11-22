@@ -1,0 +1,19 @@
+
+J__sonar_lambda_83$com.microsoft.gctoolkit.parser.UnifiedGenerationalParser
+__unknown_file ("1*¸
+1^
+Rparser/src/main/java/com/microsoft/gctoolkit/parser/UnifiedGenerationalParser.javaÔ Ô(+ÛØ
+^
+Rparser/src/main/java/com/microsoft/gctoolkit/parser/UnifiedGenerationalParser.javaÔ Ô(+
+%0"ƒcom.microsoft.gctoolkit.parser.UnifiedGenerationalParser#publish(Lcom/microsoft/gctoolkit/event/generational/GenerationalGCEvent;)V*H
+ (<:
+8com.microsoft.gctoolkit.parser.UnifiedGenerationalParser*U
+ (I
+G
+event>com.microsoft.gctoolkit.event.generational.GenerationalGCEvent2Ipublish(Lcom/microsoft/gctoolkit/event/generational/GenerationalGCEvent;)"u
+^
+Rparser/src/main/java/com/microsoft/gctoolkit/parser/UnifiedGenerationalParser.javaÔ Ô(+
+implicit return:S
+ (G
+event>com.microsoft.gctoolkit.event.generational.GenerationalGCEventB<:
+8com.microsoft.gctoolkit.parser.UnifiedGenerationalParser

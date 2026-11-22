@@ -1,0 +1,542 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220225*java2.Bþ
+J
+Eapi/src/main/java/com/microsoft/gctoolkit/jvm/JavaVirtualMachine.java2
+	
+type3
+	
+MAIN4
+
+package6
+ 
+com.microsoft.gctoolkit.jvm7
+3
+.com.microsoft.gctoolkit.jvm.JavaVirtualMachine9
+
+	interface10
+
+access11
+
+public12
+
+
+full-range13
+
+(21:1)-(127:2)14
+
+simple-name15
+
+JavaVirtualMachine16
+K
+Ecom.microsoft.gctoolkit.jvm.JavaVirtualMachine#accepts(LDataSource;)Z18
+
+method19
+
+(29:5)-(29:44)20
+
+accepts21
+(
+"Recovered#typeBindingLDataSource;023
+
+unknown24
+
+	has param25
+
+is type26
+
+
+uses27
+H
+Bcom.microsoft.gctoolkit.jvm.JavaVirtualMachine#isUnifiedLogging()Z29
+
+(36:5)-(36:32)30
+
+isUnifiedLogging31
+>
+8com.microsoft.gctoolkit.jvm.JavaVirtualMachine#isG1GC()Z33
+
+(42:5)-(42:22)34
+
+isG1GC35
+=
+7com.microsoft.gctoolkit.jvm.JavaVirtualMachine#isZGC()Z37
+
+(48:5)-(48:21)38
+
+isZGC39
+D
+>com.microsoft.gctoolkit.jvm.JavaVirtualMachine#isShenandoah()Z41
+
+(54:5)-(54:28)42
+
+isShenandoah43
+B
+<com.microsoft.gctoolkit.jvm.JavaVirtualMachine#isParallel()Z45
+
+(60:5)-(60:27)46
+
+
+isParallel47
+@
+:com.microsoft.gctoolkit.jvm.JavaVirtualMachine#isSerial()Z49
+
+(66:5)-(66:24)50
+
+isSerial51
+=
+7com.microsoft.gctoolkit.jvm.JavaVirtualMachine#isCMS()Z53
+
+(72:5)-(72:21)54
+
+isCMS55
+W
+Qcom.microsoft.gctoolkit.jvm.JavaVirtualMachine#getCommandLine()Ljava/lang/String;57
+
+(78:5)-(78:29)58
+
+getCommandLine59
+
+java.lang.String61
+
+returns62
+Y
+Scom.microsoft.gctoolkit.jvm.JavaVirtualMachine#getTimeOfFirstEvent()LDateTimeStamp;64
+
+(84:5)-(84:41)65
+
+getTimeOfFirstEvent66
+
+DateTimeStamp68
+^
+Xcom.microsoft.gctoolkit.jvm.JavaVirtualMachine#getEstimatedJVMStartTime()LDateTimeStamp;70
+
+(91:5)-(91:46)71
+
+getEstimatedJVMStartTime72
+[
+Ucom.microsoft.gctoolkit.jvm.JavaVirtualMachine#getJVMTerminationTime()LDateTimeStamp;74
+
+(97:5)-(97:43)75
+
+getJVMTerminationTime76
+J
+Dcom.microsoft.gctoolkit.jvm.JavaVirtualMachine#getRuntimeDuration()D78
+
+(105:5)-(105:33)79
+
+getRuntimeDuration80
+j
+dcom.microsoft.gctoolkit.jvm.JavaVirtualMachine#getAggregation(Ljava/lang/Class;)Ljava/util/Optional;82
+
+(118:5)-(118:83)83
+
+getAggregation84
+
+java.util.Optional86
+
+java.lang.Class88
+4
+.com.microsoft.gctoolkit.aggregator.Aggregation90
+”
+com.microsoft.gctoolkit.jvm.JavaVirtualMachine#analyze(Ljava/util/List;LJVMEventChannel;Lcom/microsoft/gctoolkit/message/DataSourceChannel;)V92
+
+(126:5)-(126:149)93
+
+analyze94
+
+java.util.List96
+-
+'Recovered#typeBindingLJVMEventChannel;098
+8
+1com.microsoft.gctoolkit.message.DataSourceChannel100
+)
+"Recovered#typeBindingLAggregator;0102
+
+bound by103J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¶
+G
+8B
+8910 *
+1 ($:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+63G
+636419 *
+1T T(&28:5B$
+
+
+11
+12
+
+
+13
+65
+
+
+15
+66
+M
+69G
+697019 *
+1[ [(+28:5B$
+
+
+11
+12
+
+
+13
+71
+
+
+15
+72
+M
+81G
+818219 *
+1v) v(728:5B$
+
+
+11
+12
+
+
+13
+83
+
+
+15
+84
+M
+91G
+919219 *
+1~
+ ~(28:5B$
+
+
+11
+12
+
+
+13
+93
+
+
+15
+94
+
+22
+222324
+
+99
+9910024
+M
+48G
+484919 *
+1B B(28:5B$
+
+
+11
+12
+
+
+13
+50
+
+
+15
+51
+M
+52G
+525319 *
+1H H(28:5B$
+
+
+11
+12
+
+
+13
+54
+
+
+15
+55
+M
+17G
+171819 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+20
+
+
+15
+21
+
+60
+606124
+M
+36G
+363719 *
+10 0(28:5B$
+
+
+11
+12
+
+
+13
+38
+
+
+15
+39
+M
+73G
+737419 *
+1a a((28:5B$
+
+
+11
+12
+
+
+13
+75
+
+
+15
+76
+M
+56G
+565719 *
+1N N(28:5B$
+
+
+11
+12
+
+
+13
+58
+
+
+15
+59
+
+95
+959624
+
+101
+10110224
+
+89
+899024
+
+67
+676824
+M
+77G
+777819 *
+1i i(28:5B$
+
+
+11
+12
+
+
+13
+79
+
+
+15
+80
+
+85
+858624
+M
+28G
+282919 *
+1$ $(28:5B$
+
+
+11
+12
+
+
+13
+30
+
+
+15
+31
+M
+32G
+323319 *
+1* *(28:5B$
+
+
+11
+12
+
+
+13
+34
+
+
+15
+35
+
+87
+878824
+M
+40G
+404119 *
+16 6(28:5B$
+
+
+11
+12
+
+
+13
+42
+
+
+15
+43
+
+97
+979824
+M
+44G
+444519 *
+1< <(28:5B$
+
+
+11
+12
+
+
+13
+46
+
+
+15
+47r°
+
+172225*
+1 (
+
+172226*
+1  (*
+
+172227*
+1 (
+
+566062*
+1N N(
+
+566027*
+1N N(
+
+636762*
+1T T(
+
+636727*
+1T T(
+
+696762*
+1[ [(
+
+696727*
+1[ [(
+
+736762*
+1a a(
+
+736727*
+1a a(
+
+818562*
+1v v((
+
+818725*
+1v8 v(@
+
+818925*
+1v v(
+
+818927*
+1v v(
+
+818527*
+1v v(%
+
+818726*
+1vA v(Q
+
+818727*
+1v8 v(=
+
+919525*
+1~ ~(9
+
+919725*
+1~R ~(a
+
+919925*
+1~p ~(
+
+919526*
+1~: ~(P
+
+919527*
+1~ ~(
+
+9110127*
+1~ ~(!
+
+9189103*
+1~, ~(7
+
+918927*
+1~, ~(7
+
+919726*
+1~b ~(n
+
+919727*
+1~R ~(a
+
+919926*
+1~‚ ~(“
+
+919927*
+1~p ~(

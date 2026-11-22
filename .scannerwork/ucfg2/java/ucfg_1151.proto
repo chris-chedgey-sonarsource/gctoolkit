@@ -1,0 +1,37 @@
+
+Ccom.microsoft.gctoolkit.parser.AbstractLogTrace#getIntegerGroup(I)IS
+Iparser/src/main/java/com/microsoft/gctoolkit/parser/AbstractLogTrace.java) )("1*»
+1* *(Ž
+‹
+*  *(%
+%0java.util.regex.Matcher"__id*Z
+
+__unknown_file (>*<1
+/com.microsoft.gctoolkit.parser.AbstractLogTrace"
+traceÌÉ
+*  *(2
+%1java.lang.String"2java.util.regex.Matcher#group(I)Ljava/lang/String;*;
+
+__unknown_file (
+
+%0java.util.regex.Matcher**
+
+__unknown_file (
+
+indexint2group(I)²
+¯
+* *(3	
+%2int"/java.lang.Integer#parseInt(Ljava/lang/String;)I*1
+
+__unknown_file ("
+java.lang.Integer*4
+
+__unknown_file (
+
+%1java.lang.String"
+* *(4
+	
+%2int:
+) )((
+indexintB31
+/com.microsoft.gctoolkit.parser.AbstractLogTraceHX

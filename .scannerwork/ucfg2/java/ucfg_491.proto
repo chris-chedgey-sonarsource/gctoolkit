@@ -1,0 +1,90 @@
+
+Bcom.microsoft.gctoolkit.parser.vmops.SafepointTrace#getDuration()DW
+Mparser/src/main/java/com/microsoft/gctoolkit/parser/vmops/SafepointTrace.java" "("1*÷
+1# #(º·
+# #(	
+%0int"?com.microsoft.gctoolkit.parser.vmops.SafepointTrace#spinTime()I*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace2
+spinTime()¼¹
+# #((	
+%1int"@com.microsoft.gctoolkit.parser.vmops.SafepointTrace#blockTime()I*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace2blockTime()i
+g
+# #((	
+%2int"__calculate*
+# #(
++*
+# #(
+	
+%0int*
+# #((
+	
+%1intº·
+#+ #(5	
+%3int"?com.microsoft.gctoolkit.parser.vmops.SafepointTrace#syncTime()I*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace2
+syncTime()i
+g
+# #(5	
+%4int"__calculate*
+#) #(*
++*
+# #((
+	
+%2int*
+#+ #(5
+	
+%3intÀ½
+#8 #(E	
+%5int"Bcom.microsoft.gctoolkit.parser.vmops.SafepointTrace#cleanupTime()I*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace2cleanupTime()i
+g
+# #(E	
+%6int"__calculate*
+#6 #(7
++*
+# #(5
+	
+%4int*
+#8 #(E
+	
+%5intº·
+#H #(R	
+%7int"?com.microsoft.gctoolkit.parser.vmops.SafepointTrace#vmopTime()I*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace2
+vmopTime()i
+g
+# #(R	
+%8int"__calculate*
+#F #(G
++*
+# #(E
+	
+%6int*
+#H #(R
+	
+%7intg
+e
+# #(]
+%9double"__calculate*
+#T #(U
+/*
+# #(S
+	
+%8int*
+#V #(]
+"""
+# #(^
+
+%9doubleB75
+3com.microsoft.gctoolkit.parser.vmops.SafepointTraceHX

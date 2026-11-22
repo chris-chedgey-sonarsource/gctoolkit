@@ -1,0 +1,153 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218418*java2.Bü
+q
+lsample/src/main/java/com/microsoft/gctoolkit/sample/aggregation/HeapOccupancyAfterCollectionAggregation.java2
+	
+type3
+	
+MAIN4
+
+package6
+/
+*com.microsoft.gctoolkit.sample.aggregation7
+W
+Rcom.microsoft.gctoolkit.sample.aggregation.HeapOccupancyAfterCollectionAggregation9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(8:1)-(13:2)14
+
+simple-name15
+-
+'HeapOccupancyAfterCollectionAggregation16
+1
++com.microsoft.gctoolkit.aggregator.Collates17
+)
+#Recovered#typeBindingLAggregation;019
+
+unknown20
+
+extends21
+
+annotated by23
+
+
+uses24
+:
+4Recovered#typeBindingLHeapOccupancyAfterCollection;026
+®
+§com.microsoft.gctoolkit.sample.aggregation.HeapOccupancyAfterCollectionAggregation#addDataPoint(LGarbageCollectionTypes;Lcom/microsoft/gctoolkit/time/DateTimeStamp;J)V28
+
+method29
+
+(11:5)-(11:115)30
+
+addDataPoint31
+4
+.Recovered#typeBindingLGarbageCollectionTypes;033
+
+	has param34
+0
+*com.microsoft.gctoolkit.time.DateTimeStamp36
+
+is type37J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j„
+
+18
+181920
+
+22
+221720
+
+32
+323320
+
+25
+252620
+O
+8J
+8910 *
+1	 	(>:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16R
+
+17
+
+35
+353620
+M
+27G
+272829 *
+1 (&28:5B$
+
+
+11
+12
+
+
+13
+30
+
+
+15
+31r¤
+
+81821*
+1	G 	(R
+
+82223*
+1 (.
+
+82224*
+1 (
+
+
+82524*
+1 ('
+
+81824*
+1	G 	(R
+
+273234*
+1' (=
+
+273534*
+1F (S
+
+273237*
+1> (D
+
+273224*
+1' (=
+
+273537*
+1T (]
+
+273524*
+1F (S

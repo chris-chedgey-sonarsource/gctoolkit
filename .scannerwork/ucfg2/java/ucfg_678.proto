@@ -1,0 +1,39 @@
+
+<com.microsoft.gctoolkit.parser.GCLogTrace#doubleToKBytes(I)JO
+Cparser/src/main/java/com/microsoft/gctoolkit/parser/GCLogTrace.java† †("1*Š
+1
+‡ ‡(n
+l
+
+‡? ‡(G	
+%0int"__calculate*
+
+‡E ‡(F
++*
+
+‡? ‡(E
+
+offsetint*
+
+‡F ‡(G2ò
+ï
+
+‡ ‡(I
+%1"Hcom.microsoft.gctoolkit.parser.GCLogTrace#toKBytes(DLjava/lang/String;)D*I
+
+__unknown_file (-+
+)com.microsoft.gctoolkit.parser.GCLogTrace*"
+
+__unknown_file (
+""*"
+
+__unknown_file (
+"""
+
+‡ ‡(J
+
+%1:
+
+† †()
+offsetintB-+
+)com.microsoft.gctoolkit.parser.GCLogTraceHX

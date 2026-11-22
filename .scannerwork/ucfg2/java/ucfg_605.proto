@@ -1,0 +1,35 @@
+
+Tcom.microsoft.gctoolkit.integration.aggregation.PauseTimeSummary#getPercentPaused()D`
+VIT/src/main/java/com/microsoft/gctoolkit/integration/aggregation/PauseTimeSummary.java( ((""1*û
+1) )(—
+”
+) )(
+%0double"__id*t
+
+__unknown_file (X*VB
+@com.microsoft.gctoolkit.integration.aggregation.PauseTimeSummary"
+totalPauseTimeb
+`
+) )(9
+%1"__calculate*
+) )( 
+/*
+) )(
+
+%0double*
+)! )(9
+""Z
+X
+) )(C
+%2"__calculate*
+); )(<
+**
+) )(:
+
+%1*
+)= )(C
+"""
+) )(D
+
+%2BDB
+@com.microsoft.gctoolkit.integration.aggregation.PauseTimeSummaryHX

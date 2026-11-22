@@ -1,0 +1,15 @@
+
+Pcom.microsoft.gctoolkit.parser.io.SafepointLogFile#getPath()Ljava/nio/file/Path;V
+Lparser/src/main/java/com/microsoft/gctoolkit/parser/io/SafepointLogFile.java, ,("1*Ã
+1,# ,('‹
+ˆ
+,# ,('
+%0java.nio.file.Path"__id*\
+
+__unknown_file (@*>4
+2com.microsoft.gctoolkit.parser.io.SafepointLogFile"
+path"&
+, ,((
+
+%0java.nio.file.PathB64
+2com.microsoft.gctoolkit.parser.io.SafepointLogFileH

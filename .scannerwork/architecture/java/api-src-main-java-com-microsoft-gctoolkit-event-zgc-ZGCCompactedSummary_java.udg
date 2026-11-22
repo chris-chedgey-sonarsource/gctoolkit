@@ -1,0 +1,150 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571215523*java2.Bò
+Q
+Lapi/src/main/java/com/microsoft/gctoolkit/event/zgc/ZGCCompactedSummary.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.zgc7
+:
+5com.microsoft.gctoolkit.event.zgc.ZGCCompactedSummary9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(3:1)-(13:2)14
+
+simple-name15
+
+ZGCCompactedSummary16
+G
+Acom.microsoft.gctoolkit.event.zgc.ZGCCompactedSummary.relocateEnd18
+
+field19
+
+private20
+
+(4:5)-(4:36)21
+
+relocateEnd22
+F
+@com.microsoft.gctoolkit.event.zgc.ZGCCompactedSummary#<init>(J)V24
+
+method25
+
+(6:5)-(8:6)26
+
+calls27
+
+
+uses28
+
+
+references29
+M
+Gcom.microsoft.gctoolkit.event.zgc.ZGCCompactedSummary#getRelocateEnd()J31
+
+(10:5)-(12:6)32
+
+getRelocateEnd33J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¶
+M
+17G
+171819 *
+1 (#28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+G
+8B
+8910 *
+1 (!:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+23G
+232425 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+26
+
+
+15
+16
+M
+30G
+303125 *
+1
+ 
+(28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+33r„
+
+23827*
+1 (
+
+23828*
+1	 (
+
+23829*
+1	 (
+
+231729*
+1 (
+
+301729*
+1 (

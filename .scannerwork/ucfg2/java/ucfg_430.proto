@@ -1,0 +1,144 @@
+
+Pcom.microsoft.gctoolkit.io.GCLogFileZipSegment#stream()Ljava/util/stream/Stream;Q
+Eapi/src/main/java/com/microsoft/gctoolkit/io/GCLogFileZipSegment.javaÅ Å( "10*?
+3
+Ö Ö(a".
+
+Ö Ö(a 
+
+%11java.util.stream.Stream*∆
+4
+Ö Ö(`≠™
+
+Ö Ö(`
+%11java.util.stream.Stream"7java.io.BufferedReader#lines()Ljava/util/stream/Stream;*:
+
+__unknown_file (
+
+%9java.io.BufferedReader2lines()*
+3*¢
+5
+Ö Ö(XDB
+
+Ö Ö(%
+%9java.io.BufferedReader"java.io.BufferedReader√
+¿
+
+Ö Ö(X
+%10"0java.io.BufferedReader#<init>(Ljava/io/Reader;)V*:
+
+__unknown_file (
+
+%9java.io.BufferedReader*=
+
+__unknown_file (!
+
+%7java.io.InputStreamReader*
+4*¨
+6
+Ö& Ö(WJH
+
+Ö* Ö(;
+%7java.io.InputStreamReader"java.io.InputStreamReader«
+ƒ
+
+Ö& Ö(W
+%8"8java.io.InputStreamReader#<init>(Ljava/io/InputStream;)V*=
+
+__unknown_file (!
+
+%7java.io.InputStreamReader*7
+
+__unknown_file (
+
+%6java.io.InputStream*
+5*±
+7
+Ñ Ñ(=q
+o
+
+Ñ Ñ(=
+entryjava.util.zip.ZipEntry"__id*:
+
+__unknown_file (
+
+%5java.util.zip.ZipEntry•¢
+
+Ö< Ö(V
+%6java.io.InputStream"Sjava.util.zip.ZipFile#getInputStream(Ljava/util/zip/ZipEntry;)Ljava/io/InputStream;*;
+
+__unknown_file (
+
+filejava.util.zip.ZipFile*=
+
+__unknown_file (!
+
+entryjava.util.zip.ZipEntry2(getInputStream(Ljava/util/zip/ZipEntry;)*
+6*§
+8
+É É(6n
+l
+
+É É(6
+filejava.util.zip.ZipFile"__id*9
+
+__unknown_file (
+
+%2java.util.zip.ZipFileé
+ã
+
+Ñ+ Ñ(;
+%4java.lang.String"__id*_
+
+__unknown_file (C*A0
+.com.microsoft.gctoolkit.io.GCLogFileZipSegment"
+segmentNameäá
+
+Ñ Ñ(<
+%5java.util.zip.ZipEntry"Jjava.util.zip.ZipFile#getEntry(Ljava/lang/String;)Ljava/util/zip/ZipEntry;*;
+
+__unknown_file (
+
+filejava.util.zip.ZipFile*4
+
+__unknown_file (
+
+%4java.lang.String2getEntry(Ljava/lang/String;)*
+7*é
+9
+É É(5B@
+
+É É(&
+%2java.util.zip.ZipFile"java.util.zip.ZipFile±
+Æ
+
+É É(5
+%3"-java.util.zip.ZipFile#<init>(Ljava/io/File;)V*9
+
+__unknown_file (
+
+%2java.util.zip.ZipFile*0
+
+__unknown_file (
+
+%1java.io.File*
+8*∂
+10
+É' É(+â
+Ü
+
+É' É(+
+%0java.nio.file.Path"__id*X
+
+__unknown_file (<*:0
+.com.microsoft.gctoolkit.io.GCLogFileZipSegment"
+pathêç
+
+É' É(4
+%1java.io.File")java.nio.file.Path#toFile()Ljava/io/File;*6
+
+__unknown_file (
+
+%0java.nio.file.Path2toFile()*
+9B20
+.com.microsoft.gctoolkit.io.GCLogFileZipSegmentH

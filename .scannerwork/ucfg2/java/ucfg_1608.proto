@@ -1,0 +1,15 @@
+
+@com.microsoft.gctoolkit.event.g1gc.G1Young#isToSpaceExhausted()ZK
+Aapi/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1Young.java9 9(%"1*±
+1: :(Ñ
+Å
+: :(
+%0boolean"__id*`
+
+__unknown_file (D*B,
+*com.microsoft.gctoolkit.event.g1gc.G1Young"
+toSpaceExhausted"
+: :( 
+
+%0booleanB.,
+*com.microsoft.gctoolkit.event.g1gc.G1YoungHX

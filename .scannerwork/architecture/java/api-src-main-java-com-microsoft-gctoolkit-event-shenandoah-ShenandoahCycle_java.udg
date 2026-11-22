@@ -1,0 +1,1227 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571215642*java2.Bñ2
+T
+Oapi/src/main/java/com/microsoft/gctoolkit/event/shenandoah/ShenandoahCycle.java2
+	
+type3
+	
+MAIN4
+
+package6
+-
+(com.microsoft.gctoolkit.event.shenandoah7
+=
+8com.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(10:1)-(255:2)14
+
+simple-name15
+
+ShenandoahCycle16
+%
+Recovered#typeBindingLGCEvent;018
+
+unknown19
+
+extends20
+
+
+uses21
+I
+Ccom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle.ergonomics23
+
+field24
+
+private25
+
+(12:5)-(12:29)26
+
+
+ergonomics27
+C
+=com.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO29
+
+is type30
+
+
+references31
+ò
+ëcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle#<init>(LDateTimeStamp;Lcom/microsoft/gctoolkit/event/GarbageCollectionTypes;LGCCause;D)V33
+
+method34
+
+(20:5)-(22:6)35
++
+%Recovered#typeBindingLDateTimeStamp;037
+
+	has param38
+:
+4com.microsoft.gctoolkit.event.GarbageCollectionTypes40
+%
+Recovered#typeBindingLGCCause;042
+
+calls43
+X
+Rcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle#<init>(LDateTimeStamp;D)V45
+
+(29:5)-(31:6)46
+a
+[com.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle#<init>(LDateTimeStamp;LGCCause;D)V48
+
+(39:5)-(41:6)49
+è
+àcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle#<init>(LDateTimeStamp;Lcom/microsoft/gctoolkit/event/GarbageCollectionTypes;D)V51
+
+(49:5)-(51:6)52
+V
+Pcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle#addErgonomics(IIIDDII)V54
+
+(64:5)-(67:6)55
+
+addErgonomics56
+
+java.lang.Deprecated57
+
+ARG_forRemoval58
+
+
+true59
+
+annotated by61
+V
+Pcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle#setErgonomics(IIIDDII)V63
+
+(79:5)-(81:6)64
+
+setErgonomics65
+é
+ácom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle#getErgonomics()Lcom/microsoft/gctoolkit/event/shenandoah/ShenandoahCycle$ERGO;67
+
+	protected68
+
+(86:5)-(88:6)69
+
+getErgonomics70
+
+returns71
+E
+?com.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases73
+
+
+enum74
+
+(90:5)-(96:6)75
+
+Phases76
+ë
+äcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases#values()[Lcom/microsoft/gctoolkit/event/shenandoah/ShenandoahCycle$Phases;78
+
+values79
+£
+úcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases#valueOf(Ljava/lang/String;)Lcom/microsoft/gctoolkit/event/shenandoah/ShenandoahCycle$Phases;81
+
+valueOf82
+U
+Ocom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases.ConcurrentReset84
+
+(91:9)-(91:25)85
+
+ConcurrentReset86
+X
+Rcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases.Pause_Initial_Mark88
+
+(91:26)-(91:45)89
+
+Pause_Initial_Mark90
+X
+Rcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases.Concurrent_Marking92
+
+(92:9)-(92:28)93
+
+Concurrent_Marking94
+\
+Vcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases.Concurrent_precleaning96
+
+(92:29)-(92:52)97
+
+Concurrent_precleaning98
+W
+Pcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases.Pause_Final_Mark100
+
+(93:9)-(93:26)101
+
+Pause_Final_Mark102
+Y
+Rcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases.Concurrent_cleanup104
+
+(93:27)-(93:46)105
+
+Concurrent_cleanup106
+\
+Ucom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases.Concurrent_evacuation108
+
+(94:9)-(94:31)109
+
+Concurrent_evacuation110
+]
+Vcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases.Pause_Init_Update_Refs112
+
+(94:32)-(94:55)113
+
+Pause_Init_Update_Refs114
+c
+\com.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases.Concurrent_update_references116
+
+(95:9)-(95:38)117
+#
+Concurrent_update_references118
+^
+Wcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phases.Pause_Final_Update_Refs120
+
+(95:39)-(95:63)121
+
+Pause_Final_Update_Refs122
+E
+>com.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phase124
+
+(99:5)-(107:6)125
+
+Phase126
+K
+Dcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phase.phase128
+
+(101:9)-(101:22)129
+
+phase130
+]
+Vcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phase.activeWorkerThreadCount132
+
+(102:9)-(102:37)133
+
+activeWorkerThreadCount134
+\
+Ucom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$Phase.totalWorkerThreadCount136
+
+(102:9)-(102:60)137
+
+totalWorkerThreadCount138
+
+(109:5)-(195:6)139
+
+ERGO140
+I
+Bcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO.free142
+
+(111:9)-(111:32)143
+
+free144
+L
+Ecom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO.maxFree146
+
+(112:9)-(112:35)147
+
+maxFree148
+N
+Gcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO.humongous150
+
+(113:9)-(113:37)151
+
+	humongous152
+Q
+Jcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO.fragExternal154
+
+(114:9)-(114:43)155
+
+fragExternal156
+Q
+Jcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO.fragInternal158
+
+(115:9)-(115:43)159
+
+fragInternal160
+L
+Ecom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO.reserve162
+
+(116:9)-(116:35)163
+
+reserve164
+O
+Hcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO.maxReserve166
+
+(117:9)-(117:38)167
+
+
+maxReserve168
+ê
+àcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO#<init>(Lcom/microsoft/gctoolkit/event/shenandoah/ShenandoahCycle;IIIDDII)V170
+
+(129:9)-(137:10)171
+O
+Hcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO#getFree()I173
+
+(143:9)-(145:10)174
+
+getFree175
+R
+Kcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO#getMaxFree()I177
+
+(151:9)-(153:10)178
+
+
+getMaxFree179
+T
+Mcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO#getHumongous()I181
+
+(159:9)-(161:10)182
+
+getHumongous183
+W
+Pcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO#getFragExternal()D185
+
+(167:9)-(169:10)186
+
+getFragExternal187
+W
+Pcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO#getFragInternal()D189
+
+(175:9)-(177:10)190
+
+getFragInternal191
+R
+Kcom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO#getReserve()I193
+
+(183:9)-(185:10)194
+
+
+getReserve195
+U
+Ncom.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle$ERGO#getMaxReserve()I197
+
+(191:9)-(193:10)198
+
+getMaxReserve199J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jà
+U
+184N
+18418534 *
+1ß ß(&228:5B&
+
+
+11
+12
+
+13
+186
+
+15
+187
+B
+80<
+808134 *
+1Z
+ Z(272:5B
+
+
+13
+75
+
+
+15
+82
+
+41
+414219
+B
+87<
+878824 *
+1[ [(,272:5B
+
+
+13
+89
+
+
+15
+90
+S
+153L
+15315424 *
+1r r(*228:5B&
+
+
+11
+25
+
+13
+155
+
+15
+156
+M
+44G
+444534 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+46
+
+
+15
+16
+U
+172N
+17217334 *
+1è è(228:5B&
+
+
+11
+12
+
+13
+174
+
+15
+175
+U
+176N
+17617734 *
+1ó ó(228:5B&
+
+
+11
+12
+
+13
+178
+
+15
+179
+M
+62G
+626334 *
+1O O(28:5B$
+
+
+11
+12
+
+
+13
+64
+
+
+15
+65
+B
+95<
+959624 *
+1\ \(3272:5B
+
+
+13
+97
+
+
+15
+98
+G
+119@
+11912024 *
+1_' _(>272:5B
+
+13
+121
+
+15
+122
+U
+192N
+19219334 *
+1∑ ∑(228:5B&
+
+
+11
+12
+
+13
+194
+
+15
+195
+M
+22G
+222324 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+
+39
+394019
+G
+107@
+10710824 *
+1^	 ^(272:5B
+
+13
+109
+
+15
+110
+B
+77<
+777834 *
+1Z
+ Z(272:5B
+
+
+13
+75
+
+
+15
+79
+G
+103@
+10310424 *
+1] ](-272:5B
+
+13
+105
+
+15
+106
+U
+180N
+18018134 *
+1ü ü( 228:5B&
+
+
+11
+12
+
+13
+182
+
+15
+183
+c
+53]
+535434 *
+1A A(28:5B$
+
+
+11
+12
+
+
+13
+55
+
+
+15
+56R
+
+57
+
+
+58
+59
+S
+141L
+14114224 *
+1o o(228:5B&
+
+
+11
+25
+
+13
+143
+
+15
+144
+S
+157L
+15715824 *
+1s s(*228:5B&
+
+
+11
+25
+
+13
+159
+
+15
+160
+M
+32G
+323334 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+35
+
+
+15
+16
+S
+149L
+14915024 *
+1q q($228:5B&
+
+
+11
+25
+
+13
+151
+
+15
+152
+E
+99?
+9910024 *
+1]	 ](272:5B
+
+13
+101
+
+15
+102
+U
+196N
+19619734 *
+1ø ø(!228:5B&
+
+
+11
+12
+
+13
+198
+
+15
+199
+G
+111@
+11111224 *
+1^  ^(6272:5B
+
+13
+113
+
+15
+114
+
+60
+605719
+T
+127M
+12712824 *
+1e e(2123:5B&
+
+
+11
+68
+
+13
+129
+
+15
+130
+M
+50G
+505134 *
+11 1(28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+16
+M
+72G
+727374 *
+1Z
+ Z(28:5B$
+
+
+11
+68
+
+
+13
+75
+
+
+15
+76
+G
+8B
+8910 *
+1
+ 
+(:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+66G
+666734 *
+1V
+ V(28:5B$
+
+
+11
+68
+
+
+13
+69
+
+
+15
+70
+G
+115@
+11511624 *
+1_	 _(%272:5B
+
+13
+117
+
+15
+118
+S
+161L
+16116224 *
+1t t("228:5B&
+
+
+11
+25
+
+13
+163
+
+15
+164
+O
+28I
+282910 *
+1m m(28:5B&
+
+
+11
+68
+
+13
+139
+
+15
+140
+U
+169N
+16917034 *
+1Å Å(228:5B&
+
+
+11
+12
+
+13
+171
+
+15
+140
+S
+165L
+16516624 *
+1u u(%228:5B&
+
+
+11
+25
+
+13
+167
+
+15
+168
+B
+83<
+838424 *
+1[	 [(272:5B
+
+
+13
+85
+
+
+15
+86
+B
+91<
+919224 *
+1\	 \(272:5B
+
+
+13
+93
+
+
+15
+94
+
+17
+171819
+T
+131M
+13113224 *
+1f f($2123:5B&
+
+
+11
+68
+
+13
+133
+
+15
+134
+S
+145L
+14514624 *
+1p p("228:5B&
+
+
+11
+25
+
+13
+147
+
+15
+148
+T
+135M
+13513624 *
+1f% f(;2123:5B&
+
+
+11
+68
+
+13
+137
+
+15
+138
+M
+47G
+474834 *
+1' '(28:5B$
+
+
+11
+12
+
+
+13
+49
+
+
+15
+16
+U
+188N
+18818934 *
+1Ø Ø(&228:5B&
+
+
+11
+12
+
+13
+190
+
+15
+191
+
+36
+363719
+R
+123K
+12312410 *
+1c c(28:5B&
+
+
+11
+68
+
+13
+125
+
+15
+126rë
+
+81720*
+1
+& 
+(-
+
+81721*
+1
+& 
+(-
+
+222830*
+1 (
+
+222821*
+1 (
+
+222831*
+1 (
+
+222821*
+1 (
+
+323638*
+1 ()
+
+323938*
+15 (K
+
+324138*
+1T ([
+
+32843*
+1 (
+
+323630*
+1* (3
+
+323621*
+1 ()
+
+323930*
+1L (R
+
+323921*
+15 (K
+
+324130*
+1\ (a
+
+324121*
+1T ([
+
+443638*
+1 ()
+
+44843*
+1 (
+
+443630*
+1* (3
+
+443621*
+1 ()
+
+473638*
+1' '()
+
+474138*
+1'5 '(<
+
+47843*
+1' '(
+
+473630*
+1'* '(3
+
+473621*
+1' '()
+
+474130*
+1'= '(B
+
+474121*
+1'5 '(<
+
+503638*
+11 1()
+
+503938*
+115 1(K
+
+50843*
+11 1(
+
+503630*
+11* 1(3
+
+503621*
+11 1()
+
+503930*
+11L 1(R
+
+503921*
+115 1(K
+
+536061*
+1@ @(#
+
+536021*
+1@ @(
+
+53831*
+1B	 B(
+
+536243*
+1B	 B(
+
+62821*
+1P	 P(
+
+62831*
+1P	 P(
+
+622821*
+1P P(
+
+622231*
+1P P(
+
+622843*
+1P P(#
+
+662871*
+1V V(	
+
+662821*
+1V V(	
+
+662831*
+1V V(	
+
+662821*
+1W W(
+
+662231*
+1W W(
+
+837243*
+1[	 [(
+
+837243*
+1[	 [(
+
+877243*
+1[ [(,
+
+877243*
+1[ [(,
+
+917243*
+1\	 \(
+
+917243*
+1\	 \(
+
+957243*
+1\ \(3
+
+957243*
+1\ \(3
+
+997243*
+1]	 ](
+
+997243*
+1]	 ](
+
+1037243*
+1] ](-
+
+1037243*
+1] ](-
+
+1077243*
+1^	 ^(
+
+1077243*
+1^	 ^(
+
+1117243*
+1^  ^(6
+
+1117243*
+1^  ^(6
+
+1157243*
+1_	 _(%
+
+1157243*
+1_	 _(%
+
+1197243*
+1_' _(>
+
+1197243*
+1_' _(>
+
+1277230*
+1e	 e(
+
+1277221*
+1e	 e(
+
+1277231*
+1e	 e(
+
+1277221*
+1e e(
+
+1692843*
+1Å Å(
+
+1692821*
+1Ç Ç(
+
+1692831*
+1Ç Ç(
+
+16914131*
+1Ç Ç(
+
+1692821*
+1É É(
+
+1692831*
+1É É(
+
+16914531*
+1É É(
+
+1692821*
+1Ñ Ñ(
+
+1692831*
+1Ñ Ñ(
+
+16914931*
+1Ñ Ñ(
+
+1692821*
+1Ö Ö(
+
+1692831*
+1Ö Ö(
+
+16915331*
+1Ö Ö(
+
+1692821*
+1Ü Ü(
+
+1692831*
+1Ü Ü(
+
+16915731*
+1Ü Ü(
+
+1692821*
+1á á(
+
+1692831*
+1á á(
+
+16916131*
+1á á(
+
+1692821*
+1à à(
+
+1692831*
+1à à(
+
+16916531*
+1à à(
+
+17214131*
+1ê ê(
+
+17614531*
+1ò ò(
+
+18014931*
+1† †(
+
+18415331*
+1® ®( 
+
+18815731*
+1∞ ∞( 
+
+19216131*
+1∏ ∏(
+
+19616531*
+1¿ ¿(

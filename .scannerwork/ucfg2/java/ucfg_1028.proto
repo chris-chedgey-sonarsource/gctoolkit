@@ -1,0 +1,28 @@
+
+5com.microsoft.gctoolkit.jvm.Diary#isJVMEventsKnown()ZD
+8api/src/main/java/com/microsoft/gctoolkit/jvm/Diary.javaÿ ÿ(#"3*Õ
+2
+€2 €(J¼¹
+
+€2 €(L
+%1boolean"=com.microsoft.gctoolkit.jvm.Diary#isApplicationRunningTime()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isApplicationRunningTime()*
+1*è
+3
+€ €(,ÆÃ
+
+€ €(.
+%0boolean"Bcom.microsoft.gctoolkit.jvm.Diary#isApplicationStoppedTimeKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isApplicationStoppedTimeKnown()*
+1
+2*%
+1
+€ €(M"
+
+€ €(M
+""B%#
+!com.microsoft.gctoolkit.jvm.DiaryHX

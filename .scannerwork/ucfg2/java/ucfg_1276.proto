@@ -1,0 +1,28 @@
+
+acom.microsoft.gctoolkit.sample.aggregation.HeapOccupancyAfterCollectionSummary#%field_initializerr
+hsample/src/main/java/com/microsoft/gctoolkit/sample/aggregation/HeapOccupancyAfterCollectionSummary.java
+ 
+(0"1*ú
+1
+__unknown_file (b`
+L (_,
+%0&java.util.concurrent.ConcurrentHashMap"&java.util.concurrent.ConcurrentHashMap‘
+Ž
+H (a
+%1"0java.util.concurrent.ConcurrentHashMap#<init>()V*J
+
+__unknown_file (.
+,
+%0&java.util.concurrent.ConcurrentHashMapÃ
+À
+ (bbP
+Ncom.microsoft.gctoolkit.sample.aggregation.HeapOccupancyAfterCollectionSummary"
+aggregations"__id*J
+
+__unknown_file (.
+,
+%0&java.util.concurrent.ConcurrentHashMap"
+
+ &(
+implicit returnBRP
+Ncom.microsoft.gctoolkit.sample.aggregation.HeapOccupancyAfterCollectionSummary

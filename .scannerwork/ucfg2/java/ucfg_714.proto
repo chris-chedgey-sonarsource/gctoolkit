@@ -1,0 +1,15 @@
+
+Gcom.microsoft.gctoolkit.io.FileDataSource#getPath()Ljava/nio/file/Path;J
+@api/src/main/java/com/microsoft/gctoolkit/io/FileDataSource.java% %("1*π
+1& &(Å
+
+& &(
+%0java.nio.file.Path"__id*S
+
+__unknown_file (7*5+
+)com.microsoft.gctoolkit.io.FileDataSource"
+path"&
+& &(
+
+%0java.nio.file.PathB-+
+)com.microsoft.gctoolkit.io.FileDataSourceH

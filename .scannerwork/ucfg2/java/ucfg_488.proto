@@ -1,0 +1,78 @@
+
+Fcom.microsoft.gctoolkit.parser.vmops.SafepointTrace#%field_initializerW
+Mparser/src/main/java/com/microsoft/gctoolkit/parser/vmops/SafepointTrace.java ("1*Ø
+1
+__unknown_file ({
+y
+N N(%E5
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace"
+
+TIME_STAMP"__id* 
+
+__unknown_file (2u
+s
+O O(?5
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace"
+VMOP"__id* 
+
+__unknown_file (2~
+|
+P P((H5
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace"
+TOTAL_THREADS"__id* 
+
+__unknown_file (2ã
+à
+Q Q(4T5
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace"
+INITIALLY_RUNNING_THREADS"__id* 
+
+__unknown_file (2Å
+
+R R(+K5
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace"
+WAITING_TO_BLOCK"__id* 
+
+__unknown_file (2z
+x
+S S($D5
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace"
+	SPIN_TIME"__id* 
+
+__unknown_file (2{
+y
+T T(%E5
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace"
+
+BLOCK_TIME"__id* 
+
+__unknown_file (2z
+x
+U U($D5
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace"
+	SYNC_TIME"__id* 
+
+__unknown_file (2}
+{
+V V('G5
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace"
+CLEANUP_TIME"__id* 
+
+__unknown_file (2	z
+x
+W W(%D5
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace"
+	VMOP_TIME"__id* 
+
+__unknown_file (2
+{
+y
+X X(&E5
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace"
+
+TRAP_COUNT"__id* 
+
+__unknown_file (2"
+ Z(
+implicit returnB75
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace

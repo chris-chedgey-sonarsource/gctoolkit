@@ -1,0 +1,61 @@
+
+ucom.microsoft.gctoolkit.event.g1gc.G1GCPauseEvent#getEdenRegionSummary()Lcom/microsoft/gctoolkit/event/RegionSummary;R
+Hapi/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1GCPauseEvent.javaT T(-"4*⁄
+2U7 U(;©
+¶
+U7 U(F1
+%4+com.microsoft.gctoolkit.event.RegionSummary"__id*a
+
+__unknown_file (E*C3
+1com.microsoft.gctoolkit.event.g1gc.G1GCPauseEvent"
+
+edenRegionó
+î
+U7 U(F1
+%2+com.microsoft.gctoolkit.event.RegionSummary"__id*O
+
+__unknown_file (3
+1
+%4+com.microsoft.gctoolkit.event.RegionSummary*
+1*ô
+3U) U(4i
+g
+U) U(41
+%3+com.microsoft.gctoolkit.event.RegionSummary"__id*"
+
+__unknown_file (
+""ó
+î
+U) U(41
+%2+com.microsoft.gctoolkit.event.RegionSummary"__id*O
+
+__unknown_file (3
+1
+%3+com.microsoft.gctoolkit.event.RegionSummary*
+1*‹
+4U U(©
+¶
+U U(1
+%0+com.microsoft.gctoolkit.event.RegionSummary"__id*a
+
+__unknown_file (E*C3
+1com.microsoft.gctoolkit.event.g1gc.G1GCPauseEvent"
+
+edenRegionê
+ç
+U U(&
+%1boolean"	__compare*
+U U(!
+==*?
+U U(3
+1
+%0+com.microsoft.gctoolkit.event.RegionSummary*
+U" U(&
+""*
+2
+3*N
+1U U(G"?
+U U(G3
+1
+%2+com.microsoft.gctoolkit.event.RegionSummaryB53
+1com.microsoft.gctoolkit.event.g1gc.G1GCPauseEventH

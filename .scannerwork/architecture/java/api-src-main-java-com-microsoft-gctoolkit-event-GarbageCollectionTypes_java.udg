@@ -1,0 +1,1419 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217425*java2.B∞;
+P
+Kapi/src/main/java/com/microsoft/gctoolkit/event/GarbageCollectionTypes.java2
+	
+type3
+	
+MAIN4
+
+package6
+"
+com.microsoft.gctoolkit.event7
+9
+4com.microsoft.gctoolkit.event.GarbageCollectionTypes9
+
+
+enum10
+
+access11
+
+public12
+
+
+full-range13
+
+(8:1)-(77:2)14
+
+simple-name15
+
+GarbageCollectionTypes16
+1
++Recovered#typeBindingLLabelledGCEventType;018
+
+unknown19
+
+
+implements20
+z
+tcom.microsoft.gctoolkit.event.GarbageCollectionTypes#values()[Lcom/microsoft/gctoolkit/event/GarbageCollectionTypes;22
+
+method23
+
+values24
+ç
+Ücom.microsoft.gctoolkit.event.GarbageCollectionTypes#valueOf(Ljava/lang/String;)Lcom/microsoft/gctoolkit/event/GarbageCollectionTypes;26
+
+valueOf27
+
+
+uses28
+=
+7com.microsoft.gctoolkit.event.GarbageCollectionTypes.GC30
+
+field31
+
+(10:5)-(10:14)32
+
+GC33
+
+calls34
+@
+:com.microsoft.gctoolkit.event.GarbageCollectionTypes.Young36
+
+(11:5)-(11:20)37
+
+Young38
+A
+;com.microsoft.gctoolkit.event.GarbageCollectionTypes.FullGC40
+
+(12:5)-(12:23)41
+
+FullGC42
+?
+9com.microsoft.gctoolkit.event.GarbageCollectionTypes.Full44
+
+(13:5)-(13:21)45
+
+
+Full46
+C
+=com.microsoft.gctoolkit.event.GarbageCollectionTypes.SystemGC48
+
+(14:5)-(14:29)49
+
+SystemGC50
+E
+?com.microsoft.gctoolkit.event.GarbageCollectionTypes.PSYoungGen52
+
+(15:5)-(15:30)53
+
+
+PSYoungGen54
+M
+Gcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ScavengeBeforeFull56
+
+(16:5)-(16:47)57
+
+ScavengeBeforeFull58
+A
+;com.microsoft.gctoolkit.event.GarbageCollectionTypes.PSFull60
+
+(17:5)-(17:22)61
+
+PSFull62
+A
+;com.microsoft.gctoolkit.event.GarbageCollectionTypes.DefNew64
+
+(18:5)-(18:22)65
+
+DefNew66
+A
+;com.microsoft.gctoolkit.event.GarbageCollectionTypes.ParNew68
+
+(19:5)-(19:22)69
+
+ParNew70
+P
+Jcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ParNewPromotionFailed72
+
+(20:5)-(20:56)73
+
+ParNewPromotionFailed74
+P
+Jcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentModeFailure76
+
+(21:5)-(21:54)77
+
+ConcurrentModeFailure78
+T
+Ncom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentModeInterrupted80
+
+(22:5)-(22:62)81
+
+ConcurrentModeInterrupted82
+F
+@com.microsoft.gctoolkit.event.GarbageCollectionTypes.InitialMark84
+
+(23:5)-(23:33)85
+
+InitialMark86
+G
+Acom.microsoft.gctoolkit.event.GarbageCollectionTypes.Initial_Mark88
+
+(24:5)-(24:34)89
+
+Initial_Mark90
+A
+;com.microsoft.gctoolkit.event.GarbageCollectionTypes.Remark92
+
+(25:5)-(25:22)93
+
+Remark94
+J
+Dcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentPhase96
+
+(26:5)-(26:45)97
+
+ConcurrentPhase98
+I
+Bcom.microsoft.gctoolkit.event.GarbageCollectionTypes.CMSPausePhase100
+
+(27:5)-(27:38)101
+
+CMSPausePhase102
+J
+Ccom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentMark104
+
+(28:5)-(28:39)105
+
+ConcurrentMark106
+K
+Dcom.microsoft.gctoolkit.event.GarbageCollectionTypes.Concurrent_Mark108
+
+(29:5)-(29:29)109
+
+Concurrent_Mark110
+O
+Hcom.microsoft.gctoolkit.event.GarbageCollectionTypes.Concurrent_Preclean112
+
+(30:5)-(30:48)113
+
+Concurrent_Preclean114
+N
+Gcom.microsoft.gctoolkit.event.GarbageCollectionTypes.Abortable_Preclean116
+
+(32:5)-(32:57)117
+
+Abortable_Preclean118
+L
+Ecom.microsoft.gctoolkit.event.GarbageCollectionTypes.Concurrent_Sweep120
+
+(33:5)-(33:42)121
+
+Concurrent_Sweep122
+L
+Ecom.microsoft.gctoolkit.event.GarbageCollectionTypes.Concurrent_Reset124
+
+(34:5)-(34:42)125
+
+Concurrent_Reset126
+A
+:com.microsoft.gctoolkit.event.GarbageCollectionTypes.Mixed128
+
+(35:5)-(35:20)129
+
+Mixed130
+L
+Ecom.microsoft.gctoolkit.event.GarbageCollectionTypes.Concurrent_Cycle132
+
+(37:5)-(37:42)133
+
+Concurrent_Cycle134
+W
+Pcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentClearClaimedMarks136
+
+(38:5)-(38:56)137
+"
+ConcurrentClearClaimedMarks138
+U
+Ncom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentScanRootRegions140
+
+(39:5)-(39:52)141
+ 
+ConcurrentScanRootRegions142
+T
+Mcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentCreateLiveData144
+
+(41:5)-(41:50)145
+
+ConcurrentCreateLiveData146
+U
+Ncom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentCompleteCleanup148
+
+(42:5)-(42:51)149
+ 
+ConcurrentCompleteCleanup150
+X
+Qcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentCleanupForNextMark152
+
+(43:5)-(43:59)153
+#
+ConcurrentCleanupForNextMark154
+Y
+Rcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentStringDeduplication156
+
+(44:5)-(44:75)157
+$
+ConcurrentStringDeduplication158
+T
+Mcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentRootRegionScan160
+
+(45:5)-(45:55)161
+
+ConcurrentRootRegionScan162
+S
+Lcom.microsoft.gctoolkit.event.GarbageCollectionTypes.G1GCConcurrentUndoCycle164
+
+(46:5)-(46:54)165
+
+G1GCConcurrentUndoCycle166
+F
+?com.microsoft.gctoolkit.event.GarbageCollectionTypes.G1GCRemark168
+
+(47:5)-(47:31)169
+
+
+G1GCRemark170
+G
+@com.microsoft.gctoolkit.event.GarbageCollectionTypes.G1GCCleanup172
+
+(48:5)-(48:33)173
+
+G1GCCleanup174
+Q
+Jcom.microsoft.gctoolkit.event.GarbageCollectionTypes.G1GCConcurrentCleanup176
+
+(49:5)-(49:54)177
+
+G1GCConcurrentCleanup178
+\
+Ucom.microsoft.gctoolkit.event.GarbageCollectionTypes.G1ConcurrentMarkResetForOverflow180
+
+(50:5)-(50:81)181
+'
+ G1ConcurrentMarkResetForOverflow182
+]
+Vcom.microsoft.gctoolkit.event.GarbageCollectionTypes.G1ConcurrentRebuildRememberedSets184
+
+(51:5)-(51:66)185
+(
+!G1ConcurrentRebuildRememberedSets186
+P
+Icom.microsoft.gctoolkit.event.GarbageCollectionTypes.G1GCYoungInitialMark188
+
+(52:5)-(52:53)189
+
+G1GCYoungInitialMark190
+P
+Icom.microsoft.gctoolkit.event.GarbageCollectionTypes.G1GCMixedInitialMark192
+
+(53:5)-(53:53)193
+
+G1GCMixedInitialMark194
+N
+Gcom.microsoft.gctoolkit.event.GarbageCollectionTypes.G1GCConcurrentMark196
+
+(54:5)-(54:48)197
+
+G1GCConcurrentMark198
+D
+=com.microsoft.gctoolkit.event.GarbageCollectionTypes.G1GCFull200
+
+(55:5)-(55:22)201
+
+G1GCFull202
+B
+;com.microsoft.gctoolkit.event.GarbageCollectionTypes.G1Trap204
+
+(56:5)-(56:25)205
+
+G1Trap206
+C
+<com.microsoft.gctoolkit.event.GarbageCollectionTypes.Unknown208
+
+(57:5)-(57:24)209
+
+Unknown210
+C
+<com.microsoft.gctoolkit.event.GarbageCollectionTypes.ZGCFull212
+
+(58:5)-(58:25)213
+
+ZGCFull214
+G
+@com.microsoft.gctoolkit.event.GarbageCollectionTypes.ZGCMajorOld216
+
+(59:5)-(59:34)217
+
+ZGCMajorOld218
+I
+Bcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ZGCMajorYoung220
+
+(60:5)-(60:38)221
+
+ZGCMajorYoung222
+I
+Bcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ZGCMinorYoung224
+
+(61:5)-(61:38)225
+
+ZGCMinorYoung226
+F
+?com.microsoft.gctoolkit.event.GarbageCollectionTypes.Shenandoah228
+
+(62:5)-(62:30)229
+
+
+Shenandoah230
+A
+:com.microsoft.gctoolkit.event.GarbageCollectionTypes.label232
+
+private233
+
+(64:5)-(64:32)234
+
+label235
+
+java.lang.String237
+
+is type238
+j
+ccom.microsoft.gctoolkit.event.GarbageCollectionTypes#<init>(Ljava/lang/String;ILjava/lang/String;)V240
+
+(66:5)-(68:6)241
+
+	has param242
+
+
+references243
+ê
+àcom.microsoft.gctoolkit.event.GarbageCollectionTypes#fromLabel(Ljava/lang/String;)Lcom/microsoft/gctoolkit/event/GarbageCollectionTypes;245
+
+(70:5)-(72:6)246
+
+	fromLabel247
+
+returns248
+X
+Qcom.microsoft.gctoolkit.event.GarbageCollectionTypes#getLabel()Ljava/lang/String;250
+
+(74:5)-(76:6)251
+
+getLabel252J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÑ 
+A
+55;
+555631 *
+1 (28:5B
+
+
+13
+57
+
+
+15
+58
+F
+215?
+21521631 *
+1; ;(28:5B
+
+13
+217
+
+15
+218
+F
+211?
+21121231 *
+1: :(28:5B
+
+13
+213
+
+15
+214
+A
+87;
+878831 *
+1 (28:5B
+
+
+13
+89
+
+
+15
+90
+F
+163?
+16316431 *
+1. .(28:5B
+
+13
+165
+
+15
+166
+D
+99>
+9910031 *
+1 (28:5B
+
+13
+101
+
+15
+102
+A
+91;
+919231 *
+1 (28:5B
+
+
+13
+93
+
+
+15
+94
+A
+83;
+838431 *
+1 (28:5B
+
+
+13
+85
+
+
+15
+86
+F
+127?
+12712831 *
+1# #(
+28:5B
+
+13
+129
+
+15
+130
+F
+199?
+19920031 *
+17 7(28:5B
+
+13
+201
+
+15
+202
+A
+95;
+959631 *
+1 (28:5B
+
+
+13
+97
+
+
+15
+98
+F
+135?
+13513631 *
+1& &( 28:5B
+
+13
+137
+
+15
+138
+F
+123?
+12312431 *
+1" "(28:5B
+
+13
+125
+
+15
+126
+F
+227?
+22722831 *
+1> >(28:5B
+
+13
+229
+
+15
+230
+F
+195?
+19519631 *
+16 6(28:5B
+
+13
+197
+
+15
+198
+F
+107?
+10710831 *
+1 (28:5B
+
+13
+109
+
+15
+110
+F
+187?
+18718831 *
+14 4(28:5B
+
+13
+189
+
+15
+190
+S
+231L
+23123231 *
+1@ @(28:5B'
+
+11
+233
+
+13
+234
+
+15
+235
+A
+35;
+353631 *
+1 (
+28:5B
+
+
+13
+37
+
+
+15
+38
+A
+25;
+252623 *
+1 (#28:5B
+
+
+13
+14
+
+
+15
+27
+A
+67;
+676831 *
+1 (28:5B
+
+
+13
+69
+
+
+15
+70
+F
+207?
+20720831 *
+19 9(28:5B
+
+13
+209
+
+15
+210
+F
+111?
+11111231 *
+1 (28:5B
+
+13
+113
+
+15
+114
+A
+59;
+596031 *
+1 (28:5B
+
+
+13
+61
+
+
+15
+62
+F
+119?
+11912031 *
+1! !(28:5B
+
+13
+121
+
+15
+122
+F
+139?
+13914031 *
+1' '(28:5B
+
+13
+141
+
+15
+142
+R
+239K
+23924023 *
+1B B(28:5B&
+
+11
+233
+
+13
+241
+
+
+15
+16
+F
+223?
+22322431 *
+1= =(28:5B
+
+13
+225
+
+15
+226
+A
+39;
+394031 *
+1 (28:5B
+
+
+13
+41
+
+
+15
+42
+A
+43;
+434431 *
+1 (	28:5B
+
+
+13
+45
+
+
+15
+46
+A
+21;
+212223 *
+1 (#28:5B
+
+
+13
+14
+
+
+15
+24
+F
+143?
+14314431 *
+1) )(28:5B
+
+13
+145
+
+15
+146
+F
+171?
+17117231 *
+10 0(28:5B
+
+13
+173
+
+15
+174
+R
+244K
+24424523 *
+1F* F(328:5B&
+
+
+11
+12
+
+13
+246
+
+15
+247
+F
+103?
+10310431 *
+1 (28:5B
+
+13
+105
+
+15
+106
+F
+131?
+13113231 *
+1% %(28:5B
+
+13
+133
+
+15
+134
+F
+115?
+11511631 *
+1   (28:5B
+
+13
+117
+
+15
+118
+A
+51;
+515231 *
+1 (28:5B
+
+
+13
+53
+
+
+15
+54
+G
+8B
+8910 *
+1 (#:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+F
+167?
+16716831 *
+1/ /(28:5B
+
+13
+169
+
+15
+170
+
+236
+23623719
+A
+63;
+636431 *
+1 (28:5B
+
+
+13
+65
+
+
+15
+66
+F
+155?
+15515631 *
+1, ,("28:5B
+
+13
+157
+
+15
+158
+F
+219?
+21922031 *
+1< <(28:5B
+
+13
+221
+
+15
+222
+A
+47;
+474831 *
+1 (28:5B
+
+
+13
+49
+
+
+15
+50
+F
+175?
+17517631 *
+11 1(28:5B
+
+13
+177
+
+15
+178
+F
+183?
+18318431 *
+13 3(&28:5B
+
+13
+185
+
+15
+186
+A
+71;
+717231 *
+1 (28:5B
+
+
+13
+73
+
+
+15
+74
+A
+75;
+757631 *
+1 (28:5B
+
+
+13
+77
+
+
+15
+78
+A
+29;
+293031 *
+1
+ 
+(28:5B
+
+
+13
+32
+
+
+15
+33
+F
+151?
+15115231 *
+1+ +(!28:5B
+
+13
+153
+
+15
+154
+R
+249K
+24925023 *
+1J J(28:5B&
+
+
+11
+12
+
+13
+251
+
+15
+252
+
+17
+171819
+F
+159?
+15916031 *
+1- -(28:5B
+
+13
+161
+
+15
+162
+F
+203?
+20320431 *
+18 8(28:5B
+
+13
+205
+
+15
+206
+A
+79;
+798031 *
+1 (28:5B
+
+
+13
+81
+
+
+15
+82
+F
+179?
+17918031 *
+12 2(%28:5B
+
+13
+181
+
+15
+182
+F
+191?
+19119231 *
+15 5(28:5B
+
+13
+193
+
+15
+194
+F
+147?
+14714831 *
+1* *(28:5B
+
+13
+149
+
+15
+150r˚
+
+81720*
+1/ (B
+
+81728*
+1/ (B
+
+29834*
+1
+ 
+(
+
+29834*
+1
+ 
+(
+
+35834*
+1 (
+
+
+35834*
+1 (
+
+
+39834*
+1 (
+
+39834*
+1 (
+
+43834*
+1 (	
+
+43834*
+1 (	
+
+47834*
+1 (
+
+47834*
+1 (
+
+51834*
+1 (
+
+51834*
+1 (
+
+55834*
+1 (
+
+55834*
+1 (
+
+59834*
+1 (
+
+59834*
+1 (
+
+63834*
+1 (
+
+63834*
+1 (
+
+67834*
+1 (
+
+67834*
+1 (
+
+71834*
+1 (
+
+71834*
+1 (
+
+75834*
+1 (
+
+75834*
+1 (
+
+79834*
+1 (
+
+79834*
+1 (
+
+83834*
+1 (
+
+83834*
+1 (
+
+87834*
+1 (
+
+87834*
+1 (
+
+91834*
+1 (
+
+91834*
+1 (
+
+95834*
+1 (
+
+95834*
+1 (
+
+99834*
+1 (
+
+99834*
+1 (
+
+103834*
+1 (
+
+103834*
+1 (
+
+107834*
+1 (
+
+107834*
+1 (
+
+111834*
+1 (
+
+111834*
+1 (
+
+115834*
+1   (
+
+115834*
+1   (
+
+119834*
+1! !(
+
+119834*
+1! !(
+
+123834*
+1" "(
+
+123834*
+1" "(
+
+127834*
+1# #(
+
+
+127834*
+1# #(
+
+
+131834*
+1% %(
+
+131834*
+1% %(
+
+135834*
+1& &( 
+
+135834*
+1& &( 
+
+139834*
+1' '(
+
+139834*
+1' '(
+
+143834*
+1) )(
+
+143834*
+1) )(
+
+147834*
+1* *(
+
+147834*
+1* *(
+
+151834*
+1+ +(!
+
+151834*
+1+ +(!
+
+155834*
+1, ,("
+
+155834*
+1, ,("
+
+159834*
+1- -(
+
+159834*
+1- -(
+
+163834*
+1. .(
+
+163834*
+1. .(
+
+167834*
+1/ /(
+
+167834*
+1/ /(
+
+171834*
+10 0(
+
+171834*
+10 0(
+
+175834*
+11 1(
+
+175834*
+11 1(
+
+179834*
+12 2(%
+
+179834*
+12 2(%
+
+183834*
+13 3(&
+
+183834*
+13 3(&
+
+187834*
+14 4(
+
+187834*
+14 4(
+
+191834*
+15 5(
+
+191834*
+15 5(
+
+195834*
+16 6(
+
+195834*
+16 6(
+
+199834*
+17 7(
+
+199834*
+17 7(
+
+203834*
+18 8(
+
+203834*
+18 8(
+
+207834*
+19 9(
+
+207834*
+19 9(
+
+211834*
+1: :(
+
+211834*
+1: :(
+
+215834*
+1; ;(
+
+215834*
+1; ;(
+
+219834*
+1< <(
+
+219834*
+1< <(
+
+223834*
+1= =(
+
+223834*
+1= =(
+
+227834*
+1> >(
+
+227834*
+1> >(
+
+231236238*
+1@ @(
+
+23123628*
+1@ @(
+
+23123628*
+1@ @(
+
+239236242*
+1B B("
+
+239834*
+1B B(
+
+239236238*
+1B# B((
+
+23923628*
+1B B("
+
+239828*
+1C	 C(
+
+2398243*
+1C	 C(
+
+23923628*
+1C C(
+
+239231243*
+1C C(
+
+2448248*
+1F F()
+
+244236242*
+1F4 F(:
+
+244828*
+1F F()
+
+244236238*
+1F; F(@
+
+24423628*
+1F4 F(:
+
+244828*
+1G. G(D
+
+249236248*
+1J J(
+
+24923628*
+1J J(
+
+24923628*
+1K K(
+
+249231243*
+1K K(

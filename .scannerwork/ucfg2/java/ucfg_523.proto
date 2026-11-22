@@ -1,0 +1,27 @@
+
+8com.microsoft.gctoolkit.event.g1gc.G1Trap#getDuration()DJ
+@api/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1Trap.java- -("1*³
+1. .(<:
+. .(
+%0java.lang.Exception"java.lang.Exceptionj
+h
+. .(
+%1"java.lang.Exception#<init>()V*7
+
+__unknown_file (
+
+%0java.lang.Exceptionå
+â
+. .(
+
+%2void"Fcom.microsoft.gctoolkit.event.g1gc.G1Trap#trap(Ljava/lang/Exception;)V*I
+
+__unknown_file (-+
+)com.microsoft.gctoolkit.event.g1gc.G1Trap*7
+
+__unknown_file (
+
+%0java.lang.Exception"
+/ /(#
+""B-+
+)com.microsoft.gctoolkit.event.g1gc.G1TrapHX

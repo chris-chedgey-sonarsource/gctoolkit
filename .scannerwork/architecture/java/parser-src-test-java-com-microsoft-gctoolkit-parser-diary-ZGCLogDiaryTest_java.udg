@@ -1,0 +1,287 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220340*java2.BÆ
+
+S
+Nparser/src/test/java/com/microsoft/gctoolkit/parser/diary/ZGCLogDiaryTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+)
+$com.microsoft.gctoolkit.parser.diary7
+9
+4com.microsoft.gctoolkit.parser.diary.ZGCLogDiaryTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(35:2)14
+
+simple-name15
+
+ZGCLogDiaryTest16
+*
+$Recovered#typeBindingLLogDiaryTest;018
+
+unknown19
+
+extends20
+
+
+uses21
+W
+Qcom.microsoft.gctoolkit.parser.diary.ZGCLogDiaryTest#testForZGCLogDiaryPickups()V23
+
+method24
+
+(10:5)-(16:6)25
+
+testForZGCLogDiaryPickups26
+
+
+Test28
+
+annotated by29
+"
+Recovered#typeBindingLTest;031
+
+java.lang.String33
+
+is type34
+B
+<com.microsoft.gctoolkit.parser.diary.ZGCLogDiaryTest.zgcLogs36
+
+
+references37
+
+java.io.File39
+
+returns40
+6
+0com.microsoft.gctoolkit.parser.diary.TestLogFile42
+N
+Hcom.microsoft.gctoolkit.parser.diary.TestLogFile#getFile()Ljava/io/File;44
+
+calls45
+C
+=com.microsoft.gctoolkit.parser.diary.ZGCLogDiaryTest.zgcDiary47
+E
+?com.microsoft.gctoolkit.parser.diary.ZGCLogDiaryTest.zgcUnknown49
+C
+=com.microsoft.gctoolkit.parser.diary.ZGCLogDiaryTest.zgcKnown51
+
+field52
+
+private53
+
+(19:5)-(21:7)54
+
+zgcLogs55
+
+(23:5)-(26:7)56
+
+zgcDiary57
+
+(28:5)-(30:7)58
+
+
+zgcUnknown59
+
+(32:5)-(34:7)60
+
+zgcKnown61J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jà
+M
+35G
+353652 *
+1# (*28:5B$
+
+
+11
+53
+
+
+13
+54
+
+
+15
+55
+M
+22G
+222324 *
+1 (*28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+26
+M
+50G
+505152 *
+1 "  (*28:5B$
+
+
+11
+53
+
+
+13
+60
+
+
+15
+61
+
+38
+383919
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+17
+171819
+
+27
+272819
+
+43
+434424
+
+30
+303119
+
+32
+323319
+
+41
+414219
+M
+46G
+464752 *
+1& (.28:5B$
+
+
+11
+53
+
+
+13
+56
+
+
+15
+57
+M
+48G
+484952 *
+1" (,28:5B$
+
+
+11
+53
+
+
+13
+58
+
+
+15
+59rä
+
+81720*
+1& (2
+
+81721*
+1& (2
+
+222729*
+1
+ 
+(
+
+
+223021*
+1
+ 
+(
+
+
+223234*
+1 (
+
+223221*
+1 (
+
+223221*
+1 (#
+
+223537*
+1 (#
+
+223840*
+1 (<
+
+224137*
+1 (<
+
+224345*
+15 (<
+
+224145*
+1 (%
+
+224637*
+1F (N
+
+224837*
+1S (]
+
+225037*
+1b (j
+
+353234*
+1 ("
+
+353221*
+1 ( 
+
+353221*
+1# (*

@@ -1,0 +1,387 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219993*java2.Bÿ
+M
+Hapi/src/main/java/com/microsoft/gctoolkit/event/generational/ParNew.java2
+	
+type3
+	
+MAIN4
+
+package6
+/
+*com.microsoft.gctoolkit.event.generational7
+6
+1com.microsoft.gctoolkit.event.generational.ParNew9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(10:1)-(40:2)14
+
+simple-name15
+
+ParNew16
+6
+0Recovered#typeBindingLGenerationalGCPauseEvent;018
+
+unknown19
+
+extends20
+
+
+uses21
+C
+=com.microsoft.gctoolkit.event.generational.ParNew.tlabSummary23
+
+field24
+
+private25
+
+(12:5)-(12:44)26
+
+tlabSummary27
+
+TLABSummary29
+
+is type30
+A
+;com.microsoft.gctoolkit.event.generational.ParNew.dutyCycle32
+
+(14:5)-(14:32)33
+
+	dutyCycle34
+Z
+Tcom.microsoft.gctoolkit.event.generational.ParNew#<init>(LDateTimeStamp;LGCCause;D)V36
+
+method37
+
+(16:5)-(18:6)38
++
+%Recovered#typeBindingLDateTimeStamp;040
+
+	has param41
+%
+Recovered#typeBindingLGCCause;043
+
+calls44
+
+
+references45
+r
+lcom.microsoft.gctoolkit.event.generational.ParNew#<init>(LDateTimeStamp;LGarbageCollectionTypes;LGCCause;D)V47
+
+(20:5)-(22:6)48
+4
+.Recovered#typeBindingLGarbageCollectionTypes;050
+K
+Ecom.microsoft.gctoolkit.event.generational.ParNew#recordDutyCycle(I)V52
+
+(24:5)-(26:6)53
+
+recordDutyCycle54
+G
+Acom.microsoft.gctoolkit.event.generational.ParNew#getDutyCycle()I56
+
+(28:5)-(30:6)57
+
+getDutyCycle58
+L
+Fcom.microsoft.gctoolkit.event.generational.ParNew#recordTLabSummary()V60
+
+(32:5)-(34:6)61
+
+recordTLabSummary62
+U
+Ocom.microsoft.gctoolkit.event.generational.ParNew#getTlabSummary()LTLABSummary;64
+
+(36:5)-(38:6)65
+
+getTlabSummary66
+
+returns67J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¥
+G
+8B
+8910 *
+1
+ 
+(:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+31G
+313224 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+33
+
+
+15
+34
+M
+63G
+636437 *
+1$ $(&28:5B$
+
+
+11
+12
+
+
+13
+65
+
+
+15
+66
+
+49
+495019
+
+42
+424319
+
+28
+282919
+
+17
+171819
+M
+51G
+515237 *
+1 ( 28:5B$
+
+
+11
+12
+
+
+13
+53
+
+
+15
+54
+M
+22G
+222324 *
+1 ($28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+M
+46G
+464737 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+16
+M
+55G
+555637 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+57
+
+
+15
+58
+M
+35G
+353637 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+38
+
+
+15
+16
+M
+59G
+596037 *
+1   ("28:5B$
+
+
+11
+12
+
+
+13
+61
+
+
+15
+62
+
+39
+394019r¨
+
+81720*
+1
+ 
+(5
+
+81721*
+1
+ 
+(5
+
+222830*
+1 (
+
+222821*
+1 (
+
+222821*
+1 ($
+
+353941*
+1 ( 
+
+354241*
+10 (7
+
+35844*
+1 (
+
+353930*
+1! (.
+
+353921*
+1 ( 
+
+354230*
+18 (?
+
+354221*
+10 (7
+
+35845*
+1	 (
+
+35844*
+1	 (
+
+35844*
+1	 (
+
+463941*
+1 ( 
+
+464941*
+10 (F
+
+464241*
+1Y (`
+
+46844*
+1 (
+
+463930*
+1! (.
+
+463921*
+1 ( 
+
+464930*
+1G (W
+
+464921*
+10 (F
+
+464230*
+1a (h
+
+464221*
+1Y (`
+
+51821*
+1	 (
+
+51845*
+1	 (
+
+513145*
+1 (
+
+553145*
+1 (
+
+592821*
+1!	 !(
+
+592245*
+1!	 !(
+
+632867*
+1$ $(
+
+632821*
+1$ $(
+
+632821*
+1% %(
+
+632245*
+1% %(

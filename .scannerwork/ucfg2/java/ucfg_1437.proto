@@ -1,0 +1,96 @@
+
+lcom.microsoft.gctoolkit.io.GCLogFile#getJavaVirtualMachine()Lcom/microsoft/gctoolkit/jvm/JavaVirtualMachine;E
+;api/src/main/java/com/microsoft/gctoolkit/io/GCLogFile.java7 7(3"6*}
+29 9(fg
+e
+9 9(f/&
+$com.microsoft.gctoolkit.io.GCLogFile"
+jvm"__id*"
+
+__unknown_file (
+
+%3*
+1*R
+39D 9(f<
+:
+9D 9(f
+%3"__id*"
+
+__unknown_file (
+
+%5*
+2*æ
+49" 9(AÄ~
+9& 9(?;
+%45com.microsoft.gctoolkit.jvm.UnifiedJavaVirtualMachine"5com.microsoft.gctoolkit.jvm.UnifiedJavaVirtualMachineØ
+¨
+9" 9(A
+%6"?com.microsoft.gctoolkit.jvm.UnifiedJavaVirtualMachine#<init>()V*Y
+
+__unknown_file (=
+;
+%45com.microsoft.gctoolkit.jvm.UnifiedJavaVirtualMachines
+q
+9" 9(A
+%3"__id*Y
+
+__unknown_file (=
+;
+%45com.microsoft.gctoolkit.jvm.UnifiedJavaVirtualMachine*
+2*¬
+59 9(¢ü
+9 9(
+%2boolean"1com.microsoft.gctoolkit.io.GCLogFile#isUnified()Z*D
+
+__unknown_file ((&
+$com.microsoft.gctoolkit.io.GCLogFile2isUnified()*
+3
+4*Œ
+68 8(ò
+ï
+8 8(4
+%0.com.microsoft.gctoolkit.jvm.JavaVirtualMachine"__id*M
+
+__unknown_file (1*/&
+$com.microsoft.gctoolkit.io.GCLogFile"
+jvmì
+ê
+8 8(
+%1boolean"	__compare*
+8 8(
+==*B
+8 8(6
+4
+%0.com.microsoft.gctoolkit.jvm.JavaVirtualMachine*
+8 8(
+""*
+1
+5*ï
+1: :(ò
+ï
+: :(4
+%7.com.microsoft.gctoolkit.jvm.JavaVirtualMachine"__id*M
+
+__unknown_file (1*/&
+$com.microsoft.gctoolkit.io.GCLogFile"
+jvmãà
+: :(
+%8"Ecom.microsoft.gctoolkit.jvm.JavaVirtualMachine#accepts(LDataSource;)Z*R
+
+__unknown_file (6
+4
+%7.com.microsoft.gctoolkit.jvm.JavaVirtualMachine*D
+
+__unknown_file ((&
+$com.microsoft.gctoolkit.io.GCLogFile2accepts(LDataSource;)ò
+ï
+; ;(4
+%9.com.microsoft.gctoolkit.jvm.JavaVirtualMachine"__id*M
+
+__unknown_file (1*/&
+$com.microsoft.gctoolkit.io.GCLogFile"
+jvm"B
+; ;(6
+4
+%9.com.microsoft.gctoolkit.jvm.JavaVirtualMachineB(&
+$com.microsoft.gctoolkit.io.GCLogFileH

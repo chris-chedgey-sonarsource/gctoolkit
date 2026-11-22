@@ -1,0 +1,450 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217008*java2.Bª
+n
+iIT/src/main/java/com/microsoft/gctoolkit/integration/aggregation/HeapOccupancyAfterCollectionSummary.java2
+	
+type3
+	
+MAIN4
+
+package6
+4
+/com.microsoft.gctoolkit.integration.aggregation7
+X
+Scom.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummary9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(11:1)-(38:2)14
+
+simple-name15
+)
+#HeapOccupancyAfterCollectionSummary16
+E
+?Recovered#typeBindingLHeapOccupancyAfterCollectionAggregation;018
+
+unknown19
+
+extends20
+
+Collates22
+
+annotated by23
+&
+ Recovered#typeBindingLCollates;025
+
+
+uses26
+\
+Vcom.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionAggregator28
+f
+`com.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummary.aggregations30
+
+field31
+
+private32
+
+(14:5)-(14:99)33
+
+aggregations34
+
+java.util.Map36
+
+is type37
+:
+4com.microsoft.gctoolkit.event.GarbageCollectionTypes39
+?
+9com.microsoft.gctoolkit.integration.collections.XYDataSet41
+,
+&java.util.concurrent.ConcurrentHashMap43
+
+calls44
+°
+©com.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummary#addDataPoint(Lcom/microsoft/gctoolkit/event/GarbageCollectionTypes;LDateTimeStamp;J)V46
+
+method47
+
+(16:5)-(18:6)48
+
+addDataPoint49
+
+	has param50
++
+%Recovered#typeBindingLDateTimeStamp;052
+
+
+references53
+j
+dcom.microsoft.gctoolkit.integration.collections.XYDataSet#add(Ljava/lang/Number;Ljava/lang/Number;)V55
+
+returns56
+f
+`java.util.Map#computeIfAbsent(Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;58
+n
+hcom.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummary#get()Ljava/util/Map;60
+
+(20:5)-(22:6)61
+	
+get62
+g
+acom.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummary#hasWarning()Z64
+
+(24:5)-(27:6)65
+
+
+hasWarning66
+
+java.lang.Override67
+d
+^com.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummary#isEmpty()Z70
+
+(29:5)-(32:6)71
+
+isEmpty72
+
+java.util.Map#isEmpty()Z74
+v
+pcom.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummary#toString()Ljava/lang/String;76
+
+(34:5)-(37:6)77
+
+toString78
+
+java.lang.String80
+
+java.util.Map#size()I82J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jç
+
+21
+212219
+
+57
+575847
+U
+63O
+636447 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+65
+
+
+15
+66R
+
+67
+
+68
+686719
+U
+75O
+757647 *
+1# #(28:5B$
+
+
+11
+12
+
+
+13
+77
+
+
+15
+78R
+
+67
+M
+29G
+293031 *
+1: (F28:5B$
+
+
+11
+32
+
+
+13
+33
+
+
+15
+34
+M
+45G
+454647 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+49
+
+54
+545547
+U
+69O
+697047 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+71
+
+
+15
+72R
+
+67
+
+27
+272819
+
+42
+424319
+
+17
+171819
+G
+8B
+8910 *
+1 (1:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+59G
+596047 *
+13 (628:5B$
+
+
+11
+12
+
+
+13
+61
+
+
+15
+62
+
+81
+818247
+
+38
+383919
+
+40
+404119
+
+35
+353619
+
+24
+242519
+
+79
+798019
+
+73
+737447
+
+51
+515219rÜ
+
+
+81720*
+1: (a
+
+82123*
+1 (8
+
+82426*
+1 (
+
+
+82726*
+1 (1
+
+81726*
+1: (a
+
+293537*
+1 (9
+
+293526*
+1 (
+
+293826*
+1 (-
+
+294026*
+1/ (8
+
+293526*
+1: (F
+
+294244*
+1M (^
+
+453850*
+1 (4
+
+455150*
+1= (J
+
+453837*
+15 (;
+
+453826*
+1 (4
+
+455137*
+1K (T
+
+455126*
+1= (J
+
+454053*
+1	 (I
+
+455444*
+1F (I
+
+454056*
+1	 (%
+
+453553*
+1	 (%
+
+455744*
+1 (%
+
+452953*
+1	 (
+
+453526*
+1	 (
+
+452953*
+1	 (
+
+453837*
+1. (1
+
+454044*
+19 (B
+
+593556*
+1 (2
+
+593526*
+1 (
+
+593826*
+1 (&
+
+594026*
+1( (1
+
+593526*
+1 (
+
+592953*
+1 (
+
+636823*
+1 (
+
+636826*
+1 (
+
+696823*
+1 (
+
+696826*
+1 (
+
+693553*
+1 ($
+
+697344*
+1 ($
+
+692953*
+1 (
+
+693526*
+1 (
+
+692953*
+1 (
+
+757956*
+1# #(
+
+756823*
+1" "(
+
+756826*
+1" "(
+
+757926*
+1# #(
+
+753553*
+1$ $(0
+
+758144*
+1$, $(0
+
+752953*
+1$ $(+
+
+753526*
+1$ $(+
+
+752953*
+1$ $(+

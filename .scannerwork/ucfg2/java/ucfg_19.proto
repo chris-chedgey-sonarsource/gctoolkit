@@ -1,0 +1,158 @@
+
+¤com.microsoft.gctoolkit.parser.unittests.ParserTest#testUnifiedG1GCSingleFile(Ljava/nio/file/Path;)Lcom/microsoft/gctoolkit/parser/unittests/ParserTest$TestResults;Y
+Mparser/src/test/java/com/microsoft/gctoolkit/parser/unittests/ParserTest.java“ “()"1*ø
+1
+”6 ”(:lj
+
+”& ”(50
+%0*com.microsoft.gctoolkit.io.SingleGCLogFile"*com.microsoft.gctoolkit.io.SingleGCLogFileé
+æ
+
+”" ”(;
+%1"Hcom.microsoft.gctoolkit.io.SingleGCLogFile#<init>(Ljava/nio/file/Path;)V*N
+
+__unknown_file (2
+0
+%0*com.microsoft.gctoolkit.io.SingleGCLogFile*8
+
+__unknown_file (
+
+pathjava.nio.file.Pathœ
+™
+
+” ”(<5
+logfile*com.microsoft.gctoolkit.io.SingleGCLogFile"__id*N
+
+__unknown_file (2
+0
+%0*com.microsoft.gctoolkit.io.SingleGCLogFileŸ
+œ
+
+•$ •(@
+%2"^com.microsoft.gctoolkit.parser.unittests.ParserTest#getJVMConfiguration(LGCLogFile;)LDiarizer;*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.unittests.ParserTest*S
+
+__unknown_file (7
+5
+logfile*com.microsoft.gctoolkit.io.SingleGCLogFileV
+T
+
+• •(A
+jvmConfigurationDiarizer"__id*"
+
+__unknown_file (
+
+%2xv
+
+–' –(86
+%30com.microsoft.gctoolkit.parser.UnifiedG1GCParser"0com.microsoft.gctoolkit.parser.UnifiedG1GCParser§
+¤
+
+–# –(:
+%4":com.microsoft.gctoolkit.parser.UnifiedG1GCParser#<init>()V*T
+
+__unknown_file (8
+6
+%30com.microsoft.gctoolkit.parser.UnifiedG1GCParser§
+¤
+
+– –(;:
+parser0com.microsoft.gctoolkit.parser.UnifiedG1GCParser"__id*T
+
+__unknown_file (8
+6
+%30com.microsoft.gctoolkit.parser.UnifiedG1GCParser—”
+
+—& —(1E
+%5?com.microsoft.gctoolkit.parser.unittests.ParserTest$TestResults"?com.microsoft.gctoolkit.parser.unittests.ParserTest$TestResultsú
+÷
+
+—" —(3
+%6"~com.microsoft.gctoolkit.parser.unittests.ParserTest$TestResults#<init>(Lcom/microsoft/gctoolkit/parser/unittests/ParserTest;)V*c
+
+__unknown_file (G
+E
+%5?com.microsoft.gctoolkit.parser.unittests.ParserTest$TestResultsÊ
+Ç
+
+— —(4N
+testResults?com.microsoft.gctoolkit.parser.unittests.ParserTest$TestResults"__id*c
+
+__unknown_file (G
+E
+%5?com.microsoft.gctoolkit.parser.unittests.ParserTest$TestResults‘Ž
+
+˜ ˜(%
+
+%7void"ncom.microsoft.gctoolkit.parser.UnifiedG1GCParser#publishTo(Lcom/microsoft/gctoolkit/message/JVMEventChannel;)V*X
+
+__unknown_file (<
+:
+parser0com.microsoft.gctoolkit.parser.UnifiedG1GCParser*l
+
+__unknown_file (P
+N
+testResults?com.microsoft.gctoolkit.parser.unittests.ParserTest$TestResults2<publishTo(Lcom/microsoft/gctoolkit/message/JVMEventChannel;)ßÜ
+
+™ ™(1
+%8":com.microsoft.gctoolkit.parser.GCLogParser#diary(LDiary;)V*X
+
+__unknown_file (<
+:
+parser0com.microsoft.gctoolkit.parser.UnifiedG1GCParser*"
+
+__unknown_file (
+""2diary(LDiary;)ÛØ
+
+š š(
+%9java.util.stream.Stream"Lcom.microsoft.gctoolkit.io.SingleGCLogFile#stream()Ljava/util/stream/Stream;*S
+
+__unknown_file (7
+5
+logfile*com.microsoft.gctoolkit.io.SingleGCLogFile2stream()¬
+©
+
+š š()"
+%10java.util.function.Function"__declareFunction*d
+
+__unknown_file (HF
+D__sonar_lambda_5$com.microsoft.gctoolkit.parser.unittests.ParserTest§¤
+
+š š(*
+%11java.util.stream.Stream"Sjava.util.stream.Stream#map(Ljava/util/function/Function;)Ljava/util/stream/Stream;*;
+
+__unknown_file (
+
+%9java.util.stream.Stream*@
+
+__unknown_file ($
+"
+%10java.util.function.Function2"map(Ljava/util/function/Function;)¬
+©
+
+š3 š(B"
+%12java.util.function.Consumer"__declareFunction*d
+
+__unknown_file (HF
+D__sonar_lambda_6$com.microsoft.gctoolkit.parser.unittests.ParserTest…‚
+
+š š(C
+%13void"?java.util.stream.Stream#forEach(Ljava/util/function/Consumer;)V*<
+
+__unknown_file ( 
+
+%11java.util.stream.Stream*@
+
+__unknown_file ($
+"
+%12java.util.function.Consumer2&forEach(Ljava/util/function/Consumer;)"^
+
+› ›(P
+N
+testResults?com.microsoft.gctoolkit.parser.unittests.ParserTest$TestResults:(
+
+“* “(3
+pathjava.nio.file.PathB75
+3com.microsoft.gctoolkit.parser.unittests.ParserTest

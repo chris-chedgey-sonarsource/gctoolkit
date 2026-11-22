@@ -1,0 +1,420 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217340*java2.B®
+O
+Japi/src/main/java/com/microsoft/gctoolkit/parser/datatype/TripleState.java2
+	
+type3
+	
+MAIN4
+
+package6
+,
+'com.microsoft.gctoolkit.parser.datatype7
+8
+3com.microsoft.gctoolkit.parser.datatype.TripleState9
+
+
+enum10
+
+access11
+
+public12
+
+
+full-range13
+
+(10:1)-(48:2)14
+
+simple-name15
+
+TripleState16
+x
+rcom.microsoft.gctoolkit.parser.datatype.TripleState#values()[Lcom/microsoft/gctoolkit/parser/datatype/TripleState;18
+
+method19
+
+values20
+‹
+„com.microsoft.gctoolkit.parser.datatype.TripleState#valueOf(Ljava/lang/String;)Lcom/microsoft/gctoolkit/parser/datatype/TripleState;22
+
+valueOf23
+A
+;com.microsoft.gctoolkit.parser.datatype.TripleState.UNKNOWN25
+
+field26
+
+(11:5)-(11:13)27
+
+UNKNOWN28
+
+calls29
+>
+8com.microsoft.gctoolkit.parser.datatype.TripleState.TRUE31
+
+(12:5)-(12:10)32
+
+
+TRUE33
+?
+9com.microsoft.gctoolkit.parser.datatype.TripleState.FALSE35
+
+(13:5)-(13:11)36
+
+FALSE37
+y
+scom.microsoft.gctoolkit.parser.datatype.TripleState#valueOf(Z)Lcom/microsoft/gctoolkit/parser/datatype/TripleState;39
+
+(20:5)-(22:6)40
+
+returns41
+
+
+uses42
+
+
+references43
+D
+>com.microsoft.gctoolkit.parser.datatype.TripleState#isKnown()Z45
+
+(27:5)-(29:6)46
+
+isKnown47
+C
+=com.microsoft.gctoolkit.parser.datatype.TripleState#isTrue()Z49
+
+(34:5)-(36:6)50
+
+isTrue51
+D
+>com.microsoft.gctoolkit.parser.datatype.TripleState#isFalse()Z53
+
+(41:5)-(43:6)54
+
+isFalse55
+V
+Pcom.microsoft.gctoolkit.parser.datatype.TripleState#toString()Ljava/lang/String;57
+
+(45:5)-(47:6)58
+
+toString59
+
+java.lang.String61
+
+unknown62
+H
+Bjava.lang.String#toLowerCase(Ljava/util/Locale;)Ljava/lang/String;64
+
+java.lang.Enum66
+-
+'java.lang.Enum#name()Ljava/lang/String;68
+
+java.util.Locale70
+
+java.util.Locale.ROOT72J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j›
+A
+21;
+212219 *
+1
+ 
+(28:5B
+
+
+13
+14
+
+
+15
+23
+M
+38G
+383919 *
+1 (&28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+23
+M
+44G
+444519 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+46
+
+
+15
+47
+G
+8B
+8910 *
+1
+ 
+(:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+A
+24;
+242526 *
+1 (28:5B
+
+
+13
+27
+
+
+15
+28
+A
+17;
+171819 *
+1
+ 
+(28:5B
+
+
+13
+14
+
+
+15
+20
+M
+56G
+565719 *
+1- -(28:5B$
+
+
+11
+12
+
+
+13
+58
+
+
+15
+59
+A
+34;
+343526 *
+1 (
+28:5B
+
+
+13
+36
+
+
+15
+37
+M
+52G
+525319 *
+1) )(28:5B$
+
+
+11
+12
+
+
+13
+54
+
+
+15
+55
+
+63
+636419
+
+65
+656662
+
+69
+697062
+A
+30;
+303126 *
+1 (	28:5B
+
+
+13
+32
+
+
+15
+33
+
+67
+676819
+M
+48G
+484919 *
+1" "(28:5B$
+
+
+11
+12
+
+
+13
+50
+
+
+15
+51
+
+60
+606162
+
+71
+717262rì
+
+24829*
+1 (
+
+24829*
+1 (
+
+30829*
+1 (	
+
+30829*
+1 (	
+
+34829*
+1 (
+
+
+34829*
+1 (
+
+
+38841*
+1 (
+
+38842*
+1 (
+
+38842*
+1 (
+
+383043*
+1 (
+
+38842*
+1! (&
+
+383443*
+1! (&
+
+44842*
+1 (
+
+44843*
+1 (
+
+44842*
+1 (
+
+442443*
+1 (
+
+48842*
+1# #(
+
+48843*
+1# #(
+
+48842*
+1# #(
+
+483043*
+1# #(
+
+52842*
+1* *(
+
+52843*
+1* *(
+
+52842*
+1* *(
+
+523443*
+1* *(
+
+566041*
+1- -(
+
+566042*
+1- -(
+
+566041*
+1. .('
+
+566043*
+1. .('
+
+566329*
+1. .('
+
+566041*
+1. .(
+
+566543*
+1. .(
+
+566729*
+1. .(
+
+56843*
+1. .(
+
+56842*
+1. .(
+
+56843*
+1. .(
+
+566942*
+1.( .(.
+
+566942*
+1./ .(3
+
+567143*
+1./ .(3

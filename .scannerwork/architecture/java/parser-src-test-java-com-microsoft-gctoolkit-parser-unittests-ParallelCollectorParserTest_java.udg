@@ -1,0 +1,482 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218155*java2.BÕ
+c
+^parser/src/test/java/com/microsoft/gctoolkit/parser/unittests/ParallelCollectorParserTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+-
+(com.microsoft.gctoolkit.parser.unittests7
+I
+Dcom.microsoft.gctoolkit.parser.unittests.ParallelCollectorParserTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(14:1)-(73:2)14
+
+simple-name15
+!
+ParallelCollectorParserTest16
+(
+"Recovered#typeBindingLParserTest;018
+
+unknown19
+
+extends20
+
+
+uses21
+n
+hcom.microsoft.gctoolkit.parser.unittests.ParallelCollectorParserTest#testForDetailsTenuringGCCause170()V23
+
+method24
+
+(16:5)-(28:6)25
+&
+ testForDetailsTenuringGCCause17026
+
+
+Test28
+
+annotated by29
+"
+Recovered#typeBindingLTest;031
+
+java.lang.String33
+
+is type34
+d
+^com.microsoft.gctoolkit.parser.unittests.ParallelCollectorParserTest.detailsTenuringGCCause17036
+
+
+references37
+
+java.nio.file.Path39
+)
+#Recovered#typeBindingLTestResults;041
+
+returns42
+
+java.io.File44
+6
+0java.io.File#getAbsolutePath()Ljava/lang/String;46
+
+calls47
+/
+)java.nio.file.Path#toFile()Ljava/io/File;49
+…
+com.microsoft.gctoolkit.parser.unittests.ParallelCollectorParserTest.detailsTenuringGCCause170CountsNumberOfDifferentCollectors51
+j
+dcom.microsoft.gctoolkit.parser.unittests.ParallelCollectorParserTest.detailsTenuringGCCause170Counts53
+
+java.io.IOException55
+
+java.lang.Throwable57
+8
+2java.lang.Throwable#getMessage()Ljava/lang/String;59
+
+field60
+
+private61
+
+(29:5)-(32:7)62
+
+detailsTenuringGCCause17063
+
+(34:5)-(38:7)64
+@
+:detailsTenuringGCCause170CountsNumberOfDifferentCollectors65
+
+(40:5)-(44:7)66
+%
+detailsTenuringGCCause170Counts67
+\
+Vcom.microsoft.gctoolkit.parser.unittests.ParallelCollectorParserTest#testForDetails()V69
+
+(46:5)-(58:6)70
+
+testForDetails71
+R
+Lcom.microsoft.gctoolkit.parser.unittests.ParallelCollectorParserTest.details73
+m
+gcom.microsoft.gctoolkit.parser.unittests.ParallelCollectorParserTest.detailsNumberOfDifferentCollectors75
+X
+Rcom.microsoft.gctoolkit.parser.unittests.ParallelCollectorParserTest.detailsCounts77
+
+(60:5)-(62:7)78
+
+details79
+
+(64:5)-(67:7)80
+(
+"detailsNumberOfDifferentCollectors81
+
+(69:5)-(72:7)82
+
+detailsCounts83J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j±
+
+56
+565719
+M
+74G
+747560 *
+1@  @(B28:5B$
+
+
+11
+61
+
+
+13
+80
+
+
+15
+81
+G
+8B
+8910 *
+1 ():5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+54
+545519
+
+58
+585924
+
+43
+434419
+
+17
+171819
+M
+68G
+686924 *
+1/ /(28:5B$
+
+
+11
+12
+
+
+13
+70
+
+
+15
+71
+M
+52G
+525360 *
+1(" ((A28:5B$
+
+
+11
+61
+
+
+13
+66
+
+
+15
+67
+
+45
+454624
+M
+76G
+767760 *
+1E" E(/28:5B$
+
+
+11
+61
+
+
+13
+82
+
+
+15
+83
+M
+22G
+222324 *
+1 (128:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+26
+
+27
+272819
+M
+72G
+727360 *
+1<# <(*28:5B$
+
+
+11
+61
+
+
+13
+78
+
+
+15
+79
+
+40
+404119
+M
+35G
+353660 *
+1# (<28:5B$
+
+
+11
+61
+
+
+13
+62
+
+
+15
+63
+
+48
+484924
+
+30
+303119
+
+32
+323319
+M
+50G
+505160 *
+1"  "(Z28:5B$
+
+
+11
+61
+
+
+13
+64
+
+
+15
+65
+
+38
+383919r´
+
+81720*
+12 (<
+
+81721*
+12 (<
+
+222729*
+1 (
+
+
+223021*
+1 (
+
+
+223234*
+1 (
+
+223221*
+1 (
+
+223221*
+1 (6
+
+223537*
+1 (6
+
+223834*
+1 (
+
+223821*
+1 (
+
+224034*
+1 ((
+
+224021*
+1 (
+
+223242*
+1  (=
+
+224337*
+1  (=
+
+224547*
+1. (=
+
+224342*
+1  (+
+
+223837*
+1  (+
+
+224847*
+1% (+
+
+225037*
+1M (‡
+
+225237*
+1Œ («
+
+225434*
+1" (%
+
+225421*
+1 (!
+
+223242*
+1 ($
+
+225637*
+1 ($
+
+225847*
+1 ($
+
+353234*
+1 ("
+
+353221*
+1 ( 
+
+353221*
+1# (<
+
+682729*
+1. .(
+
+
+683021*
+1. .(
+
+
+683234*
+11 1(
+
+683221*
+11 1(
+
+683221*
+11 1($
+
+687237*
+11 1($
+
+683834*
+13 3(
+
+683821*
+13 3(
+
+684034*
+14 4((
+
+684021*
+14 4(
+
+683242*
+15  5(=
+
+684337*
+15  5(=
+
+684547*
+15. 5(=
+
+684342*
+15  5(+
+
+683837*
+15  5(+
+
+684847*
+15% 5(+
+
+687437*
+15M 5(o
+
+687637*
+15t 5(
+
+685434*
+16" 6(%
+
+685421*
+16 6(!
+
+683242*
+17 7($
+
+685637*
+17 7($
+
+685847*
+17 7($
+
+723234*
+1< <("
+
+723221*
+1< <( 
+
+723221*
+1<# <(*

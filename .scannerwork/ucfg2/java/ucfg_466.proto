@@ -1,0 +1,40 @@
+
+scom.microsoft.gctoolkit.parser.datatype.TripleState#valueOf(Z)Lcom/microsoft/gctoolkit/parser/datatype/TripleState;T
+Japi/src/main/java/com/microsoft/gctoolkit/parser/datatype/TripleState.java (%"2"3*±
+2  (%q
+o
+  (%9
+%23com.microsoft.gctoolkit.parser.datatype.TripleState"__id*"
+
+__unknown_file (
+""§
+¤
+  (%9
+%03com.microsoft.gctoolkit.parser.datatype.TripleState"__id*W
+
+__unknown_file (;
+9
+%23com.microsoft.gctoolkit.parser.datatype.TripleState*
+1*±
+3 (q
+o
+ (9
+%13com.microsoft.gctoolkit.parser.datatype.TripleState"__id*"
+
+__unknown_file (
+""§
+¤
+ (9
+%03com.microsoft.gctoolkit.parser.datatype.TripleState"__id*W
+
+__unknown_file (;
+9
+%13com.microsoft.gctoolkit.parser.datatype.TripleState*
+1*V
+1 (&"G
+ (&;
+9
+%03com.microsoft.gctoolkit.parser.datatype.TripleState:
+& (3
+valuebooleanB7"5
+3com.microsoft.gctoolkit.parser.datatype.TripleStateH

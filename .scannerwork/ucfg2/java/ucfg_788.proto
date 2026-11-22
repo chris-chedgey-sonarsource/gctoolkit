@@ -1,0 +1,45 @@
+
+Scom.microsoft.gctoolkit.parser.collection.RuleSet#stream()Ljava/util/stream/Stream;U
+Kparser/src/main/java/com/microsoft/gctoolkit/parser/collection/RuleSet.javax x($"1*¢
+1y y(®
+«
+y y("<
+%06com.microsoft.gctoolkit.parser.collection.RuleSet$Node"__id*[
+
+__unknown_file (?*=3
+1com.microsoft.gctoolkit.parser.collection.RuleSet"
+head©
+¦
+y$ y(4"
+%1java.util.function.Predicate"__declareFunction*c
+
+__unknown_file (GE
+C__sonar_lambda_71$com.microsoft.gctoolkit.parser.collection.RuleSet­
+ª
+y6 y(T&
+%2 java.util.function.UnaryOperator"__declareFunction*c
+
+__unknown_file (GE
+C__sonar_lambda_72$com.microsoft.gctoolkit.parser.collection.RuleSetØ
+Õ
+y y(U
+%4java.util.stream.Stream"Œjava.util.stream.Stream#iterate(Ljava/lang/Object;Ljava/util/function/Predicate;Ljava/util/function/UnaryOperator;)Ljava/util/stream/Stream;*7
+
+__unknown_file ("
+java.util.stream.Stream*Z
+
+__unknown_file (>
+<
+%06com.microsoft.gctoolkit.parser.collection.RuleSet$Node*@
+
+__unknown_file ($
+"
+%1java.util.function.Predicate*D
+
+__unknown_file ((
+&
+%2 java.util.function.UnaryOperator"+
+y y(V
+
+%4java.util.stream.StreamB53
+1com.microsoft.gctoolkit.parser.collection.RuleSetH

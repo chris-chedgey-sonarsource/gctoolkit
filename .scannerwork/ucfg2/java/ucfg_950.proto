@@ -1,0 +1,23 @@
+
+~com.microsoft.gctoolkit.event.zgc.ZGCPauseTypes#fromLabel(Ljava/lang/String;)Lcom/microsoft/gctoolkit/event/zgc/ZGCPauseTypes;P
+Fapi/src/main/java/com/microsoft/gctoolkit/event/zgc/ZGCPauseTypes.java  ()"1*»
+1 ("æ
+ã
+ (H5
+%0/com.microsoft.gctoolkit.event.zgc.ZGCPauseTypes"pcom.microsoft.gctoolkit.event.LabelledGCEventType#fromLabel(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;*Q
+
+__unknown_file (5"3
+1com.microsoft.gctoolkit.event.LabelledGCEventType*"
+
+__unknown_file (
+""*7
+
+__unknown_file (
+
+labeljava.lang.String"C
+ (I7
+5
+%0/com.microsoft.gctoolkit.event.zgc.ZGCPauseTypes:%
+* (6
+labeljava.lang.StringB3"1
+/com.microsoft.gctoolkit.event.zgc.ZGCPauseTypesH

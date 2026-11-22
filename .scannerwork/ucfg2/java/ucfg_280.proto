@@ -1,0 +1,33 @@
+
+šcom.microsoft.gctoolkit.parser.G1GCForwardReference#evacuateCSetPhaseDuration(Ljava/lang/String;)Lcom/microsoft/gctoolkit/event/UnifiedStatisticalSummary;Y
+Mparser/src/main/java/com/microsoft/gctoolkit/parser/G1GCForwardReference.java¹ ¹(7"1*Ë
+1
+º º()Ÿ
+œ
+
+º º()
+%0java.util.Map"__id*s
+
+__unknown_file (W*U5
+3com.microsoft.gctoolkit.parser.G1GCForwardReference"
+evacuateCSetPhaseDurationsÈ
+Å
+
+º º(8=
+%17com.microsoft.gctoolkit.event.UnifiedStatisticalSummary"__mapGet*1
+
+__unknown_file (
+
+%0java.util.Map*;
+
+__unknown_file (
+
+	phaseNamejava.lang.String"M
+
+º º(9?
+=
+%17com.microsoft.gctoolkit.event.UnifiedStatisticalSummary:+
+
+¹8 ¹(H
+	phaseNamejava.lang.StringB75
+3com.microsoft.gctoolkit.parser.G1GCForwardReference

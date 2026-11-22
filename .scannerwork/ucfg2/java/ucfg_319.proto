@@ -1,0 +1,47 @@
+
+dcom.microsoft.gctoolkit.io.SingleGCLogFile#getMetaData()Lcom/microsoft/gctoolkit/io/LogFileMetadata;K
+Aapi/src/main/java/com/microsoft/gctoolkit/io/SingleGCLogFile.java& &(&"3*ˆ
+2(1 ((5r
+p
+( ((6:,
+*com.microsoft.gctoolkit.io.SingleGCLogFile"
+
+metadata"__id*"
+
+__unknown_file (
+""*
+1*ì
+3' '(r
+p
+' '(
+%0"__id*X
+
+__unknown_file (<*:,
+*com.microsoft.gctoolkit.io.SingleGCLogFile"
+
+metadataY
+W
+' '(
+%1"	__compare*
+' '(
+==*
+' '(
+
+%0*
+' '(
+""*
+1
+2*•
+1* *(r
+p
+* *(
+%2"__id*X
+
+__unknown_file (<*:,
+*com.microsoft.gctoolkit.io.SingleGCLogFile"
+
+metadata"
+* *(
+
+%2B.,
+*com.microsoft.gctoolkit.io.SingleGCLogFileH

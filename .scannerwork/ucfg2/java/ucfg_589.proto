@@ -1,0 +1,125 @@
+
+…com.microsoft.gctoolkit.sample.collections.XYDataSet#scaleAndTranslateXAxis(DD)Lcom/microsoft/gctoolkit/sample/collections/XYDataSet;X
+Nsample/src/main/java/com/microsoft/gctoolkit/sample/collections/XYDataSet.java? ?(+"5*Û
+2A A(
+}
+A A(G
+	dataPoint:com.microsoft.gctoolkit.sample.collections.XYDataSet$Point"__id*"
+
+__unknown_file (
+""º
+·
+A A(G
+	dataPoint:com.microsoft.gctoolkit.sample.collections.XYDataSet$Point"
+__arrayGet*2
+
+__unknown_file (
+
+%2java.util.List*"
+
+__unknown_file (
+""*
+1
+3*¼
+
+3B( B(-éæ
+B0 B(@
+%3java.lang.Number"Scom.microsoft.gctoolkit.sample.collections.XYDataSet$Point#getX()Ljava/lang/Number;*e
+
+__unknown_file (I
+G
+	dataPoint:com.microsoft.gctoolkit.sample.collections.XYDataSet$Point2getX()€~
+B0 B(N
+%4double"java.lang.Number#doubleValue()D*4
+
+__unknown_file (
+
+%3java.lang.Number2doubleValue()u
+s
+B( B(N
+%5double"__calculate*
+B. B(/
+**
+B( B(-
+
+scaledouble*
+B0 B(N
+
+%4doublev
+t
+B' B(X
+%6double"__calculate*
+BP B(Q
++*
+B' B(O
+
+%5double*
+BR B(X
+
+offsetdouble[
+Y
+B B(Y
+scaledXCoordinatedouble"__id**
+
+__unknown_file (
+
+%6doubleéæ
+C4 C(D
+%7java.lang.Number"Scom.microsoft.gctoolkit.sample.collections.XYDataSet$Point#getY()Ljava/lang/Number;*e
+
+__unknown_file (I
+G
+	dataPoint:com.microsoft.gctoolkit.sample.collections.XYDataSet$Point2getY()þû
+C C(E
+
+%8void"_com.microsoft.gctoolkit.sample.collections.XYDataSet#add(Ljava/lang/Number;Ljava/lang/Number;)V*f
+
+__unknown_file (J
+H
+translatedSeries4com.microsoft.gctoolkit.sample.collections.XYDataSet*9
+
+__unknown_file (
+
+scaledXCoordinatedouble*4
+
+__unknown_file (
+
+%7java.lang.Number2)add(Ljava/lang/Number;Ljava/lang/Number;)*
+2*¦
+4A A()
+Œ
+A A()
+%2java.util.List"__id*d
+
+__unknown_file (H*F6
+4com.microsoft.gctoolkit.sample.collections.XYDataSet"
+
+dataSeries*
+2*þ
+5@% @(4~|
+@) @(2:
+%04com.microsoft.gctoolkit.sample.collections.XYDataSet"4com.microsoft.gctoolkit.sample.collections.XYDataSet­
+ª
+@% @(4
+%1">com.microsoft.gctoolkit.sample.collections.XYDataSet#<init>()V*X
+
+__unknown_file (<
+:
+%04com.microsoft.gctoolkit.sample.collections.XYDataSet·
+´
+@ @(5H
+translatedSeries4com.microsoft.gctoolkit.sample.collections.XYDataSet"__id*X
+
+__unknown_file (<
+:
+%04com.microsoft.gctoolkit.sample.collections.XYDataSet*
+4*e
+1E E("V
+E E( J
+H
+translatedSeries4com.microsoft.gctoolkit.sample.collections.XYDataSet:
+?, ?(9
+scaledouble:
+?: ?(G
+offsetdoubleB86
+4com.microsoft.gctoolkit.sample.collections.XYDataSetH

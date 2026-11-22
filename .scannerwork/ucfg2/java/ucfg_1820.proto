@@ -1,0 +1,47 @@
+
+C__sonar_lambda_138$com.microsoft.gctoolkit.parser.diary.TestLogFileT
+Jparser/src/test/java/com/microsoft/gctoolkit/parser/diary/TestLogFile.java% %(O"1*ã
+1%. %(2O
+M
+%5 %(C
+%19java.lang.String"__id*"
+
+__unknown_file (
+""~
+|
+%. %(C
+%20java.lang.String"__concat*&
+%. %(2
+
+pathjava.lang.String*%
+%5 %(C
+
+%19java.lang.Stringƒ
+€
+%. %(N
+%21java.lang.String"__concat*%
+%. %(C
+
+%20java.lang.String**
+%F %(N
+
+fileNamejava.lang.String/-
+%) %(-
+%22java.io.File"java.io.File¨
+¥
+%% %(O
+%23"(java.io.File#<init>(Ljava/lang/String;)V*1
+
+__unknown_file (
+
+%22java.io.File*5
+
+__unknown_file (
+
+%21java.lang.String"!
+%% %(O
+
+%22java.io.File:$
+% %(!
+pathjava.lang.StringB42
+0com.microsoft.gctoolkit.parser.diary.TestLogFile

@@ -1,0 +1,50 @@
+
+3com.microsoft.gctoolkit.jvm.Diary#isVersionKnown()ZD
+8api/src/main/java/com/microsoft/gctoolkit/jvm/Diary.java„ „(!"6*Ã
+2
+…@ …(Oª§
+
+…@ …(Q
+%3boolean"4com.microsoft.gctoolkit.jvm.Diary#isPre70_40Known()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isPre70_40Known()*
+1*¼
+3
+…3 …(:š—
+
+…3 …(<
+%2boolean",com.microsoft.gctoolkit.jvm.Diary#isJDK70()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2	isJDK70()*
+1
+2*¸
+5
+…% …(,š—
+
+…% …(.
+%1boolean",com.microsoft.gctoolkit.jvm.Diary#isJDK80()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2	isJDK80()*
+
+1
+3*Õ
+6
+… …(¬©
+
+… …(!
+%0boolean"5com.microsoft.gctoolkit.jvm.Diary#isUnifiedLogging()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isUnifiedLogging()*
+1
+3
+5*%
+1
+… …(S"
+
+… …(S
+""B%#
+!com.microsoft.gctoolkit.jvm.DiaryHX

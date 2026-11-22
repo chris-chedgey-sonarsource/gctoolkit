@@ -1,0 +1,21 @@
+
+:com.microsoft.gctoolkit.parser.collection.MRUQueue#size()IV
+Lparser/src/main/java/com/microsoft/gctoolkit/parser/collection/MRUQueue.java# #("1*©
+1$ $(ç
+ä
+$ $(
+%0java.util.HashMap"__id*_
+
+__unknown_file (C*A4
+2com.microsoft.gctoolkit.parser.collection.MRUQueue"	
+entriesqo
+$ $(	
+%1int"java.util.HashMap#size()I*5
+
+__unknown_file (
+
+%0java.util.HashMap2size()"
+$ $(
+	
+%1intB64
+2com.microsoft.gctoolkit.parser.collection.MRUQueueHX

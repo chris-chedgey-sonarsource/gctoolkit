@@ -1,0 +1,188 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218276*java2.B£
+C
+>api/src/main/java/com/microsoft/gctoolkit/message/Channel.java2
+	
+type3
+	
+MAIN4
+
+package6
+$
+com.microsoft.gctoolkit.message7
+,
+'com.microsoft.gctoolkit.message.Channel9
+
+	interface10
+
+access11
+
+public12
+
+
+full-range13
+
+(3:1)-(7:2)14
+
+simple-name15
+
+Channel16
+
+ChannelListener18
+
+unknown19
+
+	has param20
+
+L22
+
+
+uses23
+R
+Lcom.microsoft.gctoolkit.message.Channel#registerListener(LChannelListener;)V25
+
+method26
+
+(4:5)-(4:39)27
+
+registerListener28
+
+is type29
+W
+Qcom.microsoft.gctoolkit.message.Channel#publish(LChannelName;Ljava/lang/Object;)V31
+
+(5:5)-(5:50)32
+
+publish33
+)
+#Recovered#typeBindingLChannelName;035
+
+M37
+6
+0com.microsoft.gctoolkit.message.Channel#close()V39
+
+(6:5)-(6:18)40
+
+close41J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j†
+
+17
+171819
+M
+30G
+303126 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+33
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+24G
+242526 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+27
+
+
+15
+28
+
+34
+343519
+M
+38G
+383926 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+41
+
+21
+212219
+
+36
+363719r¦
+
+81720*
+1& (8
+
+82123*
+1 (
+
+81723*
+1& (5
+
+242120*
+1 (
+
+242129*
+1 (%
+
+242123*
+1 (
+
+303420*
+1 (
+
+303620*
+1' ((
+
+303429*
+1 (%
+
+303423*
+1 (
+
+303629*
+1) (0

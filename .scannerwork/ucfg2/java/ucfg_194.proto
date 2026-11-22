@@ -1,0 +1,64 @@
+
+Fcom.microsoft.gctoolkit.parser.PreUnifiedG1GCParser#%field_initializerW
+Mparser/src/main/java/com/microsoft/gctoolkit/parser/PreUnifiedG1GCParser.java5 5(!"1*ì
+1
+__unknown_file (hf
+C, C(2/
+%0)com.microsoft.gctoolkit.event.g1gc.G1Trap")com.microsoft.gctoolkit.event.g1gc.G1Trapó
+î
+C( C(4
+%1"3com.microsoft.gctoolkit.event.g1gc.G1Trap#<init>()V*M
+
+__unknown_file (1
+/
+%0)com.microsoft.gctoolkit.event.g1gc.G1Trap£
+†
+C C(5?5
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser"
+trap"__id*M
+
+__unknown_file (1
+/
+%0)com.microsoft.gctoolkit.event.g1gc.G1Trap´
+®
+D. D(27
+%21com.microsoft.gctoolkit.event.g1gc.G1GCPauseEvent"__id*]
+
+__unknown_file (A*?5
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser"
+trap∑
+¥
+D D(3K5
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser"
+forwardReference"__id*U
+
+__unknown_file (9
+7
+%21com.microsoft.gctoolkit.event.g1gc.G1GCPauseEventjh
+M@ M(W0
+%3*java.util.concurrent.ConcurrentLinkedQueue"*java.util.concurrent.ConcurrentLinkedQueueô
+ñ
+M< M(Y
+%4"4java.util.concurrent.ConcurrentLinkedQueue#<init>()V*N
+
+__unknown_file (2
+0
+%3*java.util.concurrent.ConcurrentLinkedQueueß
+§
+M M(ZB5
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser"	
+backlog"__id*N
+
+__unknown_file (2
+0
+%3*java.util.concurrent.ConcurrentLinkedQueueè
+å
+« «(ÅS5
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser"
+corruptedApplicationTime"__id*"
+
+__unknown_file (
+"""
+5 Õ	(
+implicit returnB75
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser

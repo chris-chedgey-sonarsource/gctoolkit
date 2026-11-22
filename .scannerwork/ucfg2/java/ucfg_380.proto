@@ -1,0 +1,15 @@
+
+Hcom.microsoft.gctoolkit.io.LogFileMetadata#getPath()Ljava/nio/file/Path;K
+Aapi/src/main/java/com/microsoft/gctoolkit/io/LogFileMetadata.java   ("1*»
+1! !(ƒ
+€
+! !(
+%0java.nio.file.Path"__id*T
+
+__unknown_file (8*6,
+*com.microsoft.gctoolkit.io.LogFileMetadata"
+path"&
+! !(
+
+%0java.nio.file.PathB.,
+*com.microsoft.gctoolkit.io.LogFileMetadataH

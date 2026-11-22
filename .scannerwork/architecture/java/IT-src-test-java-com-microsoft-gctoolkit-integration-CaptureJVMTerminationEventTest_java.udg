@@ -1,0 +1,786 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219358*java2.Bæ
+]
+XIT/src/test/java/com/microsoft/gctoolkit/integration/CaptureJVMTerminationEventTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+(
+#com.microsoft.gctoolkit.integration7
+G
+Bcom.microsoft.gctoolkit.integration.CaptureJVMTerminationEventTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(25:1)-(109:2)14
+
+simple-name15
+$
+CaptureJVMTerminationEventTest16
+	
+Tag18
+
+unknown19
+
+annotated by20
+!
+Recovered#typeBindingLTag;022
+
+
+uses23
+T
+Ncom.microsoft.gctoolkit.integration.CaptureJVMTerminationEventTest#testMain()V25
+
+method26
+
+(28:5)-(32:6)27
+
+testMain28
+
+
+Test30
+"
+Recovered#typeBindingLTest;032
+
+java.nio.file.Path34
+
+is type35
+
+returns36
+
+java.io.File38
+
+
+references39
+/
+)java.io.File#toPath()Ljava/nio/file/Path;41
+
+calls42
+8
+2com.microsoft.gctoolkit.integration.io.TestLogFile44
+P
+Jcom.microsoft.gctoolkit.integration.io.TestLogFile#getFile()Ljava/io/File;46
+e
+_com.microsoft.gctoolkit.integration.CaptureJVMTerminationEventTest#analyze(Ljava/lang/String;)V48
+
+java.lang.String50
+5
+/java.nio.file.Path#toString()Ljava/lang/String;52
+
+(34:5)-(71:6)53
+
+analyze54
+
+	has param55
+*
+$com.microsoft.gctoolkit.io.GCLogFile57
+V
+Pjava.nio.file.Path#of(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;59
+'
+!Recovered#typeBindingLGCToolKit;061
+4
+.com.microsoft.gctoolkit.jvm.JavaVirtualMachine63
+g
+acom.microsoft.gctoolkit.integration.CaptureJVMTerminationEventTest$JVMTerminationEventAggregation65
+A
+;Recovered#typeBindingLHeapOccupancyAfterCollectionSummary;067
+
+java.io.IOException69
+
+java.lang.Throwable71
+8
+2java.lang.Throwable#getMessage()Ljava/lang/String;73
+
+java.util.Optional75
+0
+*java.util.Optional#get()Ljava/lang/Object;77
+j
+dcom.microsoft.gctoolkit.jvm.JavaVirtualMachine#getAggregation(Ljava/lang/Class;)Ljava/util/Optional;79
+
+java.lang.Exception81
+
+DateTimeStamp83
+…
+com.microsoft.gctoolkit.integration.CaptureJVMTerminationEventTest$JVMTerminationEventAggregation#getStartTime()LDateTimeStamp;85
+f
+`com.microsoft.gctoolkit.integration.CaptureJVMTerminationEventTest$JVMEventTerminationAggregator87
+
+(73:4)-(84:6)88
+#
+JVMEventTerminationAggregator89
+(
+"Recovered#typeBindingLAggregator;091
+
+extends92
+
+
+Aggregates94
+(
+"Recovered#typeBindingLAggregates;096
+Ô
+Ícom.microsoft.gctoolkit.integration.CaptureJVMTerminationEventTest$JVMEventTerminationAggregator#<init>(Lcom/microsoft/gctoolkit/integration/CaptureJVMTerminationEventTest$JVMTerminationEventAggregation;)V98
+
+(76:9)-(79:10)99
+-
+&Recovered#typeBindingLJVMTermination;0101
+‚
+{com.microsoft.gctoolkit.integration.CaptureJVMTerminationEventTest$JVMEventTerminationAggregator#process(LJVMTermination;)V103
+
+private104
+
+(81:9)-(83:10)105
+
+process106
+
+(86:5)-(108:6)107
+%
+JVMTerminationEventAggregation108
+5
+.com.microsoft.gctoolkit.aggregator.Aggregation110
+
+Collates112
+'
+ Recovered#typeBindingLCollates;0114
+r
+kcom.microsoft.gctoolkit.integration.CaptureJVMTerminationEventTest$JVMTerminationEventAggregation.startTime116
+
+field117
+
+	protected118
+
+(89:9)-(89:33)119
+
+	startTime120
+
+(91:9)-(93:10)121
+
+getStartTime122
+‹
+ƒcom.microsoft.gctoolkit.integration.CaptureJVMTerminationEventTest$JVMTerminationEventAggregation#recordStartTime(LDateTimeStamp;)V124
+
+(95:9)-(97:10)125
+
+recordStartTime126
+,
+%Recovered#typeBindingLDateTimeStamp;0128
+v
+ocom.microsoft.gctoolkit.integration.CaptureJVMTerminationEventTest$JVMTerminationEventAggregation#hasWarning()Z130
+
+(99:9)-(102:10)131
+
+
+hasWarning132
+
+java.lang.Override133
+s
+lcom.microsoft.gctoolkit.integration.CaptureJVMTerminationEventTest$JVMTerminationEventAggregation#isEmpty()Z136
+
+(104:9)-(107:10)137
+
+isEmpty138J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j
+
+70
+707119
+
+111
+11111219
+
+62
+626319
+
+45
+454626
+
+134
+13413319
+G
+8B
+8910 *
+1 (,:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+86G
+868710 *
+1J J(628:5B$
+
+
+11
+12
+
+
+13
+88
+
+
+15
+89
+
+43
+434419
+P
+84J
+848526 *
+1[ [(*264:5B&
+
+
+11
+12
+
+13
+121
+
+15
+122
+
+78
+787926
+N
+97H
+979826 *
+1L L(-286:5B$
+
+
+11
+12
+
+
+13
+99
+
+
+15
+89
+
+72
+727326
+
+95
+959619
+
+100
+10010119
+
+66
+666719
+
+21
+212219
+
+29
+293019
+\
+135U
+13513626 *
+1i i(264:5B&
+
+
+11
+12
+
+13
+137
+
+15
+138R
+
+133
+
+49
+495019
+T
+102M
+10210326 *
+1Q Q(286:5B'
+
+11
+104
+
+13
+105
+
+15
+106
+\
+129U
+12913026 *
+1d d("264:5B&
+
+
+11
+12
+
+13
+131
+
+15
+132R
+
+133
+
+33
+333419
+M
+24G
+242526 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+27
+
+
+15
+28
+
+58
+585926
+U
+115N
+115116117 *
+1Y Y( 264:5B'
+
+11
+118
+
+13
+119
+
+15
+120
+
+68
+686919
+
+76
+767726
+
+60
+606119
+
+37
+373819
+
+80
+808119
+
+40
+404126
+
+56
+565719
+M
+47G
+474826 *
+1" "(28:5B$
+
+
+11
+12
+
+
+13
+53
+
+
+15
+54
+
+51
+515226
+
+90
+909119
+
+93
+939419
+S
+123L
+12312426 *
+1_ _($264:5B&
+
+
+11
+12
+
+13
+125
+
+15
+126
+
+109
+10911019
+
+82
+828319
+
+31
+313219
+
+74
+747519
+
+113
+11311419
+
+17
+171819
+
+127
+12712819
+O
+64I
+646510 *
+1W W(728:5B&
+
+
+11
+12
+
+13
+107
+
+15
+108rÅ
+
+81720*
+1 (
+
+82123*
+1 (
+
+242920*
+1 (
+
+
+243123*
+1 (
+
+
+243335*
+1 (
+
+243323*
+1	 (
+
+243336*
+1 (V
+
+243739*
+1 (V
+
+244042*
+1P (V
+
+243736*
+1 (M
+
+244339*
+1 (M
+
+244542*
+1F (M
+
+244342*
+1 ($
+
+24839*
+1	 (
+
+244742*
+1	 (
+
+244936*
+1 (
+
+243339*
+1 (
+
+245142*
+1 (
+
+474955*
+1" "(
+
+474935*
+1"  "()
+
+474923*
+1" "(
+
+475635*
+1( ((
+
+475623*
+1(	 ((
+
+473336*
+1(1 ((8
+
+473339*
+1(1 ((8
+
+475842*
+1(6 ((8
+
+473323*
+1(1 ((5
+
+476035*
+1) )(
+
+476023*
+1)	 )(
+
+476235*
+15 5(#
+
+476223*
+15	 5(
+
+476435*
+16( 6(>
+
+476423*
+16	 6('
+
+476439*
+16	 6('
+
+476635*
+17- 7(P
+
+476623*
+17	 7(,
+
+476442*
+19+ 9(I
+
+476835*
+1; ;(
+
+476823*
+1; ;(
+
+474936*
+1< <(
+
+477039*
+1< <(
+
+477242*
+1< <(
+
+476436*
+1?& ?(f
+
+477439*
+1?& ?(f
+
+477642*
+1?c ?(f
+
+477436*
+1?& ?(<
+
+476239*
+1?& ?(<
+
+477842*
+1?. ?(<
+
+476423*
+1?= ?([
+
+476439*
+1?= ?([
+
+477436*
+1@3 @(I
+
+476239*
+1@3 @(I
+
+477842*
+1@; @(I
+
+476623*
+1@J @(m
+
+478035*
+1A A(
+
+478023*
+1A A(
+
+474936*
+1B B(
+
+477039*
+1B B(
+
+477242*
+1B B(
+
+478236*
+1D* D(M
+
+476439*
+1D* D(M
+
+478442*
+1DA D(M
+
+869092*
+1J? J(i
+
+869320*
+1I I(¹
+
+869523*
+1I I(
+
+869023*
+1J? J(I
+
+866423*
+1JJ J(h
+
+866439*
+1JJ J(h
+
+976455*
+1L. L(L
+
+978642*
+1L L(-
+
+976435*
+1LM L(X
+
+976423*
+1L. L(L
+
+976439*
+1L. L(L
+
+9710023*
+1N N($
+
+978623*
+1N, N(0
+
+978639*
+1N, N(0
+
+10210055*
+1Q Q(,
+
+10210035*
+1Q- Q(2
+
+10210023*
+1Q Q(,
+
+6410992*
+1W@ W(K
+
+6411120*
+1V V(3
+
+6411323*
+1V V(
+
+648623*
+1V V(,
+
+648639*
+1V V(,
+
+6410923*
+1W@ W(K
+
+1158235*
+1Y	 Y(
+
+1158223*
+1Y	 Y(
+
+1158223*
+1Y Y( 
+
+848236*
+1[ [(
+
+848223*
+1[ [(
+
+848223*
+1\ \(
+
+8411539*
+1\ \(
+
+12312755*
+1_% _(2
+
+12312735*
+1_3 _(7
+
+12312723*
+1_% _(2
+
+1238223*
+1` `(
+
+12311539*
+1` `(
+
+12913420*
+1c	 c(
+
+12913423*
+1c
+ c(
+
+13513420*
+1h	 h(
+
+13513423*
+1h
+ h(

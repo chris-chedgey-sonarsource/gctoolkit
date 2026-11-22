@@ -1,0 +1,27 @@
+
+__sonar_lambda_73$R
+Hapi/src/main/java/com/microsoft/gctoolkit/event/LabelledGCEventType.java (A"1*±
+1" ((¬©
+" (3
+%3java.lang.String"Ncom.microsoft.gctoolkit.event.LabelledGCEventType#getLabel()Ljava/lang/String;*)
+
+__unknown_file (
+
+gcTypeE2
+getLabel()ÕÒ
+" (A
+%4boolean",java.lang.String#equals(Ljava/lang/Object;)Z*4
+
+__unknown_file (
+
+%3java.lang.String*7
+
+__unknown_file (
+
+labeljava.lang.String2equals(Ljava/lang/Object;)"
+" (A
+
+%4boolean:
+ (
+gcTypeEB5"3
+1com.microsoft.gctoolkit.event.LabelledGCEventType

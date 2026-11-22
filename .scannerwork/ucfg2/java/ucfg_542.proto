@@ -1,0 +1,22 @@
+
+Qcom.microsoft.gctoolkit.parser.collection.MRUQueue#iterator()Ljava/util/Iterator;V
+Lparser/src/main/java/com/microsoft/gctoolkit/parser/collection/MRUQueue.java` `("1*ö
+1a a(
+Š
+a a(
+%0java.util.LinkedList"__id*\
+
+__unknown_file (@*>4
+2com.microsoft.gctoolkit.parser.collection.MRUQueue"
+keys®«
+a a(
+%1java.util.Iterator"?java.util.AbstractSequentialList#iterator()Ljava/util/Iterator;*8
+
+__unknown_file (
+
+%0java.util.LinkedList2
+iterator()"&
+a a(
+
+%1java.util.IteratorB64
+2com.microsoft.gctoolkit.parser.collection.MRUQueueH

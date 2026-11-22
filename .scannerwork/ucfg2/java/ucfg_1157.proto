@@ -1,0 +1,42 @@
+
+Pcom.microsoft.gctoolkit.parser.AbstractLogTrace#getDateStamp()Ljava/lang/String;S
+Iparser/src/main/java/com/microsoft/gctoolkit/parser/AbstractLogTrace.javaF F("3*‰
+2H H(Ž
+‹
+H H(
+%2java.util.regex.Matcher"__id*Z
+
+__unknown_file (>*<1
+/com.microsoft.gctoolkit.parser.AbstractLogTrace"
+traceÂ¿
+H H(!
+%3java.lang.String"2java.util.regex.Matcher#group(I)Ljava/lang/String;*;
+
+__unknown_file (
+
+%2java.util.regex.Matcher* 
+
+__unknown_file (22group(I)"$
+H H("
+
+%3java.lang.String*²
+3G G(Ž
+‹
+G G(
+%0java.util.regex.Matcher"__id*Z
+
+__unknown_file (>*<1
+/com.microsoft.gctoolkit.parser.AbstractLogTrace"
+trace
+G G(
+%1boolean"java.util.regex.Matcher#find()Z*;
+
+__unknown_file (
+
+%0java.util.regex.Matcher2find()*
+1
+2*!
+1J J("
+J J(
+""B31
+/com.microsoft.gctoolkit.parser.AbstractLogTraceH

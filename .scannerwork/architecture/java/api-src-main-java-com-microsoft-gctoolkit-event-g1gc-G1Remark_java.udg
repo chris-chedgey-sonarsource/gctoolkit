@@ -1,0 +1,358 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219442*java2.BÎ
+G
+Bapi/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1Remark.java2
+	
+type3
+	
+MAIN4
+
+package6
+'
+"com.microsoft.gctoolkit.event.g1gc7
+0
++com.microsoft.gctoolkit.event.g1gc.G1Remark9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(10:1)-(39:2)14
+
+simple-name15
+
+G1Remark16
+)
+#Recovered#typeBindingLG1RealPause;018
+
+unknown19
+
+extends20
+
+
+uses21
+I
+Ccom.microsoft.gctoolkit.event.g1gc.G1Remark.referenceProcessingTime23
+
+field24
+
+private25
+
+(12:5)-(12:51)26
+
+referenceProcessingTime27
+E
+?com.microsoft.gctoolkit.event.g1gc.G1Remark.finalizeMarkingTime29
+
+(13:5)-(13:47)30
+
+finalizeMarkingTime31
+?
+9com.microsoft.gctoolkit.event.g1gc.G1Remark.unloadingTime33
+
+(14:5)-(14:41)34
+
+unloadingTime35
+L
+Fcom.microsoft.gctoolkit.event.g1gc.G1Remark#<init>(LDateTimeStamp;DD)V37
+
+method38
+
+(16:5)-(19:6)39
++
+%Recovered#typeBindingLDateTimeStamp;041
+
+	has param42
+
+calls43
+
+is type44
+
+
+references45
+N
+Hcom.microsoft.gctoolkit.event.g1gc.G1Remark#<init>(LDateTimeStamp;DDDD)V47
+
+(21:5)-(25:6)48
+O
+Icom.microsoft.gctoolkit.event.g1gc.G1Remark#getReferenceProcessingTime()D50
+
+(27:5)-(29:6)51
+ 
+getReferenceProcessingTime52
+K
+Ecom.microsoft.gctoolkit.event.g1gc.G1Remark#getFinalizeMarkingTime()D54
+
+(31:5)-(33:6)55
+
+getFinalizeMarkingTime56
+E
+?com.microsoft.gctoolkit.event.g1gc.G1Remark#getUnloadingTime()D58
+
+(35:5)-(37:6)59
+
+getUnloadingTime60J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jé
+M
+46G
+464738 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+16
+
+17
+171819
+M
+36G
+363738 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+39
+
+
+15
+16
+M
+57G
+575838 *
+1# #(#28:5B$
+
+
+11
+12
+
+
+13
+59
+
+
+15
+60
+M
+22G
+222324 *
+1 (+28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+M
+28G
+282924 *
+1 ('28:5B$
+
+
+11
+25
+
+
+13
+30
+
+
+15
+31
+M
+32G
+323324 *
+1 (!28:5B$
+
+
+11
+25
+
+
+13
+34
+
+
+15
+35
+G
+8B
+8910 *
+1
+ 
+(:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+49G
+495038 *
+1 (-28:5B$
+
+
+11
+12
+
+
+13
+51
+
+
+15
+52
+M
+53G
+535438 *
+1 ()28:5B$
+
+
+11
+12
+
+
+13
+55
+
+
+15
+56
+
+40
+404119r²
+
+81720*
+1
+ 
+(*
+
+81721*
+1
+ 
+(*
+
+364042*
+1 ("
+
+36843*
+1 (
+
+364044*
+1# (,
+
+364021*
+1 ("
+
+36821*
+1	 (
+
+36845*
+1	 (
+
+362245*
+1 (%
+
+464042*
+1 ("
+
+46843*
+1 (
+
+464044*
+1# (,
+
+464021*
+1 ("
+
+46845*
+1	 (
+
+46843*
+1	 (
+
+46843*
+1	 (
+
+46821*
+1	 (
+
+46845*
+1	 (
+
+462845*
+1 (!
+
+46821*
+1	 (
+
+46845*
+1	 (
+
+463245*
+1 (
+
+49821*
+1 (
+
+49845*
+1 (
+
+492245*
+1 (,
+
+53821*
+1   (
+
+53845*
+1   (
+
+532845*
+1   ((
+
+57821*
+1$ $(
+
+57845*
+1$ $(
+
+573245*
+1$ $("

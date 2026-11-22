@@ -1,0 +1,15 @@
+
+Qcom.microsoft.gctoolkit.io.GCLogFileZipSegment#getSegmentName()Ljava/lang/String;O
+Eapi/src/main/java/com/microsoft/gctoolkit/io/GCLogFileZipSegment.java5 5( "1*Â
+16 6(Œ
+‰
+6 6(
+%0java.lang.String"__id*_
+
+__unknown_file (C*A0
+.com.microsoft.gctoolkit.io.GCLogFileZipSegment"
+segmentName"$
+6 6( 
+
+%0java.lang.StringB20
+.com.microsoft.gctoolkit.io.GCLogFileZipSegmentH

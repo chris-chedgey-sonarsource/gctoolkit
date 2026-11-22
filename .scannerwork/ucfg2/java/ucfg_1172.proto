@@ -1,0 +1,85 @@
+
+Ncom.microsoft.gctoolkit.parser.GenerationalForwardReference#%field_initializer_
+Uparser/src/main/java/com/microsoft/gctoolkit/parser/GenerationalForwardReference.java ()"1*³
+1
+__unknown_file (€
+~
+ (+H=
+;com.microsoft.gctoolkit.parser.GenerationalForwardReference"
+young"__id*"
+
+__unknown_file (
+""ƒ
+€
+ (-J=
+;com.microsoft.gctoolkit.parser.GenerationalForwardReference"	
+tenured"__id*"
+
+__unknown_file (
+""
+}
+ (*G=
+;com.microsoft.gctoolkit.parser.GenerationalForwardReference"
+heap"__id*"
+
+__unknown_file (
+""…
+‚
+ (-L=
+;com.microsoft.gctoolkit.parser.GenerationalForwardReference"
+	metaspace"__id*"
+
+__unknown_file (
+""‰
+†
+ (1P=
+;com.microsoft.gctoolkit.parser.GenerationalForwardReference"
+nonClassspace"__id*"
+
+__unknown_file (
+""†
+ƒ
+* *(.M=
+;com.microsoft.gctoolkit.parser.GenerationalForwardReference"
+
+classspace"__id*"
+
+__unknown_file (
+""b`
++9 +(L,
+%0&java.util.concurrent.ConcurrentHashMap"&java.util.concurrent.ConcurrentHashMap‘
+Ž
++5 +(N
+%1"0java.util.concurrent.ConcurrentHashMap#<init>()V*J
+
+__unknown_file (.
+,
+%0&java.util.concurrent.ConcurrentHashMap°
+­
++ +(OO=
+;com.microsoft.gctoolkit.parser.GenerationalForwardReference"
+remarkPhases"__id*J
+
+__unknown_file (.
+,
+%0&java.util.concurrent.ConcurrentHashMapb`
+,3 ,(F,
+%2&java.util.concurrent.ConcurrentHashMap"&java.util.concurrent.ConcurrentHashMap‘
+Ž
+,/ ,(H
+%3"0java.util.concurrent.ConcurrentHashMap#<init>()V*J
+
+__unknown_file (.
+,
+%2&java.util.concurrent.ConcurrentHashMapª
+§
+, ,(II=
+;com.microsoft.gctoolkit.parser.GenerationalForwardReference"
+phases"__id*J
+
+__unknown_file (.
+,
+%2&java.util.concurrent.ConcurrentHashMap"
+ n(
+implicit returnB?=
+;com.microsoft.gctoolkit.parser.GenerationalForwardReference

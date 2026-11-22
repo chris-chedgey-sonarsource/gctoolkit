@@ -1,0 +1,21 @@
+
+=com.microsoft.gctoolkit.parser.AbstractLogTrace#groupCount()IS
+Iparser/src/main/java/com/microsoft/gctoolkit/parser/AbstractLogTrace.java ("1*Ä
+1 (Ž
+‹
+ (
+%0java.util.regex.Matcher"__id*Z
+
+__unknown_file (>*<1
+/com.microsoft.gctoolkit.parser.AbstractLogTrace"
+traceŠ‡
+ (!	
+%1int"%java.util.regex.Matcher#groupCount()I*;
+
+__unknown_file (
+
+%0java.util.regex.Matcher2groupCount()"
+ ("
+	
+%1intB31
+/com.microsoft.gctoolkit.parser.AbstractLogTraceHX

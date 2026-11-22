@@ -1,0 +1,565 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219576*java2.BÊ
+B
+=sample/src/main/java/com/microsoft/gctoolkit/sample/Main.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.microsoft.gctoolkit.sample7
+(
+#com.microsoft.gctoolkit.sample.Main9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(16:1)-(105:2)14
+
+simple-name15
+
+
+Main16
+D
+>com.microsoft.gctoolkit.sample.Main#main([Ljava/lang/String;)V18
+
+method19
+
+(18:5)-(32:6)20
+
+
+main21
+
+java.lang.String23
+
+unknown24
+
+	has param25
+
+is type26
+
+
+uses27
+
+java.io.IOException29
+
+returns30
+
+java.lang.System32
+
+
+references33
+Z
+Tjava.lang.System#getProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;35
+
+calls36
+
+ARG_037
+
+	gcLogFile38
+!
+java.lang.String#isBlank()Z40
+(
+"java.lang.IllegalArgumentException42
+
+java.nio.file.Files44
+U
+Ojava.nio.file.Files#notExists(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z46
+
+java.nio.file.Path48
+V
+Pjava.nio.file.Path#of(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;50
+V
+Pjava.lang.String#format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;52
+
+File %s not found.53
+F
+@com.microsoft.gctoolkit.sample.Main#analyze(Ljava/lang/String;)V55
+
+(34:5)-(88:6)56
+
+analyze57
+*
+$com.microsoft.gctoolkit.io.GCLogFile59
+'
+!Recovered#typeBindingLGCToolKit;061
+4
+.com.microsoft.gctoolkit.jvm.JavaVirtualMachine63
+
+java.util.Optional65
+j
+dcom.microsoft.gctoolkit.jvm.JavaVirtualMachine#getAggregation(Ljava/lang/Class;)Ljava/util/Optional;67
+T
+Ncom.microsoft.gctoolkit.sample.aggregation.HeapOccupancyAfterCollectionSummary69
+:
+4Recovered#typeBindingLCollectionCycleCountsSummary;071
+A
+;com.microsoft.gctoolkit.sample.aggregation.PauseTimeSummary73
+:
+4com.microsoft.gctoolkit.sample.Main.initialMarkCount75
+
+field76
+
+private77
+
+(90:5)-(90:38)78
+
+initialMarkCount79
+5
+/com.microsoft.gctoolkit.sample.Main.remarkCount81
+
+(91:5)-(91:33)82
+
+remarkCount83
+5
+/com.microsoft.gctoolkit.sample.Main.defNewCount85
+
+(92:5)-(92:33)86
+
+defNewCount87
+@
+:com.microsoft.gctoolkit.sample.Main#getInitialMarkCount()I89
+
+(94:5)-(96:6)90
+
+getInitialMarkCount91
+;
+5com.microsoft.gctoolkit.sample.Main#getRemarkCount()I93
+
+(98:5)-(100:6)94
+
+getRemarkCount95
+;
+5com.microsoft.gctoolkit.sample.Main#getDefNewCount()I97
+
+(102:5)-(104:6)98
+
+getDefNewCount99J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j½
+
+39
+394019
+
+62
+626324
+
+31
+313224
+
+34
+343519
+
+66
+666719
+
+70
+707124
+
+51
+515219
+M
+84G
+848576 *
+1\ \(28:5B$
+
+
+11
+77
+
+
+13
+86
+
+
+15
+87
+M
+54G
+545519 *
+1" "(28:5B$
+
+
+11
+12
+
+
+13
+56
+
+
+15
+57
+
+72
+727324
+M
+80G
+808176 *
+1[ [(28:5B$
+
+
+11
+77
+
+
+13
+82
+
+
+15
+83
+M
+96G
+969719 *
+1f f(28:5B$
+
+
+11
+12
+
+
+13
+98
+
+
+15
+99
+M
+17G
+171819 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+20
+
+
+15
+21
+M
+74G
+747576 *
+1Z Z(!28:5B$
+
+
+11
+77
+
+
+13
+78
+
+
+15
+79
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+22
+222324
+
+47
+474824
+
+49
+495019
+
+43
+434424
+M
+92G
+929319 *
+1b b(28:5B$
+
+
+11
+12
+
+
+13
+94
+
+
+15
+95
+
+28
+282924
+
+41
+414224
+
+60
+606124
+
+45
+454619
+
+58
+585924
+M
+88G
+888919 *
+1^ ^(#28:5B$
+
+
+11
+12
+
+
+13
+90
+
+
+15
+91
+
+64
+646524
+
+68
+686924r©
+
+172225*
+1 (%
+
+172226*
+1& (*
+
+172227*
+1 (#
+
+172827*
+13 (>
+
+172226*
+1 (
+
+172227*
+1	 (
+
+172226*
+1 (
+
+172227*
+1	 (
+
+172230*
+1 (.
+
+173133*
+1 (.
+'
+173436*
+1# (.2
+
+
+37
+38
+
+173127*
+1 ("
+
+172233*
+1 (
+
+173936*
+1 (
+
+174136*
+1 (/
+
+174333*
+1 (
+
+174536*
+1 (
+
+174327*
+1 (
+
+174730*
+1 ($
+
+174733*
+1 ($
+
+174936*
+1" ($
+
+174727*
+1 (!
+
+174136*
+1 (/
+
+172230*
+10 (=
+
+172233*
+10 (=
+'
+175136*
+17 (=2
+
+
+37
+53
+
+172227*
+10 (6
+
+17826*
+1 (
+
+17827*
+1	 (
+
+17836*
+1 (
+
+17833*
+1	 (
+
+175436*
+1 (
+
+542225*
+1" "(
+
+542226*
+1"  "()
+
+542227*
+1" "(
+
+542827*
+1"2 "(=
+
+545826*
+1( ((
+
+545827*
+1(	 ((
+
+544730*
+1(1 ((8
+
+544733*
+1(1 ((8
+
+544936*
+1(6 ((8
+
+544727*
+1(1 ((5
+
+546026*
+1) )(
+
+546027*
+1)	 )(
+
+546226*
+15 5(#
+
+546227*
+15	 5(
+
+542226*
+18 8(
+
+542227*
+18	 8(
+
+546430*
+19	 9(
+
+546233*
+19	 9(
+
+546636*
+19 9(
+
+546827*
+19  9(C
+
+546827*
+1: :(9
+
+546426*
+1O0 O(7
+
+546427*
+1O	 O(
+
+547027*
+1O O(.
+
+546430*
+1O: O(P
+
+546233*
+1O: O(P
+
+546636*
+1OB O(P
+
+547027*
+1OQ O(m
+
+546430*
+1R	 R(
+
+546233*
+1R	 R(
+
+546636*
+1R R(
+
+547227*
+1R  R(0
+
+887433*
+1_ _( 
+
+928033*
+1c c(
+
+968433*
+1g g(

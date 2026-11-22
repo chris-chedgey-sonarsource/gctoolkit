@@ -1,0 +1,329 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218093*java2.BŽ
+S
+Napi/src/main/java/com/microsoft/gctoolkit/event/SurvivorMemoryPoolSummary.java2
+	
+type3
+	
+MAIN4
+
+package6
+"
+com.microsoft.gctoolkit.event7
+<
+7com.microsoft.gctoolkit.event.SurvivorMemoryPoolSummary9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(35:2)14
+
+simple-name15
+
+SurvivorMemoryPoolSummary16
+W
+Qcom.microsoft.gctoolkit.event.SurvivorMemoryPoolSummary.occupancyBeforeCollection18
+
+field19
+
+private20
+
+(7:5)-(7:50)21
+
+occupancyBeforeCollection22
+V
+Pcom.microsoft.gctoolkit.event.SurvivorMemoryPoolSummary.occupancyAfterCollection24
+
+(8:5)-(8:49)25
+
+occupancyAfterCollection26
+B
+<com.microsoft.gctoolkit.event.SurvivorMemoryPoolSummary.size28
+
+(9:5)-(9:29)29
+
+
+size30
+I
+Ccom.microsoft.gctoolkit.event.SurvivorMemoryPoolSummary#<init>(JJ)V32
+
+method33
+
+(11:5)-(15:6)34
+
+calls35
+
+
+uses36
+
+
+references37
+J
+Dcom.microsoft.gctoolkit.event.SurvivorMemoryPoolSummary#<init>(JJJ)V39
+
+(17:5)-(21:6)40
+]
+Wcom.microsoft.gctoolkit.event.SurvivorMemoryPoolSummary#getOccupancyBeforeCollection()J42
+
+(23:5)-(25:6)43
+"
+getOccupancyBeforeCollection44
+\
+Vcom.microsoft.gctoolkit.event.SurvivorMemoryPoolSummary#getOccupancyAfterCollection()J46
+
+(27:5)-(29:6)47
+!
+getOccupancyAfterCollection48
+H
+Bcom.microsoft.gctoolkit.event.SurvivorMemoryPoolSummary#getSize()J50
+
+(31:5)-(33:6)51
+
+getSize52J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÁ
+M
+27G
+272819 *
+1	 	(28:5B$
+
+
+11
+20
+
+
+13
+29
+
+
+15
+30
+M
+23G
+232419 *
+1 (028:5B$
+
+
+11
+20
+
+
+13
+25
+
+
+15
+26
+M
+31G
+313233 *
+1 (%28:5B$
+
+
+11
+12
+
+
+13
+34
+
+
+15
+16
+M
+41G
+414233 *
+1 (-28:5B$
+
+
+11
+12
+
+
+13
+43
+
+
+15
+44
+M
+45G
+454633 *
+1 (,28:5B$
+
+
+11
+12
+
+
+13
+47
+
+
+15
+48
+M
+17G
+171819 *
+1 (128:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+M
+49G
+495033 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+51
+
+
+15
+52
+M
+38G
+383933 *
+1 (%28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+16
+G
+8B
+8910 *
+1 (':5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16rû
+
+31835*
+1 (%
+
+31836*
+1	 (
+
+31837*
+1	 (
+
+311737*
+1 ('
+
+31836*
+1	 (
+
+31837*
+1	 (
+
+312337*
+1 (&
+
+31836*
+1	 (
+
+31837*
+1	 (
+
+312737*
+1 (
+
+38835*
+1 (%
+
+38836*
+1	 (
+
+38837*
+1	 (
+
+381737*
+1 ('
+
+38836*
+1	 (
+
+38837*
+1	 (
+
+382337*
+1 (&
+
+38836*
+1	 (
+
+38837*
+1	 (
+
+382737*
+1 (
+
+41836*
+1 (
+
+41837*
+1 (
+
+411737*
+1 (.
+
+45836*
+1 (
+
+45837*
+1 (
+
+452337*
+1 (-
+
+49836*
+1   (
+
+49837*
+1   (
+
+492737*
+1   (

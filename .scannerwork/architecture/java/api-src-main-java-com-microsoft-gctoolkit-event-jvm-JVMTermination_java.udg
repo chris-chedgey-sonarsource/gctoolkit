@@ -1,0 +1,284 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571216916*java2.BÃ	
+L
+Gapi/src/main/java/com/microsoft/gctoolkit/event/jvm/JVMTermination.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.jvm7
+5
+0com.microsoft.gctoolkit.event.jvm.JVMTermination9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(36:2)14
+
+simple-name15
+
+JVMTermination16
+0
+*com.microsoft.gctoolkit.event.jvm.JVMEvent18
+
+unknown19
+
+extends20
+
+
+uses21
+G
+Acom.microsoft.gctoolkit.event.jvm.JVMTermination.timeOfFirstEvent23
+
+field24
+
+private25
+
+(9:5)-(9:44)26
+
+timeOfFirstEvent27
+
+DateTimeStamp29
+
+is type30
+^
+Xcom.microsoft.gctoolkit.event.jvm.JVMTermination#<init>(LDateTimeStamp;LDateTimeStamp;)V32
+
+method33
+
+(23:5)-(26:6)34
++
+%Recovered#typeBindingLDateTimeStamp;036
+
+	has param37
+
+calls38
+
+
+references39
+a
+[com.microsoft.gctoolkit.event.jvm.JVMTermination#getTimeOfTerminationEvent()LDateTimeStamp;41
+
+(28:5)-(30:6)42
+
+getTimeOfTerminationEvent43
+
+returns44
+R
+Lcom.microsoft.gctoolkit.event.jvm.JVMEvent#getDateTimeStamp()LDateTimeStamp;46
+[
+Ucom.microsoft.gctoolkit.event.jvm.JVMTermination#getTimeOfFirstEvent()LDateTimeStamp;48
+
+(32:5)-(34:6)49
+
+getTimeOfFirstEvent50J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÕ
+M
+22G
+222324 *
+1	 	(+28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+M
+47G
+474833 *
+1   (-28:5B$
+
+
+11
+12
+
+
+13
+49
+
+
+15
+50
+M
+31G
+313233 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+34
+
+
+15
+16
+
+17
+171819
+M
+40G
+404133 *
+1 (328:5B$
+
+
+11
+12
+
+
+13
+42
+
+
+15
+43
+
+28
+282919
+
+45
+454633
+
+35
+353619
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16rò
+
+81720*
+1% (-
+
+81721*
+1% (-
+
+222830*
+1	 	(
+
+222821*
+1	 	(
+
+222821*
+1	 	(+
+
+313537*
+1 ((
+
+313537*
+1H (U
+
+31838*
+1 (
+
+313530*
+1) (F
+
+313521*
+1 ((
+
+313530*
+1V (f
+
+313521*
+1H (U
+
+311739*
+1	 (
+
+311738*
+1	 (
+
+311738*
+1	 (
+
+31821*
+1	 (
+
+31839*
+1	 (
+
+312821*
+1 (
+
+312239*
+1 (
+
+402844*
+1 (
+
+402821*
+1 (
+
+402844*
+1 (&
+
+401739*
+1 (&
+
+404538*
+1 (&
+
+40839*
+1 (
+
+401721*
+1 (
+
+40839*
+1 (
+
+472844*
+1   (
+
+472821*
+1   (
+
+47821*
+1! !(
+
+47839*
+1! !(
+
+472821*
+1! !(%
+
+472239*
+1! !(%

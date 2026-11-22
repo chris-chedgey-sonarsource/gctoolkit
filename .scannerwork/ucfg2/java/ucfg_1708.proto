@@ -1,0 +1,28 @@
+
+Jcom.microsoft.gctoolkit.parser.jvm.JVMFlags#supported(Ljava/lang/String;)ZO
+Eparser/src/main/java/com/microsoft/gctoolkit/parser/jvm/JVMFlags.java0 0("1*‰
+11 1(#è
+å
+1 1(#
+%0java.util.Map"__id*e
+
+__unknown_file (I*G-
++com.microsoft.gctoolkit.parser.jvm.JVMFlags"
+gcLoggingFlagSupportõ
+ò
+1 1(-
+%1java.lang.Boolean"__mapGet*1
+
+__unknown_file (
+
+%0java.util.Map*6
+
+__unknown_file (
+
+flagjava.lang.String"%
+1 1(.
+
+%1java.lang.Boolean:$
+0 0((
+flagjava.lang.StringB/-
++com.microsoft.gctoolkit.parser.jvm.JVMFlagsHX

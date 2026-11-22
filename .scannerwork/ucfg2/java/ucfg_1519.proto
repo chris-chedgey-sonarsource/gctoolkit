@@ -1,0 +1,106 @@
+
+„com.microsoft.gctoolkit.parser.ZGCParserTest#checkZGCMemoryPoolSummary(Lcom/microsoft/gctoolkit/event/zgc/ZGCMemoryPoolSummary;JJJ)ZR
+Fparser/src/test/java/com/microsoft/gctoolkit/parser/ZGCParserTest.java’ ’(-"5*Ý
+2
+“Q “(XÊÇ
+
+“Q “(b
+
+%4long"Acom.microsoft.gctoolkit.event.zgc.ZGCMemoryPoolSummary#getUsed()J*_
+
+__unknown_file (C
+A
+summary6com.microsoft.gctoolkit.event.zgc.ZGCMemoryPoolSummary2	getUsed()x
+v
+
+“Q “(j
+%5boolean"	__compare*
+
+“c “(e
+==*
+
+“Q “(b
+
+
+%4long*
+
+“f “(j
+
+usedlong*
+1*â
+4
+“4 “(;ÊÇ
+
+“4 “(E
+
+%2long"Acom.microsoft.gctoolkit.event.zgc.ZGCMemoryPoolSummary#getFree()J*_
+
+__unknown_file (C
+A
+summary6com.microsoft.gctoolkit.event.zgc.ZGCMemoryPoolSummary2	getFree()x
+v
+
+“4 “(M
+%3boolean"	__compare*
+
+“F “(H
+==*
+
+“4 “(E
+
+
+%2long*
+
+“I “(M
+
+freelong*
+
+1
+2*ù
+5
+“ “(ÒÏ
+
+“ “($
+
+%0long"Ecom.microsoft.gctoolkit.event.zgc.ZGCMemoryPoolSummary#getCapacity()J*_
+
+__unknown_file (C
+A
+summary6com.microsoft.gctoolkit.event.zgc.ZGCMemoryPoolSummary2getCapacity()|
+z
+
+“ “(0
+%1boolean"	__compare*
+
+“% “('
+==*
+
+“ “($
+
+
+%0long* 
+
+“( “(0
+
+capacitylong*
+1
+2
+4*%
+1
+“ “(k"
+
+“ “(k
+"":O
+
+’. ’(KA
+summary6com.microsoft.gctoolkit.event.zgc.ZGCMemoryPoolSummary:
+
+’L ’(Z
+capacitylong:
+
+’[ ’(e
+freelong:
+
+’f ’(o
+usedlongB0.
+,com.microsoft.gctoolkit.parser.ZGCParserTestX

@@ -1,0 +1,37 @@
+
+>com.microsoft.gctoolkit.parser.JHiccupTrace#getDoubleGroup(I)DO
+Eparser/src/main/java/com/microsoft/gctoolkit/parser/JHiccupTrace.java- -( "1*ø
+1. .(Š
+‡
+. .($
+%0java.util.regex.Matcher"__id*V
+
+__unknown_file (:*8-
++com.microsoft.gctoolkit.parser.JHiccupTrace"
+traceÌÉ
+. .(1
+%1java.lang.String"2java.util.regex.Matcher#group(I)Ljava/lang/String;*;
+
+__unknown_file (
+
+%0java.util.regex.Matcher**
+
+__unknown_file (
+
+indexint2group(I)ð
+í
+. .(2
+%2double"Pcom.microsoft.gctoolkit.parser.JHiccupTrace#convertToDouble(Ljava/lang/String;)D*K
+
+__unknown_file (/-
++com.microsoft.gctoolkit.parser.JHiccupTrace*4
+
+__unknown_file (
+
+%1java.lang.String"
+. .(3
+
+%2double:
+-! -(*
+indexintB/-
++com.microsoft.gctoolkit.parser.JHiccupTraceHX

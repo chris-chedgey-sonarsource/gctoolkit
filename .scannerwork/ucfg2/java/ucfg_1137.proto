@@ -1,0 +1,15 @@
+
+Bcom.microsoft.gctoolkit.event.jvm.Safepoint#getInitiallyRunning()IL
+Bapi/src/main/java/com/microsoft/gctoolkit/event/jvm/Safepoint.java9 9(""1*©
+1: :(€
+~
+: :(	
+%0int"__id*a
+
+__unknown_file (E*C-
++com.microsoft.gctoolkit.event.jvm.Safepoint"
+initiallyRunning"
+: :( 
+	
+%0intB/-
++com.microsoft.gctoolkit.event.jvm.SafepointHX

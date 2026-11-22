@@ -1,0 +1,14 @@
+
+acom.microsoft.gctoolkit.parser.SafepointParseRule#getOrigin()Ljava/util/concurrent/ConcurrentMap;U
+Kparser/src/main/java/com/microsoft/gctoolkit/parser/SafepointParseRule.javaL? L(H"1*§
+1M M(`
+^
+M M((
+%0"java.util.concurrent.ConcurrentMap"__id*"
+
+__unknown_file (
+"""6
+M M(*
+(
+%0"java.util.concurrent.ConcurrentMapB5"3
+1com.microsoft.gctoolkit.parser.SafepointParseRuleH

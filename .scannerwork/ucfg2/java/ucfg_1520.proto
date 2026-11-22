@@ -1,0 +1,106 @@
+
+‚com.microsoft.gctoolkit.parser.ZGCParserTest#checkZGCMetaSpaceSummary(Lcom/microsoft/gctoolkit/event/zgc/ZGCMetaspaceSummary;JJJ)ZR
+Fparser/src/test/java/com/microsoft/gctoolkit/parser/ZGCParserTest.java– –(,"5*ç
+2
+—S —(ZÐÍ
+
+—S —(h
+
+%4long"Dcom.microsoft.gctoolkit.event.zgc.ZGCMetaspaceSummary#getReserved()J*^
+
+__unknown_file (B
+@
+summary5com.microsoft.gctoolkit.event.zgc.ZGCMetaspaceSummary2getReserved()|
+z
+
+—S —(t
+%5boolean"	__compare*
+
+—i —(k
+==*
+
+—S —(h
+
+
+%4long* 
+
+—l —(t
+
+reservedlong*
+1*ï
+4
+—, —(3ÒÏ
+
+—, —(B
+
+%2long"Ecom.microsoft.gctoolkit.event.zgc.ZGCMetaspaceSummary#getCommitted()J*^
+
+__unknown_file (B
+@
+summary5com.microsoft.gctoolkit.event.zgc.ZGCMetaspaceSummary2getCommitted()}
+{
+
+—, —(O
+%3boolean"	__compare*
+
+—C —(E
+==*
+
+—, —(B
+
+
+%2long*!
+
+—F —(O
+
+	committedlong*
+
+1
+2*ë
+5
+— —(ÈÅ
+
+— —( 
+
+%0long"@com.microsoft.gctoolkit.event.zgc.ZGCMetaspaceSummary#getUsed()J*^
+
+__unknown_file (B
+@
+summary5com.microsoft.gctoolkit.event.zgc.ZGCMetaspaceSummary2	getUsed()x
+v
+
+— —((
+%1boolean"	__compare*
+
+—! —(#
+==*
+
+— —( 
+
+
+%0long*
+
+—$ —((
+
+usedlong*
+1
+2
+4*%
+1
+— —(u"
+
+— —(u
+"":N
+
+–- –(I@
+summary5com.microsoft.gctoolkit.event.zgc.ZGCMetaspaceSummary:
+
+–J –(T
+usedlong:
+
+–U –(d
+	committedlong:
+
+–e –(r
+reservedlongB0.
+,com.microsoft.gctoolkit.parser.ZGCParserTestX

@@ -1,0 +1,422 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220231*java2.Bº
+U
+Pparser/src/test/java/com/microsoft/gctoolkit/parser/ParallelParserRulesTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.microsoft.gctoolkit.parser7
+;
+6com.microsoft.gctoolkit.parser.ParallelParserRulesTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(111:2)14
+
+simple-name15
+
+ParallelParserRulesTest16
+.
+(Recovered#typeBindingLParallelPatterns;018
+
+unknown19
+
+
+implements20
+
+
+uses21
+C
+=com.microsoft.gctoolkit.parser.ParallelParserRulesTest.LOGGER23
+
+field24
+
+private25
+
+(15:5)-(15:100)26
+
+LOGGER27
+
+java.util.logging.Logger29
+
+is type30
+
+returns31
+
+
+references32
+V
+Pjava.util.logging.Logger#getLogger(Ljava/lang/String;)Ljava/util/logging/Logger;34
+
+method35
+
+calls36
+
+java.lang.String38
+
+java.lang.Class40
+1
++java.lang.Class#getName()Ljava/lang/String;42
+V
+Pcom.microsoft.gctoolkit.parser.ParallelParserRulesTest#testParallelParseRules()V44
+
+(17:5)-(28:6)45
+
+testParallelParseRules46
+
+
+Test48
+
+annotated by49
+"
+Recovered#typeBindingLTest;051
+
+GCParseRule53
+B
+<com.microsoft.gctoolkit.parser.ParallelParserRulesTest.rules55
+B
+<com.microsoft.gctoolkit.parser.ParallelParserRulesTest.lines57
+[
+Ucom.microsoft.gctoolkit.parser.ParallelParserRulesTest#testDebugParallelParseRules()V59
+
+(33:5)-(38:6)60
+!
+testDebugParallelParseRules61
+)
+#Recovered#typeBindingLGCParseRule;063
+h
+bcom.microsoft.gctoolkit.parser.ParallelParserRulesTest#evaluate(LGCParseRule;Ljava/lang/String;Z)V65
+
+ARG_266
+
+
+true67
+
+(41:5)-(52:6)68
+
+evaluate69
+
+	has param70
+(
+"Recovered#typeBindingLGCLogTrace;072
+
+(55:5)-(68:7)73
+
+rules74
+
+(70:5)-(110:7)75
+
+lines76J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÿ
+
+33
+333435
+
+17
+171819
+M
+58G
+585935 *
+1! !(,28:5B$
+
+
+11
+12
+
+
+13
+60
+
+
+15
+61
+
+52
+525319
+M
+54G
+545524 *
+17 7( 28:5B$
+
+
+11
+25
+
+
+13
+73
+
+
+15
+74
+M
+22G
+222324 *
+1! ('28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+
+28
+282919
+
+71
+717219
+M
+64G
+646535 *
+1) )(28:5B$
+
+
+11
+25
+
+
+13
+68
+
+
+15
+69
+G
+8B
+8910 *
+1 (%:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+41
+414235
+
+47
+474819
+
+62
+626319
+
+50
+505119
+
+39
+394019
+M
+43G
+434435 *
+1 ('28:5B$
+
+
+11
+12
+
+
+13
+45
+
+
+15
+46
+M
+56G
+565724 *
+1F F(28:5B$
+
+
+11
+25
+
+
+13
+75
+
+
+15
+76
+
+37
+373819rÿ	
+
+81720*
+11 (A
+
+81721*
+11 (A
+
+222830*
+1 ( 
+
+222821*
+1 ( 
+
+222821*
+1! ('
+
+222831*
+1* (:
+
+222832*
+1* (:
+
+223336*
+11 (:
+
+222821*
+1* (0
+
+223731*
+1; (`
+
+223932*
+1; (`
+
+224136*
+1Y (`
+
+22821*
+1; (R
+
+434749*
+1 (
+
+
+435021*
+1 (
+
+
+435221*
+1 ("
+
+435432*
+1 ("
+
+433721*
+1! (&
+
+435632*
+1! (&
+
+435221*
+1, (1
+
+435432*
+1, (1
+
+433721*
+16 (;
+
+435632*
+16 (;
+
+433721*
+1, (1
+
+435632*
+1, (1
+
+586230*
+1# #(
+
+586221*
+1#	 #(
+
+585221*
+1# #(!
+
+585432*
+1# #(!
+
+58832*
+1%	 %(
+'
+586436*
+1%	 %(2
+
+
+66
+67
+
+583721*
+1% %(
+
+585632*
+1% %(
+
+646270*
+1) )(&
+
+643770*
+1)- )(3
+
+646230*
+1)' )(+
+
+646221*
+1) )(&
+
+643730*
+1)4 )(:
+
+643721*
+1)- )(3
+
+647130*
+1+ +(
+
+647121*
+1+	 +(
+
+545230*
+17 7(
+
+545221*
+17 7(
+
+545221*
+17 7( 
+
+563730*
+1F F(
+
+563721*
+1F F(
+
+563721*
+1F F(

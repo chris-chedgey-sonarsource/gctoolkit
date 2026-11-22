@@ -1,0 +1,264 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217018*java2.BÕ	
+T
+OIT/src/test/java/com/microsoft/gctoolkit/integration/TestSharedAggregators.java2
+	
+type3
+	
+MAIN4
+
+package6
+(
+#com.microsoft.gctoolkit.integration7
+>
+9com.microsoft.gctoolkit.integration.TestSharedAggregators9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(17:1)-(44:2)14
+
+simple-name15
+
+TestSharedAggregators16
+	
+Tag18
+
+unknown19
+
+annotated by20
+!
+Recovered#typeBindingLTag;022
+
+
+uses23
+G
+Acom.microsoft.gctoolkit.integration.TestSharedAggregators.testLog25
+
+field26
+
+private27
+
+(20:5)-(20:51)28
+
+testLog29
+
+java.lang.String31
+
+is type32
+Z
+Tcom.microsoft.gctoolkit.integration.TestSharedAggregators#compareRuntimeDurations()V34
+
+method35
+
+(22:5)-(43:6)36
+
+compareRuntimeDurations37
+
+
+Test39
+"
+Recovered#typeBindingLTest;041
+)
+#Recovered#typeBindingLTestLogFile;043
+
+
+references44
+
+java.nio.file.Path46
+'
+!Recovered#typeBindingLGCLogFile;048
+0
+*com.microsoft.gctoolkit.io.SingleGCLogFile50
+
+calls51
+'
+!Recovered#typeBindingLGCToolKit;053
+0
+*Recovered#typeBindingLJavaVirtualMachine;055
+
+java.io.IOException57
+.
+(Recovered#typeBindingLOneRuntimeReport;059
+.
+(Recovered#typeBindingLTwoRuntimeReport;061J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÿ
+M
+24G
+242526 *
+1 (28:5B$
+
+
+11
+27
+
+
+13
+28
+
+
+15
+29
+
+58
+585919
+
+56
+565719
+
+60
+606119
+
+47
+474819
+
+49
+495019
+
+52
+525319
+
+42
+424319
+
+54
+545519
+
+21
+212219
+
+38
+383919
+M
+33G
+333435 *
+1 ((28:5B$
+
+
+11
+12
+
+
+13
+36
+
+
+15
+37
+
+40
+404119
+
+17
+171819
+
+30
+303119
+
+45
+454619
+G
+8B
+8910 *
+1 (#:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16r†
+
+81720*
+1 (
+
+82123*
+1 (
+
+243032*
+1 (
+
+243023*
+1 (
+
+243023*
+1 (
+
+333820*
+1 (
+
+
+334023*
+1 (
+
+
+334232*
+1 (
+
+334223*
+1	 (
+
+333023*
+1/ (6
+
+332444*
+1/ (6
+
+334532*
+1 (
+
+334523*
+1	 (
+
+334732*
+1 (
+
+334723*
+1	 (
+
+334951*
+1 (,
+
+335232*
+1 (
+
+335223*
+1	 (
+
+335432*
+1 (
+
+335423*
+1	 (
+
+335632*
+1   (
+
+335623*
+1   (
+
+335823*
+1$ $(,
+
+336023*
+1( ((,

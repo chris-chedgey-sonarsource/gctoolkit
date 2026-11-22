@@ -1,0 +1,26 @@
+
+Tcom.microsoft.gctoolkit.integration.collections.XYDataSet#getItems()Ljava/util/List;Y
+OIT/src/main/java/com/microsoft/gctoolkit/integration/collections/XYDataSet.java&Q &(Y"1*‘
+1' '(”
+‘
+' '(%
+%0java.util.List"__id*i
+
+__unknown_file (M*K;
+9com.microsoft.gctoolkit.integration.collections.XYDataSet"
+
+dataSeriesÆ
+Ã
+' '(&
+%1java.util.List"=java.util.List#copyOf(Ljava/util/Collection;)Ljava/util/List;*.
+
+__unknown_file ("
+java.util.List*2
+
+__unknown_file (
+
+%0java.util.List""
+' '('
+
+%1java.util.ListB=;
+9com.microsoft.gctoolkit.integration.collections.XYDataSetH

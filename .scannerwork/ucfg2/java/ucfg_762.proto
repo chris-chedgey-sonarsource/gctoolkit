@@ -1,0 +1,38 @@
+
+_com.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsSummary#%field_initializerl
+bIT/src/main/java/com/microsoft/gctoolkit/integration/aggregation/CollectionCycleCountsSummary.java ()"1*³
+1
+__unknown_file (86
+
+P 
+(Y
+%0java.util.HashMap"java.util.HashMapf
+d
+
+L 
+([
+%1"java.util.HashMap#<init>()V*5
+
+__unknown_file (
+
+%0java.util.HashMapµ
+²
+
+ 
+(\iN
+Lcom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsSummary"
+collectionCycleCounts"__id*5
+
+__unknown_file (
+
+%0java.util.HashMapš
+—
+ ((ZN
+Lcom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsSummary"
+format"__id*)
+
+__unknown_file (
+	%s : %s\n"
+ (
+implicit returnBPN
+Lcom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsSummary

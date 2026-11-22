@@ -1,0 +1,78 @@
+
+tcom.microsoft.gctoolkit.parser.JHiccupTrace#toTrace(Ljava/lang/String;)Lcom/microsoft/gctoolkit/parser/JHiccupTrace;O
+Eparser/src/main/java/com/microsoft/gctoolkit/parser/JHiccupTrace.java (&"4*è
+25 (6lj
+( (41
+%5+com.microsoft.gctoolkit.parser.JHiccupTrace"+com.microsoft.gctoolkit.parser.JHiccupTrace
+Ì
+$ (7
+%6"Ncom.microsoft.gctoolkit.parser.JHiccupTrace#<init>(Ljava/util/regex/Matcher;)V*O
+
+__unknown_file (3
+1
+%5+com.microsoft.gctoolkit.parser.JHiccupTrace*:
+
+__unknown_file (
+
+mjava.util.regex.Matcheró
+î
+$ (71
+%3+com.microsoft.gctoolkit.parser.JHiccupTrace"__id*O
+
+__unknown_file (3
+1
+%5+com.microsoft.gctoolkit.parser.JHiccupTrace*
+1*ã
+3 (!u
+s
+ (!1
+%3+com.microsoft.gctoolkit.parser.JHiccupTrace"__id*.
+
+__unknown_file (
+
+%4
+<nulltype>*
+1*˙
+4 (%U
+S
+ (%
+%0java.util.regex.Pattern"__id*"
+
+__unknown_file (
+""òï
+ (3
+%1java.util.regex.Matcher"Rjava.util.regex.Pattern#matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;*;
+
+__unknown_file (
+
+%0java.util.regex.Pattern*6
+
+__unknown_file (
+
+linejava.lang.String2!matcher(Ljava/lang/CharSequence;)m
+k
+ (4
+mjava.util.regex.Matcher"__id*;
+
+__unknown_file (
+
+%1java.util.regex.Matcherz
+x
+ (
+%2boolean"	__compare*
+ (
+==**
+ (
+
+mjava.util.regex.Matcher*
+ (
+""*
+2
+3*N
+1 (8"?
+ (83
+1
+%3+com.microsoft.gctoolkit.parser.JHiccupTrace:$
+' (2
+linejava.lang.StringB/"-
++com.microsoft.gctoolkit.parser.JHiccupTraceH

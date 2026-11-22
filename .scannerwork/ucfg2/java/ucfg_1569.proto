@@ -1,0 +1,16 @@
+
+\com.microsoft.gctoolkit.vertx.internal.util.concurrent.StartingGun$Sync#tryReleaseShared(I)Ze
+[vertx/src/main/java/com/microsoft/gctoolkit/vertx/internal/util/concurrent/StartingGun.java (*"1*—
+1   (õò
+   (
+
+%0void"Bjava.util.concurrent.locks.AbstractQueuedSynchronizer#setState(I)V*g
+
+__unknown_file (KI
+Gcom.microsoft.gctoolkit.vertx.internal.util.concurrent.StartingGun$Sync* 
+
+__unknown_file (22setState(I)"
+! !(2:
++ (5
+unusedintBKI
+Gcom.microsoft.gctoolkit.vertx.internal.util.concurrent.StartingGun$SyncX

@@ -1,0 +1,18 @@
+
+>__sonar_lambda_21$com.microsoft.gctoolkit.vertx.io.TestLogFile
+__unknown_file ("1*–
+1O
+Evertx/src/test/java/com/microsoft/gctoolkit/vertx/io/TestLogFile.java&  &(,äá
+O
+Evertx/src/test/java/com/microsoft/gctoolkit/vertx/io/TestLogFile.java&  &(,
+%0"java.io.File#exists()Z*f
+ (Z
+X
+H__receiver__sonar_lambda_21$com.microsoft.gctoolkit.vertx.io.TestLogFilejava.io.File2exists()"Y
+O
+Evertx/src/test/java/com/microsoft/gctoolkit/vertx/io/TestLogFile.java&  &(,
+
+%0:d
+ (X
+H__receiver__sonar_lambda_21$com.microsoft.gctoolkit.vertx.io.TestLogFilejava.io.FileB0.
+,com.microsoft.gctoolkit.vertx.io.TestLogFile

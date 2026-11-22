@@ -1,0 +1,15 @@
+
+Pcom.microsoft.gctoolkit.event.jvm.ApplicationStoppedTime#getTimeToStopThreads()DY
+Oapi/src/main/java/com/microsoft/gctoolkit/event/jvm/ApplicationStoppedTime.java& &(&"1*æ
+1' '(í
+è
+' '(%
+%0double"__id*o
+
+__unknown_file (S*Q:
+8com.microsoft.gctoolkit.event.jvm.ApplicationStoppedTime"
+timeToStopThreads"
+' '(&
+
+%0doubleB<:
+8com.microsoft.gctoolkit.event.jvm.ApplicationStoppedTimeHX

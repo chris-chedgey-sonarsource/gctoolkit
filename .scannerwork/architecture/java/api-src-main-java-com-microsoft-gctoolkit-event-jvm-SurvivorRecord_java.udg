@@ -1,0 +1,571 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571216560*java2.Bä
+L
+Gapi/src/main/java/com/microsoft/gctoolkit/event/jvm/SurvivorRecord.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.jvm7
+5
+0com.microsoft.gctoolkit.event.jvm.SurvivorRecord9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(10:1)-(85:2)14
+
+simple-name15
+
+SurvivorRecord16
+0
+*com.microsoft.gctoolkit.event.jvm.JVMEvent18
+
+unknown19
+
+extends20
+
+
+uses21
+Y
+Scom.microsoft.gctoolkit.event.jvm.SurvivorRecord.THEORETICAL_MAX_TENURING_THRESHOLD23
+
+field24
+
+private25
+
+(12:5)-(12:70)26
+(
+"THEORETICAL_MAX_TENURING_THRESHOLD27
+V
+Pcom.microsoft.gctoolkit.event.jvm.SurvivorRecord.desiredOccupancyAfterCollection29
+
+(14:5)-(14:56)30
+%
+desiredOccupancyAfterCollection31
+R
+Lcom.microsoft.gctoolkit.event.jvm.SurvivorRecord.calculatedTenuringThreshold33
+
+(15:5)-(15:45)34
+!
+calculatedTenuringThreshold35
+K
+Ecom.microsoft.gctoolkit.event.jvm.SurvivorRecord.maxTenuringThreshold37
+
+(16:5)-(16:38)38
+
+maxTenuringThreshold39
+A
+;com.microsoft.gctoolkit.event.jvm.SurvivorRecord.bytesAtAge41
+
+(20:5)-(20:31)42
+
+
+bytesAtAge43
+R
+Lcom.microsoft.gctoolkit.event.jvm.SurvivorRecord#<init>(LDateTimeStamp;JII)V45
+
+method46
+
+(22:5)-(27:6)47
++
+%Recovered#typeBindingLDateTimeStamp;049
+
+	has param50
+
+calls51
+
+is type52
+
+
+references53
+Q
+Kcom.microsoft.gctoolkit.event.jvm.SurvivorRecord#setCalculatedThreshold(I)V55
+R
+Lcom.microsoft.gctoolkit.event.jvm.SurvivorRecord#setMaxTenuringThreshold(I)V57
+
+(29:5)-(35:6)58
+
+setMaxTenuringThreshold59
+
+(37:5)-(43:6)60
+
+setCalculatedThreshold61
+\
+Vcom.microsoft.gctoolkit.event.jvm.SurvivorRecord#getDesiredOccupancyAfterCollection()J63
+
+(45:5)-(47:6)64
+(
+"getDesiredOccupancyAfterCollection65
+X
+Rcom.microsoft.gctoolkit.event.jvm.SurvivorRecord#getCalculatedTenuringThreshold()I67
+
+(49:5)-(51:6)68
+$
+getCalculatedTenuringThreshold69
+Q
+Kcom.microsoft.gctoolkit.event.jvm.SurvivorRecord#getMaxTenuringThreshold()I71
+
+(53:5)-(55:6)72
+
+getMaxTenuringThreshold73
+H
+Bcom.microsoft.gctoolkit.event.jvm.SurvivorRecord#getBytesAtAge(I)J75
+
+(57:5)-(60:6)76
+
+getBytesAtAge77
+?
+9com.microsoft.gctoolkit.event.jvm.SurvivorRecord#add(IJ)V79
+
+(66:5)-(78:6)80
+	
+add81
+L
+Fcom.microsoft.gctoolkit.event.jvm.SurvivorRecord#getBytesAtEachAge()[J83
+
+(80:5)-(84:6)84
+
+getBytesAtEachAge85J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÃ	
+M
+78G
+787946 *
+1B B(28:5B$
+
+
+11
+12
+
+
+13
+80
+
+
+15
+81
+M
+32G
+323324 *
+1 (,28:5B$
+
+
+11
+25
+
+
+13
+34
+
+
+15
+35
+
+17
+171819
+M
+28G
+282924 *
+1 (728:5B$
+
+
+11
+25
+
+
+13
+30
+
+
+15
+31
+M
+54G
+545546 *
+1% %((28:5B$
+
+
+11
+25
+
+
+13
+60
+
+
+15
+61
+M
+74G
+747546 *
+19 9(28:5B$
+
+
+11
+12
+
+
+13
+76
+
+
+15
+77
+M
+44G
+444546 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+47
+
+
+15
+16
+M
+56G
+565746 *
+1 ()28:5B$
+
+
+11
+25
+
+
+13
+58
+
+
+15
+59
+M
+62G
+626346 *
+1- -(328:5B$
+
+
+11
+12
+
+
+13
+64
+
+
+15
+65
+M
+36G
+363724 *
+1 (%28:5B$
+
+
+11
+25
+
+
+13
+38
+
+
+15
+39
+M
+82G
+828346 *
+1P P($28:5B$
+
+
+11
+12
+
+
+13
+84
+
+
+15
+85
+G
+8B
+8910 *
+1
+ 
+(:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+22G
+222324 *
+1 (@28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+M
+40G
+404124 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+42
+
+
+15
+43
+M
+66G
+666746 *
+11 1(.28:5B$
+
+
+11
+12
+
+
+13
+68
+
+
+15
+69
+
+48
+484919
+M
+70G
+707146 *
+15 5('28:5B$
+
+
+11
+12
+
+
+13
+72
+
+
+15
+73rê
+
+81720*
+1
+% 
+(-
+
+81721*
+1
+% 
+(-
+
+444850*
+1 ((
+
+44851*
+1 (
+
+444852*
+1) (2
+
+444821*
+1 ((
+
+441753*
+1	 (
+
+441751*
+1	 (
+
+441751*
+1	 (
+
+44821*
+1	 (
+
+44853*
+1	 (
+
+442853*
+1 (-
+
+44853*
+1	 (
+
+445451*
+1	 (
+
+44853*
+1	 ( 
+
+445651*
+1	 ( 
+
+562253*
+1, (N
+
+56821*
+1 (
+
+56853*
+1 (
+
+563653*
+1 (&
+
+56821*
+1! !(
+
+56853*
+1! !(
+
+563653*
+1! !(&
+
+562253*
+1!) !(K
+
+542253*
+1&3 &(U
+
+54821*
+1' '(
+
+54853*
+1' '(
+
+543253*
+1' '(-
+
+54821*
+1) )(
+
+54853*
+1) )(
+
+543253*
+1) )(-
+
+542253*
+1)0 )(R
+
+62821*
+1. .(
+
+62853*
+1. .(
+
+622853*
+1. .(4
+
+66821*
+12 2(
+
+66853*
+12 2(
+
+663253*
+12 2(0
+
+70821*
+16 6(
+
+70853*
+16 6(
+
+703653*
+16 6()
+
+74821*
+1: :(
+
+74853*
+1: :(
+
+744053*
+1: :(
+
+74821*
+1; ;(
+
+74853*
+1; ;(
+
+744053*
+1; ;(
+
+784053*
+1D D(
+
+784053*
+1E E(
+
+783653*
+1E# E(7
+
+784053*
+1F F(
+
+783653*
+1I I((
+
+784053*
+1J J(
+
+784053*
+1L L(
+
+783653*
+1L L(,
+
+824053*
+1Q Q(
+
+824053*
+1S S(

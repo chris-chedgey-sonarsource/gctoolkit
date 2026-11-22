@@ -1,0 +1,24 @@
+
+Wcom.microsoft.gctoolkit.parser.SurvivorMemoryPoolParser#eventsProduced()Ljava/util/Set;[
+Qparser/src/main/java/com/microsoft/gctoolkit/parser/SurvivorMemoryPoolParser.java (*"1*û
+1 (l
+j
+ (*4
+%0.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""Ú
+×
+ (+
+%1java.util.Set"3java.util.Set#of(Ljava/lang/Object;)Ljava/util/Set;*-
+
+__unknown_file ("
+java.util.Set*R
+
+__unknown_file (6
+4
+%0.com.microsoft.gctoolkit.aggregator.EventSource"!
+ (,
+
+%1java.util.SetB;9
+7com.microsoft.gctoolkit.parser.SurvivorMemoryPoolParserH

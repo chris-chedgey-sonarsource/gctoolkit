@@ -1,0 +1,149 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217030*java2.B™
+Z
+UIT/src/main/java/com/microsoft/gctoolkit/integration/shared/TwoRuntimeAggregator.java2
+	
+type3
+	
+MAIN4
+
+package6
+/
+*com.microsoft.gctoolkit.integration.shared7
+D
+?com.microsoft.gctoolkit.integration.shared.TwoRuntimeAggregator9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(17:2)14
+
+simple-name15
+
+TwoRuntimeAggregator16
+3
+-com.microsoft.gctoolkit.aggregator.Aggregator18
+
+unknown19
+
+extends20
+
+
+Aggregates22
+
+annotated by23
+(
+"Recovered#typeBindingLAggregates;025
+
+
+uses26
+.
+(Recovered#typeBindingLTwoRuntimeReport;028
+a
+[com.microsoft.gctoolkit.integration.shared.TwoRuntimeAggregator#<init>(LTwoRuntimeReport;)V30
+
+method31
+
+(14:5)-(16:6)32
+
+	has param33
+
+calls34
+
+is type35
+
+
+references36J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jè
+
+17
+171819
+G
+8B
+8910 *
+1 (":5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+21
+212219
+
+27
+272819
+
+24
+242519
+M
+29G
+293031 *
+1 ( 28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+16r£
+
+81720*
+1+ (G
+
+82123*
+1 (`
+
+82426*
+1 (
+
+81726*
+1+ (5
+
+82726*
+16 (F
+
+292733*
+1! (1
+
+29834*
+1 ( 
+
+292735*
+12 (=
+
+292726*
+1! (1
+
+291736*
+1	 (
+
+291734*
+1	 (

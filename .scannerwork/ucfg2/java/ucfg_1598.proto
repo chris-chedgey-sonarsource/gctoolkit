@@ -1,0 +1,15 @@
+
+”com.microsoft.gctoolkit.event.jvm.ApplicationStoppedTime#getSafePointReason()Lcom/microsoft/gctoolkit/event/jvm/ApplicationStoppedTime$VMOperations;Y
+Oapi/src/main/java/com/microsoft/gctoolkit/event/jvm/ApplicationStoppedTime.java. .(*"1*º
+1/ /(Ï
+Ì
+/ /(K
+%0Ecom.microsoft.gctoolkit.event.jvm.ApplicationStoppedTime$VMOperations"__id*m
+
+__unknown_file (Q*O:
+8com.microsoft.gctoolkit.event.jvm.ApplicationStoppedTime"
+safePointReason"Y
+/ /(M
+K
+%0Ecom.microsoft.gctoolkit.event.jvm.ApplicationStoppedTime$VMOperationsB<:
+8com.microsoft.gctoolkit.event.jvm.ApplicationStoppedTimeH

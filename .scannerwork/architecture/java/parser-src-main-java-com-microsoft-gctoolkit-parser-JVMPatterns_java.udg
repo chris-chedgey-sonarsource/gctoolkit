@@ -1,0 +1,526 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220156*java2.BÁ
+I
+Dparser/src/main/java/com/microsoft/gctoolkit/parser/JVMPatterns.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.microsoft.gctoolkit.parser7
+/
+*com.microsoft.gctoolkit.parser.JVMPatterns9
+
+	interface10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(51:2)14
+
+simple-name15
+
+JVMPatterns16
+.
+(Recovered#typeBindingLPreUnifiedTokens;018
+
+unknown19
+
+
+implements20
+
+
+uses21
+M
+Gcom.microsoft.gctoolkit.parser.JVMPatterns.SIMPLE_APPLICATION_STOP_TIME23
+
+field24
+
+(9:5)-(9:177)25
+"
+SIMPLE_APPLICATION_STOP_TIME26
+
+GCParseRule28
+
+is type29
+F
+@com.microsoft.gctoolkit.parser.JVMPatterns.APPLICATION_STOP_TIME31
+
+(10:5)-(10:179)32
+
+APPLICATION_STOP_TIME33
+Y
+Scom.microsoft.gctoolkit.parser.JVMPatterns.APPLICATION_STOP_TIME_WITH_STOPPING_TIME35
+
+(12:5)-(12:261)36
+.
+(APPLICATION_STOP_TIME_WITH_STOPPING_TIME37
+i
+ccom.microsoft.gctoolkit.parser.JVMPatterns.UNIFIED_LOGGING_APPLICATION_STOP_TIME_WITH_STOPPING_TIME39
+
+(14:5)-(14:249)40
+>
+8UNIFIED_LOGGING_APPLICATION_STOP_TIME_WITH_STOPPING_TIME41
+M
+Gcom.microsoft.gctoolkit.parser.JVMPatterns.UNIFIED_LOGGING_G1_SAFEPOINT43
+
+(16:5)-(16:252)44
+"
+UNIFIED_LOGGING_G1_SAFEPOINT45
+H
+Bcom.microsoft.gctoolkit.parser.JVMPatterns.SIMPLE_APPLICATION_TIME47
+
+(18:5)-(18:128)48
+
+SIMPLE_APPLICATION_TIME49
+A
+;com.microsoft.gctoolkit.parser.JVMPatterns.APPLICATION_TIME51
+
+(19:5)-(19:131)52
+
+APPLICATION_TIME53
+Q
+Kcom.microsoft.gctoolkit.parser.JVMPatterns.UNIFIED_LOGGING_APPLICATION_TIME55
+
+(20:5)-(20:147)56
+&
+ UNIFIED_LOGGING_APPLICATION_TIME57
+@
+:com.microsoft.gctoolkit.parser.JVMPatterns.GC_PAUSE_CLAUSE59
+
+(21:5)-(21:97)60
+
+GC_PAUSE_CLAUSE61
+;
+5com.microsoft.gctoolkit.parser.JVMPatterns.TLAB_START63
+
+(25:5)-(29:7)64
+
+
+TLAB_START65
+:
+4com.microsoft.gctoolkit.parser.JVMPatterns.TLAB_CONT67
+
+(32:5)-(36:7)68
+
+	TLAB_CONT69
+<
+6com.microsoft.gctoolkit.parser.JVMPatterns.TLAB_TOTALS71
+
+(39:5)-(43:7)72
+
+TLAB_TOTALS73
+A
+;com.microsoft.gctoolkit.parser.JVMPatterns.SAFEPOINT_REGION75
+
+(49:5)-(49:110)76
+
+SAFEPOINT_REGION77
+B
+<com.microsoft.gctoolkit.parser.JVMPatterns.LEAVING_SAFEPOINT79
+
+(50:5)-(50:100)80
+
+LEAVING_SAFEPOINT81J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÃ	
+M
+62G
+626324 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+64
+
+
+15
+65
+M
+42G
+424324 *
+1 (-28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+45
+M
+22G
+222324 *
+1	 	(-28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+26
+M
+34G
+343524 *
+1 (928:5B$
+
+
+11
+12
+
+
+13
+36
+
+
+15
+37
+M
+50G
+505124 *
+1 (!28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+53
+M
+74G
+747524 *
+11 1(!28:5B$
+
+
+11
+12
+
+
+13
+76
+
+
+15
+77
+
+27
+272819
+M
+30G
+303124 *
+1
+ 
+(&28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+33
+M
+58G
+585924 *
+1 ( 28:5B$
+
+
+11
+12
+
+
+13
+60
+
+
+15
+61
+M
+70G
+707124 *
+1' '(28:5B$
+
+
+11
+12
+
+
+13
+72
+
+
+15
+73
+M
+54G
+545524 *
+1 (128:5B$
+
+
+11
+12
+
+
+13
+56
+
+
+15
+57
+M
+78G
+787924 *
+12 2("28:5B$
+
+
+11
+12
+
+
+13
+80
+
+
+15
+81
+M
+38G
+383924 *
+1 (I28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+41
+M
+46G
+464724 *
+1 ((28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+49
+
+17
+171819
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+66G
+666724 *
+1   (28:5B$
+
+
+11
+12
+
+
+13
+68
+
+
+15
+69r¢	
+
+81720*
+1& (6
+
+81721*
+1& (6
+
+222729*
+1	 	(
+
+222721*
+1	 	(
+
+222721*
+1	 	(-
+
+302729*
+1
+ 
+(
+
+302721*
+1
+ 
+(
+
+302721*
+1
+ 
+(&
+
+342729*
+1 (
+
+342721*
+1 (
+
+342721*
+1 (9
+
+382729*
+1 (
+
+382721*
+1 (
+
+382721*
+1 (I
+
+422729*
+1 (
+
+422721*
+1 (
+
+422721*
+1 (-
+
+462729*
+1 (
+
+462721*
+1 (
+
+462721*
+1 ((
+
+502729*
+1 (
+
+502721*
+1 (
+
+502721*
+1 (!
+
+542729*
+1 (
+
+542721*
+1 (
+
+542721*
+1 (1
+
+582729*
+1 (
+
+582721*
+1 (
+
+582721*
+1 ( 
+
+622729*
+1 (
+
+622721*
+1 (
+
+622721*
+1 (
+
+662729*
+1   (
+
+662721*
+1   (
+
+662721*
+1   (
+
+702729*
+1' '(
+
+702721*
+1' '(
+
+702721*
+1' '(
+
+742729*
+11 1(
+
+742721*
+11 1(
+
+742721*
+11 1(!
+
+782729*
+12 2(
+
+782721*
+12 2(
+
+782721*
+12 2("

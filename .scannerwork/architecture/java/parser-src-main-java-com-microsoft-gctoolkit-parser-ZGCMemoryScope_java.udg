@@ -1,0 +1,166 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220478*java2.B«
+L
+Gparser/src/main/java/com/microsoft/gctoolkit/parser/ZGCMemoryScope.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.microsoft.gctoolkit.parser7
+2
+-com.microsoft.gctoolkit.parser.ZGCMemoryScope9
+
+
+enum10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(9:2)14
+
+simple-name15
+
+ZGCMemoryScope16
+l
+fcom.microsoft.gctoolkit.parser.ZGCMemoryScope#values()[Lcom/microsoft/gctoolkit/parser/ZGCMemoryScope;18
+
+method19
+
+values20
+~
+xcom.microsoft.gctoolkit.parser.ZGCMemoryScope#valueOf(Ljava/lang/String;)Lcom/microsoft/gctoolkit/parser/ZGCMemoryScope;22
+
+valueOf23
+7
+1com.microsoft.gctoolkit.parser.ZGCMemoryScope.ALL25
+
+field26
+
+(6:5)-(6:9)27
+	
+ALL28
+
+calls29
+D
+>com.microsoft.gctoolkit.parser.ZGCMemoryScope.YOUNG_GENERATION31
+
+(7:5)-(7:22)32
+
+YOUNG_GENERATION33
+B
+<com.microsoft.gctoolkit.parser.ZGCMemoryScope.OLD_GENERATION35
+
+(8:5)-(8:20)36
+
+OLD_GENERATION37J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j˜
+A
+17;
+171819 *
+1 (28:5B
+
+
+13
+14
+
+
+15
+20
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+A
+24;
+242526 *
+1 (28:5B
+
+
+13
+27
+
+
+15
+28
+A
+30;
+303126 *
+1 (28:5B
+
+
+13
+32
+
+
+15
+33
+A
+34;
+343526 *
+1 (28:5B
+
+
+13
+36
+
+
+15
+37
+A
+21;
+212219 *
+1 (28:5B
+
+
+13
+14
+
+
+15
+23rœ
+
+24829*
+1 (
+
+24829*
+1 (
+
+30829*
+1 (
+
+30829*
+1 (
+
+34829*
+1 (
+
+34829*
+1 (

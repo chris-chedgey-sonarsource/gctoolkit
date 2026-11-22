@@ -1,0 +1,40 @@
+
+Jcom.microsoft.gctoolkit.vertx.JVMEventVerticle#equals(Ljava/lang/Object;)ZQ
+Gvertx/src/main/java/com/microsoft/gctoolkit/vertx/JVMEventVerticle.javaF F("startingBlock*Š
+startingBlockF F('Œ
+‰
+E E(
+%1"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*7
+
+__unknown_file (
+
+otherjava.lang.ObjectY
+W
+F! F(&
+otherjava.lang.Object"__annotation*"
+
+__unknown_file (
+
+%1*
+1*Ñ
+1I I(¤
+¡
+I I(
+%0boolean"	__compare*
+I I(
+==*>
+I I(20
+.com.microsoft.gctoolkit.vertx.JVMEventVerticle*'
+I I(
+
+otherjava.lang.Object"
+I I(
+
+%0boolean:%
+F F(&
+otherjava.lang.ObjectB20
+.com.microsoft.gctoolkit.vertx.JVMEventVerticleHX

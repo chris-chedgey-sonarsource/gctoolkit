@@ -1,0 +1,57 @@
+
+Wcom.microsoft.gctoolkit.parser.ZGCParser$ZGCMemoryPoolSummaryBuilder#%field_initializerN
+Bparser/src/main/java/com/microsoft/gctoolkit/parser/ZGCParser.javaú ú(4"1*È
+1
+__unknown_file ($"
+
+û) û(4
+%0long[]"long[]˜
+•
+
+û û(5UF
+Dcom.microsoft.gctoolkit.parser.ZGCParser$ZGCMemoryPoolSummaryBuilder"
+	markStart"__id**
+
+__unknown_file (
+
+%0long[]$"
+
+ü' ü(2
+%1long[]"long[]–
+“
+
+ü ü(3SF
+Dcom.microsoft.gctoolkit.parser.ZGCParser$ZGCMemoryPoolSummaryBuilder"	
+markEnd"__id**
+
+__unknown_file (
+
+%1long[]$"
+
+ý- ý(8
+%2long[]"long[]œ
+™
+
+ý ý(9YF
+Dcom.microsoft.gctoolkit.parser.ZGCParser$ZGCMemoryPoolSummaryBuilder"
+relocateStart"__id**
+
+__unknown_file (
+
+%2long[]$"
+
+þ+ þ(6
+%3long[]"long[]š
+—
+
+þ þ(7WF
+Dcom.microsoft.gctoolkit.parser.ZGCParser$ZGCMemoryPoolSummaryBuilder"
+relocateEnd"__id**
+
+__unknown_file (
+
+%3long[]"!
+
+ú  (
+implicit returnBHF
+Dcom.microsoft.gctoolkit.parser.ZGCParser$ZGCMemoryPoolSummaryBuilder

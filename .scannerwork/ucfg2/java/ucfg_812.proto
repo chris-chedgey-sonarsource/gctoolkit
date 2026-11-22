@@ -1,0 +1,15 @@
+
+Ycom.microsoft.gctoolkit.event.GCEvent#getGCCause()Lcom/microsoft/gctoolkit/event/GCCause;F
+<api/src/main/java/com/microsoft/gctoolkit/event/GCEvent.javaM M("1*Ý
+1N N(’
+
+N N(+
+%0%com.microsoft.gctoolkit.event.GCCause"__id*P
+
+__unknown_file (4*2'
+%com.microsoft.gctoolkit.event.GCEvent"
+cause"9
+N N(-
++
+%0%com.microsoft.gctoolkit.event.GCCauseB)'
+%com.microsoft.gctoolkit.event.GCEventH

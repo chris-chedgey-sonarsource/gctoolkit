@@ -1,0 +1,160 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571215607*java2.B’
+F
+Aapi/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1Mixed.java2
+	
+type3
+	
+MAIN4
+
+package6
+'
+"com.microsoft.gctoolkit.event.g1gc7
+/
+*com.microsoft.gctoolkit.event.g1gc.G1Mixed9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(10:1)-(16:2)14
+
+simple-name15
+
+G1Mixed16
+%
+Recovered#typeBindingLG1Young;018
+
+unknown19
+
+extends20
+
+
+uses21
+S
+Mcom.microsoft.gctoolkit.event.g1gc.G1Mixed#<init>(LDateTimeStamp;LGCCause;D)V23
+
+method24
+
+(12:5)-(14:6)25
++
+%Recovered#typeBindingLDateTimeStamp;027
+
+	has param28
+%
+Recovered#typeBindingLGCCause;030
+
+calls31
+
+is type32
+:
+4com.microsoft.gctoolkit.event.GarbageCollectionTypes34
+@
+:com.microsoft.gctoolkit.event.GarbageCollectionTypes.Mixed36
+
+
+references37J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jü
+G
+8B
+8910 *
+1
+ 
+(:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+29
+293019
+
+33
+333419
+
+17
+171819
+
+26
+262719
+
+35
+353619
+M
+22G
+222324 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+16rÁ
+
+81720*
+1
+ 
+(%
+
+81721*
+1
+ 
+(%
+
+222628*
+1 (!
+
+222928*
+11 (8
+
+22831*
+1 (
+
+222632*
+1" (/
+
+222621*
+1 (!
+
+222932*
+19 (@
+
+222921*
+11 (8
+
+223321*
+1 (4
+
+223321*
+15 (:
+
+223537*
+15 (:

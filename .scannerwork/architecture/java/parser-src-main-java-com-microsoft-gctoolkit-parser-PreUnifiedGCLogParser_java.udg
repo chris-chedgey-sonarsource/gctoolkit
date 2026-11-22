@@ -1,0 +1,399 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220287*java2.B·
+S
+Nparser/src/main/java/com/microsoft/gctoolkit/parser/PreUnifiedGCLogParser.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.microsoft.gctoolkit.parser7
+9
+4com.microsoft.gctoolkit.parser.PreUnifiedGCLogParser9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(11:1)-(47:2)14
+
+simple-name15
+
+PreUnifiedGCLogParser16
+)
+#Recovered#typeBindingLGCLogParser;018
+
+unknown19
+
+extends20
+
+
+uses21
+A
+;com.microsoft.gctoolkit.parser.PreUnifiedGCLogParser.LOGGER23
+
+field24
+
+private25
+
+(13:5)-(13:98)26
+
+LOGGER27
+
+java.util.logging.Logger29
+
+is type30
+
+returns31
+
+
+references32
+V
+Pjava.util.logging.Logger#getLogger(Ljava/lang/String;)Ljava/util/logging/Logger;34
+
+method35
+
+calls36
+
+java.lang.String38
+
+java.lang.Class40
+1
++java.lang.Class#getName()Ljava/lang/String;42
+J
+Dcom.microsoft.gctoolkit.parser.PreUnifiedGCLogParser.TIMESTAMP_BLOCK44
+
+(14:5)-(14:106)45
+
+TIMESTAMP_BLOCK46
+
+GCParseRule48
+D
+>com.microsoft.gctoolkit.parser.PreUnifiedGCLogParser#<init>()V50
+
+(16:5)-(16:38)51
+\
+Vcom.microsoft.gctoolkit.parser.PreUnifiedGCLogParser#advanceClock(Ljava/lang/String;)V53
+
+	protected54
+
+(18:5)-(30:6)55
+
+advanceClock56
+
+	has param57
+(
+"Recovered#typeBindingLGCLogTrace;059
+
+GCLogParser61
+
+java.lang.Throwable63
+e
+_java.util.logging.Logger#log(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V65
+
+java.util.logging.Level67
+"
+java.util.logging.Level.FINE69
+p
+jcom.microsoft.gctoolkit.parser.PreUnifiedGCLogParser#recordRescanStepTimes(LCMSRemark;Ljava/lang/String;)V71
+
+(32:5)-(46:6)72
+
+recordRescanStepTimes73
+'
+!Recovered#typeBindingLCMSRemark;075J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jì
+
+62
+626319
+
+17
+171819
+
+33
+333435
+M
+43G
+434424 *
+1 (.28:5B$
+
+
+11
+25
+
+
+13
+45
+
+
+15
+46
+M
+22G
+222324 *
+1! ('28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+
+47
+474819
+M
+49G
+495035 *
+1 (!28:5B$
+
+
+11
+12
+
+
+13
+51
+
+
+15
+16
+M
+52G
+525335 *
+1
+ (28:5B$
+
+
+11
+54
+
+
+13
+55
+
+
+15
+56
+
+28
+282919
+
+60
+606119
+
+74
+747519
+
+58
+585919
+
+66
+666719
+M
+70G
+707135 *
+1 
+  (28:5B$
+
+
+11
+54
+
+
+13
+72
+
+
+15
+73
+
+41
+414235
+
+64
+646535
+
+39
+394019
+
+37
+373819
+G
+8B
+8910 *
+1 (,:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+68
+686919rÔ	
+
+81720*
+15 (@
+
+81721*
+15 (@
+
+222830*
+1 ( 
+
+222821*
+1 ( 
+
+222821*
+1! ('
+
+222831*
+1* (:
+
+222832*
+1* (:
+
+223336*
+11 (:
+
+222821*
+1* (0
+
+223731*
+1; (^
+
+223932*
+1; (^
+
+224136*
+1W (^
+
+22821*
+1; (P
+
+434730*
+1 (
+
+434721*
+1 (
+
+434721*
+1 (.
+
+49836*
+1 (!
+
+523757*
+1 (
+
+523730*
+1 ($
+
+523721*
+1 (
+
+525830*
+1 (
+
+525821*
+1 (
+
+524332*
+1  (/
+
+524721*
+1  (/
+
+524332*
+1  (/
+
+52832*
+1 (
+
+526021*
+1 (
+
+52832*
+1 (
+
+526230*
+1 (
+
+526221*
+1 (
+
+522832*
+1 (
+
+526436*
+1 (
+
+522232*
+1 (
+
+522821*
+1 (
+
+522232*
+1 (
+
+526621*
+1 (
+
+526621*
+1 ("
+
+526832*
+1 ("
+
+707457*
+1    ()
+
+703757*
+1 6  (<
+
+707430*
+1 *  (4
+
+707421*
+1    ()
+
+703730*
+1 =  (A
+
+703721*
+1 6  (<
+
+705830*
+1! !(
+
+705821*
+1!	 !(

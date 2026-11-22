@@ -1,0 +1,17 @@
+
+Wcom.microsoft.gctoolkit.event.SurvivorMemoryPoolSummary#getOccupancyBeforeCollection()JX
+Napi/src/main/java/com/microsoft/gctoolkit/event/SurvivorMemoryPoolSummary.java (,"1*Á
+1 (—
+”
+ (-
+
+%0long"__id*v
+
+__unknown_file (Z*X9
+7com.microsoft.gctoolkit.event.SurvivorMemoryPoolSummary"
+occupancyBeforeCollection"
+ (.
+
+
+%0longB;9
+7com.microsoft.gctoolkit.event.SurvivorMemoryPoolSummaryHX

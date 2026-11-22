@@ -1,0 +1,530 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218483*java2.BË
+V
+Qparser/src/main/java/com/microsoft/gctoolkit/parser/jvm/GarbageCollectorFlag.java2
+	
+type3
+	
+MAIN4
+
+package6
+'
+"com.microsoft.gctoolkit.parser.jvm7
+<
+7com.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag9
+
+
+enum10
+
+access11
+
+public12
+
+
+full-range13
+
+(6:1)-(38:2)14
+
+simple-name15
+
+GarbageCollectorFlag16
+€
+zcom.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag#values()[Lcom/microsoft/gctoolkit/parser/jvm/GarbageCollectorFlag;18
+
+method19
+
+values20
+“
+Œcom.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag#valueOf(Ljava/lang/String;)Lcom/microsoft/gctoolkit/parser/jvm/GarbageCollectorFlag;22
+
+valueOf23
+E
+?com.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag.UseG1GC25
+
+field26
+
+(8:5)-(8:24)27
+
+UseG1GC28
+
+calls29
+I
+Ccom.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag.UseParNewGC31
+
+(9:5)-(9:33)32
+
+UseParNewGC33
+P
+Jcom.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag.UseConcMarkSweepGC35
+
+(10:5)-(10:46)36
+
+UseConcMarkSweepGC37
+K
+Ecom.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag.UseParallelGC39
+
+(11:5)-(11:36)40
+
+UseParallelGC41
+N
+Hcom.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag.UseParallelOldGC43
+
+(12:5)-(12:42)44
+
+UseParallelOldGC45
+I
+Ccom.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag.UseSerialGC47
+
+(13:5)-(13:32)48
+
+UseSerialGC49
+Q
+Kcom.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag.CMSIncrementialMode51
+
+(14:5)-(14:47)52
+
+CMSIncrementialMode53
+
+–com.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag#getEnumFromString(Ljava/lang/String;)Lcom/microsoft/gctoolkit/parser/jvm/GarbageCollectorFlag;55
+
+(16:5)-(22:6)56
+
+getEnumFromString57
+
+returns58
+
+java.lang.String60
+
+unknown61
+
+	has param62
+
+
+uses63
+
+is type64
+
+java.lang.Enum66
+
+
+references67
+Q
+Kjava.lang.Enum#valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;69
+/
+)java.lang.String#trim()Ljava/lang/String;71
+(
+"java.lang.IllegalArgumentException73
+–
+com.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag#fromString(Ljava/lang/String;)Lcom/microsoft/gctoolkit/parser/jvm/GarbageCollectorFlag;75
+
+(24:5)-(26:6)76
+
+
+fromString77
+C
+=com.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag.label79
+
+private80
+
+(28:5)-(28:32)81
+
+label82
+l
+fcom.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag#<init>(Ljava/lang/String;ILjava/lang/String;)V84
+
+(30:5)-(32:6)85
+Z
+Tcom.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag#getLabel()Ljava/lang/String;87
+
+(34:5)-(36:6)88
+
+getLabel89J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j“	
+M
+83G
+838419 *
+1 (28:5B$
+
+
+11
+80
+
+
+13
+85
+
+
+15
+16
+
+68
+686919
+A
+30;
+303126 *
+1	 	(28:5B
+
+
+13
+32
+
+
+15
+33
+A
+38;
+383926 *
+1 (28:5B
+
+
+13
+40
+
+
+15
+41
+A
+34;
+343526 *
+1
+ 
+(28:5B
+
+
+13
+36
+
+
+15
+37
+
+72
+727361
+M
+86G
+868719 *
+1" "(28:5B$
+
+
+11
+12
+
+
+13
+88
+
+
+15
+89
+A
+42;
+424326 *
+1 (28:5B
+
+
+13
+44
+
+
+15
+45
+M
+78G
+787926 *
+1 (28:5B$
+
+
+11
+80
+
+
+13
+81
+
+
+15
+82
+
+65
+656661
+A
+21;
+212219 *
+1 (!28:5B
+
+
+13
+14
+
+
+15
+23
+A
+46;
+464726 *
+1 (28:5B
+
+
+13
+48
+
+
+15
+49
+G
+8B
+8910 *
+1 (!:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+A
+17;
+171819 *
+1 (!28:5B
+
+
+13
+14
+
+
+15
+20
+
+59
+596061
+A
+24;
+242526 *
+1 (28:5B
+
+
+13
+27
+
+
+15
+28
+A
+50;
+505126 *
+1 (28:5B
+
+
+13
+52
+
+
+15
+53
+
+70
+707119
+M
+74G
+747519 *
+1( (228:5B$
+
+
+11
+12
+
+
+13
+76
+
+
+15
+77
+M
+54G
+545519 *
+1( (928:5B$
+
+
+11
+12
+
+
+13
+56
+
+
+15
+57rÈ
+
+
+24829*
+1 (
+
+24829*
+1 (
+
+30829*
+1	 	(
+
+30829*
+1	 	(
+
+34829*
+1
+ 
+(
+
+34829*
+1
+ 
+(
+
+38829*
+1 (
+
+38829*
+1 (
+
+42829*
+1 (
+
+42829*
+1 (
+
+46829*
+1 (
+
+46829*
+1 (
+
+50829*
+1 (
+
+50829*
+1 (
+
+54858*
+1 ('
+
+545962*
+1: (@
+
+54863*
+1 ('
+
+545964*
+1A (G
+
+545963*
+1: (@
+
+54858*
+1 ( 
+
+546567*
+1 ( 
+
+546829*
+1 ( 
+
+54863*
+1! (5
+
+545958*
+1= (H
+
+545967*
+1= (H
+
+547029*
+1D (H
+
+547264*
+1+ (-
+
+547263*
+1 (*
+
+74858*
+1 ('
+
+745962*
+13 (9
+
+74863*
+1 ('
+
+745964*
+1: (>
+
+745963*
+13 (9
+
+74858*
+1 (!
+
+74867*
+1 (!
+
+745429*
+1 (!
+
+785964*
+1 (
+
+785963*
+1 (
+
+785963*
+1 (
+
+835962*
+1 ( 
+
+83829*
+1 (
+
+835964*
+1! (&
+
+835963*
+1 ( 
+
+83863*
+1	 (
+
+83867*
+1	 (
+
+835963*
+1 (
+
+837867*
+1 (
+
+865958*
+1" "(
+
+865963*
+1" "(
+
+865963*
+1# #(
+
+867867*
+1# #(

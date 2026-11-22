@@ -1,0 +1,840 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219391*java2.B…
+G
+Bapi/src/main/java/com/microsoft/gctoolkit/event/jvm/Safepoint.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.jvm7
+0
++com.microsoft.gctoolkit.event.jvm.Safepoint9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(8:1)-(94:2)14
+
+simple-name15
+
+	Safepoint16
+&
+ Recovered#typeBindingLJVMEvent;018
+
+unknown19
+
+extends20
+
+
+uses21
+=
+7com.microsoft.gctoolkit.event.jvm.Safepoint.vmOperation23
+
+field24
+
+private25
+
+(10:5)-(10:38)26
+
+vmOperation27
+
+java.lang.String29
+
+is type30
+Q
+Kcom.microsoft.gctoolkit.event.jvm.Safepoint.totalNumberOfApplicationThreads32
+
+(11:5)-(11:49)33
+%
+totalNumberOfApplicationThreads34
+B
+<com.microsoft.gctoolkit.event.jvm.Safepoint.initiallyRunning36
+
+(12:5)-(12:34)37
+
+initiallyRunning38
+@
+:com.microsoft.gctoolkit.event.jvm.Safepoint.waitingToBlock40
+
+(13:5)-(13:32)41
+
+waitingToBlock42
+>
+8com.microsoft.gctoolkit.event.jvm.Safepoint.spinDuration44
+
+(15:5)-(15:30)45
+
+spinDuration46
+?
+9com.microsoft.gctoolkit.event.jvm.Safepoint.blockDuration48
+
+(16:5)-(16:31)49
+
+blockDuration50
+>
+8com.microsoft.gctoolkit.event.jvm.Safepoint.syncDuration52
+
+(17:5)-(17:30)53
+
+syncDuration54
+A
+;com.microsoft.gctoolkit.event.jvm.Safepoint.cleanupDuration56
+
+(18:5)-(18:33)57
+
+cleanupDuration58
+>
+8com.microsoft.gctoolkit.event.jvm.Safepoint.vmopDuration60
+
+(19:5)-(19:30)61
+
+vmopDuration62
+?
+9com.microsoft.gctoolkit.event.jvm.Safepoint.pageTrapCount64
+
+(21:5)-(21:31)65
+
+pageTrapCount66
+]
+Wcom.microsoft.gctoolkit.event.jvm.Safepoint#<init>(Ljava/lang/String;LDateTimeStamp;D)V68
+
+method69
+
+(23:5)-(26:6)70
+
+	has param71
++
+%Recovered#typeBindingLDateTimeStamp;073
+
+calls74
+
+
+references75
+J
+Dcom.microsoft.gctoolkit.event.jvm.Safepoint#recordThreadCounts(III)V77
+
+(29:5)-(33:6)78
+
+recordThreadCounts79
+I
+Ccom.microsoft.gctoolkit.event.jvm.Safepoint#recordDurations(IIIII)V81
+
+(36:5)-(42:6)82
+
+recordDurations83
+I
+Ccom.microsoft.gctoolkit.event.jvm.Safepoint#recordPageTrapCount(I)V85
+
+(45:5)-(47:6)86
+
+recordPageTrapCount87
+T
+Ncom.microsoft.gctoolkit.event.jvm.Safepoint#getVmOperation()Ljava/lang/String;89
+
+(49:5)-(51:6)90
+
+getVmOperation91
+
+returns92
+W
+Qcom.microsoft.gctoolkit.event.jvm.Safepoint#getTotalNumberOfApplicationThreads()I94
+
+(53:5)-(55:6)95
+(
+"getTotalNumberOfApplicationThreads96
+H
+Bcom.microsoft.gctoolkit.event.jvm.Safepoint#getInitiallyRunning()I98
+
+(57:5)-(59:6)99
+
+getInitiallyRunning100
+G
+@com.microsoft.gctoolkit.event.jvm.Safepoint#getWaitingToBlock()I102
+
+(61:5)-(63:6)103
+
+getWaitingToBlock104
+E
+>com.microsoft.gctoolkit.event.jvm.Safepoint#getSpinDuration()I106
+
+(65:5)-(67:6)107
+
+getSpinDuration108
+F
+?com.microsoft.gctoolkit.event.jvm.Safepoint#getBlockDuration()I110
+
+(69:5)-(71:6)111
+
+getBlockDuration112
+E
+>com.microsoft.gctoolkit.event.jvm.Safepoint#getSyncDuration()I114
+
+(73:5)-(75:6)115
+
+getSyncDuration116
+H
+Acom.microsoft.gctoolkit.event.jvm.Safepoint#getCleanupDuration()I118
+
+(77:5)-(79:6)119
+
+getCleanupDuration120
+E
+>com.microsoft.gctoolkit.event.jvm.Safepoint#getVmopDuration()I122
+
+(81:5)-(83:6)123
+
+getVmopDuration124
+F
+?com.microsoft.gctoolkit.event.jvm.Safepoint#getPageTrapCount()I126
+
+(85:5)-(87:6)127
+
+getPageTrapCount128
+O
+Hcom.microsoft.gctoolkit.event.jvm.Safepoint#toString()Ljava/lang/String;130
+
+(89:5)-(92:6)131
+
+toString132
+
+java.lang.Override133
+
+annotated by135J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j…
+R
+101K
+10110269 *
+1= =(!28:5B&
+
+
+11
+12
+
+13
+103
+
+15
+104
+M
+59G
+596024 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+61
+
+
+15
+62
+
+134
+13413319
+M
+55G
+555624 *
+1 ( 28:5B$
+
+
+11
+25
+
+
+13
+57
+
+
+15
+58
+M
+63G
+636424 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+65
+
+
+15
+66
+M
+93G
+939469 *
+15 5(228:5B$
+
+
+11
+12
+
+
+13
+95
+
+
+15
+96
+M
+43G
+434424 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+45
+
+
+15
+46
+R
+109K
+10911069 *
+1E E( 28:5B&
+
+
+11
+12
+
+13
+111
+
+15
+112
+R
+125K
+12512669 *
+1U U( 28:5B&
+
+
+11
+12
+
+13
+127
+
+15
+128
+[
+129T
+12913069 *
+1Z Z(28:5B&
+
+
+11
+12
+
+13
+131
+
+15
+132R
+
+133
+
+17
+171819
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+31G
+313224 *
+1 (028:5B$
+
+
+11
+25
+
+
+13
+33
+
+
+15
+34
+
+28
+282919
+M
+22G
+222324 *
+1
+ 
+(%28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+M
+76G
+767769 *
+1 (#28:5B$
+
+
+11
+12
+
+
+13
+78
+
+
+15
+79
+N
+97H
+979869 *
+19 9(#28:5B%
+
+
+11
+12
+
+
+13
+99
+
+15
+100
+M
+67G
+676869 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+70
+
+
+15
+16
+R
+105K
+10510669 *
+1A A(28:5B&
+
+
+11
+12
+
+13
+107
+
+15
+108
+R
+121K
+12112269 *
+1Q Q(28:5B&
+
+
+11
+12
+
+13
+123
+
+15
+124
+R
+117K
+11711869 *
+1M M("28:5B&
+
+
+11
+12
+
+13
+119
+
+15
+120
+M
+39G
+394024 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+41
+
+
+15
+42
+M
+51G
+515224 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+53
+
+
+15
+54
+M
+47G
+474824 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+49
+
+
+15
+50
+M
+80G
+808169 *
+1$ $( 28:5B$
+
+
+11
+12
+
+
+13
+82
+
+
+15
+83
+M
+84G
+848569 *
+1- -($28:5B$
+
+
+11
+12
+
+
+13
+86
+
+
+15
+87
+R
+113K
+11311469 *
+1I I(28:5B&
+
+
+11
+12
+
+13
+115
+
+15
+116
+M
+88G
+888969 *
+11 1(!28:5B$
+
+
+11
+12
+
+
+13
+90
+
+
+15
+91
+
+72
+727319
+M
+35G
+353624 *
+1 (!28:5B$
+
+
+11
+25
+
+
+13
+37
+
+
+15
+38rï
+
+81720*
+1  ((
+
+81721*
+1  ((
+
+222830*
+1
+ 
+(
+
+222821*
+1
+ 
+(
+
+222821*
+1
+ 
+(%
+
+672871*
+1 (
+
+677271*
+1. (;
+
+67874*
+1 (
+
+672830*
+1 (,
+
+672821*
+1 (
+
+677230*
+1< (E
+
+677221*
+1. (;
+
+67821*
+1	 (
+
+67875*
+1	 (
+
+672821*
+1 (
+
+672275*
+1 (
+
+76821*
+1	 (
+
+76875*
+1	 (
+
+763175*
+1 (-
+
+76821*
+1	 (
+
+76875*
+1	 (
+
+763575*
+1 (
+
+76821*
+1 	  (
+
+76875*
+1 	  (
+
+763975*
+1   (
+
+80821*
+1%	 %(
+
+80875*
+1%	 %(
+
+804375*
+1% %(
+
+80821*
+1&	 &(
+
+80875*
+1&	 &(
+
+804775*
+1& &(
+
+80821*
+1'	 '(
+
+80875*
+1'	 '(
+
+805175*
+1' '(
+
+80821*
+1(	 ((
+
+80875*
+1(	 ((
+
+805575*
+1( ((
+
+80821*
+1)	 )(
+
+80875*
+1)	 )(
+
+805975*
+1) )(
+
+84821*
+1.	 .(
+
+84875*
+1.	 .(
+
+846375*
+1. .(
+
+882892*
+11 1(
+
+882821*
+11 1(
+
+882821*
+12 2(
+
+882275*
+12 2(
+
+933175*
+16 6(/
+
+973575*
+1: :( 
+
+1013975*
+1> >(
+
+1054375*
+1B B(
+
+1094775*
+1F F(
+
+1135175*
+1J J(
+
+1175575*
+1N N(
+
+1215975*
+1R R(
+
+1256375*
+1V V(
+
+1292892*
+1Z Z(
+
+129134135*
+1Y Y(
+
+12913421*
+1Y Y(
+
+1292821*
+1Z Z(
+
+1292892*
+1[ [(#
+
+129875*
+1[ [(#
+
+1298874*
+1[ [(#
+
+129875*
+1[ [(
+
+129821*
+1[ [(
+
+129875*
+1[ [(

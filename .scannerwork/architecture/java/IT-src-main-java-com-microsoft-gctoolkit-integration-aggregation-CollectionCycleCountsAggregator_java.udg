@@ -1,0 +1,505 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218921*java2.B˘
+j
+eIT/src/main/java/com/microsoft/gctoolkit/integration/aggregation/CollectionCycleCountsAggregator.java2
+	
+type3
+	
+MAIN4
+
+package6
+4
+/com.microsoft.gctoolkit.integration.aggregation7
+T
+Ocom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsAggregator9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(14:1)-(55:2)14
+
+simple-name15
+%
+CollectionCycleCountsAggregator16
+3
+-com.microsoft.gctoolkit.aggregator.Aggregates17
+(
+"Recovered#typeBindingLAggregator;019
+
+unknown20
+
+extends21
+
+annotated by23
+
+
+uses24
+4
+.com.microsoft.gctoolkit.aggregator.EventSource26
+9
+3com.microsoft.gctoolkit.aggregator.EventSource.G1GC28
+
+
+references29
+A
+;com.microsoft.gctoolkit.aggregator.EventSource.GENERATIONAL31
+8
+2com.microsoft.gctoolkit.aggregator.EventSource.ZGC33
+?
+9com.microsoft.gctoolkit.aggregator.EventSource.SHENANDOAH35
+>
+8Recovered#typeBindingLCollectionCycleCountsAggregation;037
+Å
+{com.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsAggregator#<init>(LCollectionCycleCountsAggregation;)V39
+
+method40
+
+(17:5)-(26:6)41
+
+	has param42
+
+calls43
+
+is type44
+6
+0Recovered#typeBindingLGenerationalGCPauseEvent;046
+,
+&Recovered#typeBindingLG1GCPauseEvent;048
+1
++Recovered#typeBindingLG1GCConcurrentEvent;050
+/
+)Recovered#typeBindingLZGCFullCollection;052
+.
+(Recovered#typeBindingLZGCOldCollection;054
+:
+4com.microsoft.gctoolkit.event.zgc.ZGCYoungCollection56
+-
+'Recovered#typeBindingLShenandoahCycle;058
+q
+kcom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsAggregator#count(LZGCFullCollection;)V60
+
+private61
+
+(28:5)-(30:6)62
+
+count63
+p
+jcom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsAggregator#count(LZGCOldCollection;)V65
+
+(32:5)-(34:6)66
+ï
+écom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsAggregator#count(Lcom/microsoft/gctoolkit/event/zgc/ZGCYoungCollection;)V68
+
+(36:5)-(38:6)69
+o
+icom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsAggregator#count(LShenandoahCycle;)V71
+
+(40:5)-(42:6)72
+n
+hcom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsAggregator#count(LG1GCPauseEvent;)V74
+
+(44:5)-(46:6)75
+s
+mcom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsAggregator#count(LG1GCConcurrentEvent;)V77
+
+(48:5)-(50:6)78
+x
+rcom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsAggregator#count(LGenerationalGCPauseEvent;)V80
+
+(52:5)-(54:6)81J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jı
+
+30
+303120
+M
+73G
+737440 *
+1, ,(28:5B$
+
+
+11
+12
+
+
+13
+75
+
+
+15
+63
+
+47
+474820
+
+36
+363720
+M
+38G
+383940 *
+1 (+28:5B$
+
+
+11
+12
+
+
+13
+41
+
+
+15
+16
+
+51
+515220
+
+45
+454620
+
+55
+555620
+
+27
+272820
+
+49
+495020
+
+53
+535420
+
+57
+575820
+M
+67G
+676840 *
+1$ $(28:5B$
+
+
+11
+61
+
+
+13
+69
+
+
+15
+63
+M
+79G
+798040 *
+14 4(28:5B$
+
+
+11
+12
+
+
+13
+81
+
+
+15
+63
+
+18
+181920
+M
+64G
+646540 *
+1   (28:5B$
+
+
+11
+61
+
+
+13
+66
+
+
+15
+63
+
+34
+343520
+M
+70G
+707140 *
+1( ((28:5B$
+
+
+11
+61
+
+
+13
+72
+
+
+15
+63
+
+22
+221720
+M
+76G
+767740 *
+10 0(28:5B$
+
+
+11
+12
+
+
+13
+78
+
+
+15
+63
+O
+8J
+8910 *
+1 (-:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16R
+
+17
+M
+59G
+596040 *
+1 (28:5B$
+
+
+11
+61
+
+
+13
+62
+
+
+15
+63
+
+32
+323320
+
+25
+252620rÖ
+
+81821*
+16 (b
+
+82223*
+1 (`
+
+82224*
+1 (
+
+82524*
+1 (
+
+82524*
+1 (
+
+82729*
+1 (
+
+82524*
+1 (*
+
+82524*
+1+ (7
+
+83029*
+1+ (7
+
+82524*
+18 (C
+
+82524*
+1D (G
+
+83229*
+1D (G
+
+82524*
+1H (S
+
+82524*
+1T (^
+
+83429*
+1T (^
+
+81824*
+16 (@
+
+83624*
+1A (a
+
+383642*
+1, (L
+
+38843*
+1 (+
+
+383644*
+1M (T
+
+383624*
+1, (L
+
+384524*
+1 (*
+
+38824*
+12 (6
+
+38829*
+12 (6
+
+384724*
+1 ( 
+
+38824*
+1( (,
+
+38829*
+1( (,
+
+384924*
+1 (%
+
+38824*
+1- (1
+
+38829*
+1- (1
+
+385124*
+1 (#
+
+38824*
+1+ (/
+
+38829*
+1+ (/
+
+385324*
+1 ("
+
+38824*
+1* (.
+
+38829*
+1* (.
+
+385524*
+1 ($
+
+38824*
+1, (0
+
+38829*
+1, (0
+
+385724*
+1 (!
+
+38824*
+1( (,
+
+38829*
+1( (,
+
+595142*
+1 ()
+
+595144*
+1* (/
+
+595124*
+1 ()
+
+645342*
+1   ((
+
+645344*
+1 )  (.
+
+645324*
+1   ((
+
+675542*
+1$ $(*
+
+675544*
+1$+ $(0
+
+675524*
+1$ $(*
+
+705742*
+1( (('
+
+705744*
+1(( ((-
+
+705724*
+1( (('
+
+734742*
+1, ,(%
+
+734744*
+1,& ,(+
+
+734724*
+1, ,(%
+
+764942*
+10 0(*
+
+764944*
+10+ 0(0
+
+764924*
+10 0(*
+
+794542*
+14 4(/
+
+794544*
+140 4(5
+
+794524*
+14 4(/

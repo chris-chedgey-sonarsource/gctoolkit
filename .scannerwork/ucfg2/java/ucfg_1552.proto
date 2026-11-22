@@ -1,0 +1,17 @@
+
+Ncom.microsoft.gctoolkit.event.MemoryPoolSummary#getOccupancyAfterCollection()JP
+Fapi/src/main/java/com/microsoft/gctoolkit/event/MemoryPoolSummary.java (+"1*¸
+1 (Ž
+‹
+ (,
+
+%0long"__id*m
+
+__unknown_file (Q*O1
+/com.microsoft.gctoolkit.event.MemoryPoolSummary"
+occupancyAfterCollection"
+ (-
+
+
+%0longB31
+/com.microsoft.gctoolkit.event.MemoryPoolSummaryHX

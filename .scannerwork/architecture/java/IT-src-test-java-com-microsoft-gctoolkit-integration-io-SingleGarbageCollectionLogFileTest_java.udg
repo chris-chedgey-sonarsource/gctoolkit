@@ -1,0 +1,363 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218373*java2.B·
+d
+_IT/src/test/java/com/microsoft/gctoolkit/integration/io/SingleGarbageCollectionLogFileTest.java2
+	
+type3
+	
+MAIN4
+
+package6
++
+&com.microsoft.gctoolkit.integration.io7
+N
+Icom.microsoft.gctoolkit.integration.io.SingleGarbageCollectionLogFileTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(15:1)-(64:2)14
+
+simple-name15
+(
+"SingleGarbageCollectionLogFileTest16
+[
+Ucom.microsoft.gctoolkit.integration.io.SingleGarbageCollectionLogFileTest.unifiedLogs18
+
+field19
+
+private20
+
+(17:5)-(17:170)21
+
+unifiedLogs22
+
+java.lang.String24
+
+unknown25
+
+is type26
+
+
+uses27
+\
+Vcom.microsoft.gctoolkit.integration.io.SingleGarbageCollectionLogFileTest.logIsUnified29
+
+(18:5)-(18:66)30
+
+logIsUnified31
+[
+Ucom.microsoft.gctoolkit.integration.io.SingleGarbageCollectionLogFileTest.logIsZipped33
+
+(19:5)-(19:66)34
+
+logIsZipped35
+\
+Vcom.microsoft.gctoolkit.integration.io.SingleGarbageCollectionLogFileTest.logIsGZipped37
+
+(20:5)-(20:67)38
+
+logIsGZipped39
+]
+Wcom.microsoft.gctoolkit.integration.io.SingleGarbageCollectionLogFileTest#unifiedLog()V41
+
+method42
+
+(22:5)-(26:6)43
+
+
+unifiedLog44
+
+
+Test46
+
+annotated by47
+"
+Recovered#typeBindingLTest;049
+
+
+references50
+x
+rcom.microsoft.gctoolkit.integration.io.SingleGarbageCollectionLogFileTest#logStreamingTest(Ljava/lang/String;ZZZ)V52
+
+calls53
+
+(28:5)-(63:6)54
+
+logStreamingTest55
+
+	has param56
+
+java.nio.file.Path58
+-
+'Recovered#typeBindingLSingleGCLogFile;060
+
+java.io.IOException62
+'
+!com.microsoft.gctoolkit.jvm.Diary64
+;
+5com.microsoft.gctoolkit.jvm.Diary#isUnifiedLogging()Z66
+-
+'Recovered#typeBindingLLogFileMetadata;068J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j×
+M
+17G
+171819 *
+1 (!28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+M
+28G
+282919 *
+1 (#28:5B$
+
+
+11
+20
+
+
+13
+30
+
+
+15
+31
+
+63
+636425
+
+59
+596025
+
+65
+656642
+
+61
+616225
+M
+40G
+404142 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+43
+
+
+15
+44
+M
+51G
+515242 *
+1 ("28:5B$
+
+
+11
+20
+
+
+13
+54
+
+
+15
+55
+
+45
+454625
+M
+36G
+363719 *
+1 (#28:5B$
+
+
+11
+20
+
+
+13
+38
+
+
+15
+39
+M
+32G
+323319 *
+1 ("28:5B$
+
+
+11
+20
+
+
+13
+34
+
+
+15
+35
+
+48
+484925
+
+67
+676825
+G
+8B
+8910 *
+1 (0:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+23
+232425
+
+57
+575825r°
+
+172326*
+1 (
+
+172327*
+1 (
+
+172327*
+1 (!
+
+404547*
+1 (
+
+
+404827*
+1 (
+
+
+402327*
+1% (0
+
+401750*
+1% (0
+
+40850*
+1 (
+
+405153*
+1 (
+
+402327*
+1 ()
+
+401750*
+1 ()
+
+402850*
+12 (>
+
+403250*
+1G (R
+
+403650*
+1[ (g
+
+512356*
+1# ()
+
+512326*
+1* (-
+
+512327*
+1# ()
+
+515726*
+1 (
+
+515727*
+1	 (
+
+515926*
+1 ("
+
+515927*
+1	 (
+
+516126*
+1" "(!
+
+516127*
+1" "(
+
+516126*
+1) )( 
+
+516127*
+1) )(
+
+516326*
+1. .(
+
+516327*
+1. .(
+
+516350*
+10# 0(9
+
+516553*
+10) 0(9
+
+516126*
+11 1(!
+
+516127*
+11 1(
+
+516726*
+16 6(%
+
+516727*
+16 6(
+
+516126*
+1< <(!
+
+516127*
+1< <(

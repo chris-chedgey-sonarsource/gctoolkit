@@ -1,0 +1,725 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220045*java2.B¼
+K
+Fapi/src/main/java/com/microsoft/gctoolkit/event/MemoryPoolSummary.java2
+	
+type3
+	
+MAIN4
+
+package6
+"
+com.microsoft.gctoolkit.event7
+4
+/com.microsoft.gctoolkit.event.MemoryPoolSummary9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(74:2)14
+
+simple-name15
+
+MemoryPoolSummary16
+O
+Icom.microsoft.gctoolkit.event.MemoryPoolSummary.occupancyBeforeCollection18
+
+field19
+
+private20
+
+(7:5)-(7:50)21
+
+occupancyBeforeCollection22
+J
+Dcom.microsoft.gctoolkit.event.MemoryPoolSummary.sizeBeforeCollection24
+
+(8:5)-(8:45)25
+
+sizeBeforeCollection26
+N
+Hcom.microsoft.gctoolkit.event.MemoryPoolSummary.occupancyAfterCollection28
+
+(9:5)-(9:49)29
+
+occupancyAfterCollection30
+I
+Ccom.microsoft.gctoolkit.event.MemoryPoolSummary.sizeAfterCollection32
+
+(10:5)-(10:44)33
+
+sizeAfterCollection34
+C
+=com.microsoft.gctoolkit.event.MemoryPoolSummary#<init>(JJJJ)V36
+
+method37
+
+(12:5)-(17:6)38
+
+calls39
+
+
+uses40
+
+
+references41
+B
+<com.microsoft.gctoolkit.event.MemoryPoolSummary#<init>(JJJ)V43
+
+(19:5)-(21:6)44
+U
+Ocom.microsoft.gctoolkit.event.MemoryPoolSummary#getOccupancyBeforeCollection()J46
+
+(23:5)-(25:6)47
+"
+getOccupancyBeforeCollection48
+T
+Ncom.microsoft.gctoolkit.event.MemoryPoolSummary#getOccupancyAfterCollection()J50
+
+(27:5)-(29:6)51
+!
+getOccupancyAfterCollection52
+P
+Jcom.microsoft.gctoolkit.event.MemoryPoolSummary#getSizeBeforeCollection()J54
+
+(31:5)-(33:6)55
+
+getSizeBeforeCollection56
+O
+Icom.microsoft.gctoolkit.event.MemoryPoolSummary#getSizeAfterCollection()J58
+
+(35:5)-(37:6)59
+
+getSizeAfterCollection60
+ 
+™com.microsoft.gctoolkit.event.MemoryPoolSummary#minus(Lcom/microsoft/gctoolkit/event/MemoryPoolSummary;)Lcom/microsoft/gctoolkit/event/MemoryPoolSummary;62
+
+(39:5)-(42:6)63
+
+minus64
+
+returns65
+
+	has param66
+
+is type67
+ž
+—com.microsoft.gctoolkit.event.MemoryPoolSummary#add(Lcom/microsoft/gctoolkit/event/MemoryPoolSummary;)Lcom/microsoft/gctoolkit/event/MemoryPoolSummary;69
+
+(44:5)-(50:6)70
+	
+add71
+H
+Bcom.microsoft.gctoolkit.event.MemoryPoolSummary#kBytesRecovered()J73
+
+(52:5)-(55:6)74
+
+kBytesRecovered75
+C
+=com.microsoft.gctoolkit.event.MemoryPoolSummary#kByteDelta()J77
+y
+scom.microsoft.gctoolkit.event.MemoryPoolSummary#kBytesAllocated(Lcom/microsoft/gctoolkit/event/MemoryPoolSummary;)J79
+
+(57:5)-(60:6)80
+
+kBytesAllocated81
+
+(63:5)-(65:6)82
+
+
+kByteDelta83
+@
+:com.microsoft.gctoolkit.event.MemoryPoolSummary#isValid()Z85
+
+(67:5)-(69:6)86
+
+isValid87
+R
+Lcom.microsoft.gctoolkit.event.MemoryPoolSummary#toString()Ljava/lang/String;89
+
+(71:5)-(73:6)90
+
+toString91
+
+java.lang.String93
+
+unknown94J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jœ
+M
+17G
+171819 *
+1 (128:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+M
+42G
+424337 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+16
+M
+88G
+888937 *
+1G G(28:5B$
+
+
+11
+12
+
+
+13
+90
+
+
+15
+91
+M
+45G
+454637 *
+1 (-28:5B$
+
+
+11
+12
+
+
+13
+47
+
+
+15
+48
+M
+57G
+575837 *
+1# #('28:5B$
+
+
+11
+12
+
+
+13
+59
+
+
+15
+60
+M
+61G
+616237 *
+1' '(#28:5B$
+
+
+11
+12
+
+
+13
+63
+
+
+15
+64
+M
+84G
+848537 *
+1C C(28:5B$
+
+
+11
+12
+
+
+13
+86
+
+
+15
+87
+M
+27G
+272819 *
+1	 	(028:5B$
+
+
+11
+20
+
+
+13
+29
+
+
+15
+30
+M
+35G
+353637 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+38
+
+
+15
+16
+M
+78G
+787937 *
+19 9( 28:5B$
+
+
+11
+12
+
+
+13
+80
+
+
+15
+81
+M
+53G
+535437 *
+1 ((28:5B$
+
+
+11
+12
+
+
+13
+55
+
+
+15
+56
+M
+31G
+313219 *
+1
+ 
+(+28:5B$
+
+
+11
+20
+
+
+13
+33
+
+
+15
+34
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+72G
+727337 *
+14 4( 28:5B$
+
+
+11
+12
+
+
+13
+74
+
+
+15
+75
+M
+76G
+767737 *
+1? ?(28:5B$
+
+
+11
+12
+
+
+13
+82
+
+
+15
+83
+M
+23G
+232419 *
+1 (,28:5B$
+
+
+11
+20
+
+
+13
+25
+
+
+15
+26
+M
+68G
+686937 *
+1, ,(!28:5B$
+
+
+11
+12
+
+
+13
+70
+
+
+15
+71
+M
+49G
+495037 *
+1 (,28:5B$
+
+
+11
+12
+
+
+13
+51
+
+
+15
+52
+
+92
+929394rÒ
+
+35839*
+1 (
+
+35840*
+1	 (
+
+35841*
+1	 (
+
+351741*
+1 ('
+
+35840*
+1	 (
+
+35841*
+1	 (
+
+352341*
+1 ("
+
+35840*
+1	 (
+
+35841*
+1	 (
+
+352741*
+1 (&
+
+35840*
+1	 (
+
+35841*
+1	 (
+
+353141*
+1 (!
+
+42839*
+1 (
+
+42841*
+1	 (
+
+42839*
+1	 (
+
+42839*
+1	 (
+
+45840*
+1 (
+
+45841*
+1 (
+
+451741*
+1 (.
+
+49840*
+1 (
+
+49841*
+1 (
+
+492741*
+1 (-
+
+53840*
+1   (
+
+53841*
+1   (
+
+532341*
+1   ()
+
+57840*
+1$ $(
+
+57841*
+1$ $(
+
+573141*
+1$ $((
+
+61865*
+1' '(
+
+61866*
+1'$ '(5
+
+61840*
+1' '(
+
+61867*
+1'6 '(G
+
+61840*
+1'$ '(5
+
+61839*
+1( ((%
+
+61841*
+1(& ((B
+
+614539*
+1(& ((B
+
+61841*
+1(G ((u
+
+614539*
+1(Y ((u
+
+61841*
+1(y ((
+
+615339*
+1(y ((
+
+61841*
+1(• ((¾
+
+615339*
+1(§ ((¾
+
+61841*
+1) )(,
+
+614939*
+1) )(,
+
+61841*
+1)1 )(^
+
+614939*
+1)C )(^
+
+61841*
+1)b )(x
+
+615739*
+1)b )(x
+
+61841*
+1)} )(¥
+
+615739*
+1) )(¥
+
+68865*
+1, ,(
+
+68866*
+1," ,(3
+
+68840*
+1, ,(
+
+68867*
+1,4 ,(E
+
+68840*
+1," ,(3
+
+68839*
+1- -(%
+
+68841*
+1. .(-
+
+684539*
+1. .(-
+
+68841*
+1.2 .(`
+
+684539*
+1.D .(`
+
+68841*
+1/ /((
+
+685339*
+1/ /((
+
+68841*
+1/- /(V
+
+685339*
+1/? /(V
+
+68841*
+10 0(,
+
+684939*
+10 0(,
+
+68841*
+101 0(^
+
+684939*
+10C 0(^
+
+68841*
+11 1('
+
+685739*
+11 1('
+
+68841*
+11, 1(T
+
+685739*
+11> 1(T
+
+72841*
+15  5(*
+
+727639*
+15  5(*
+
+78866*
+19! 9(2
+
+78867*
+193 9(D
+
+78840*
+19! 9(2
+
+781741*
+1:  :(9
+
+78841*
+1:< :(i
+
+784939*
+1:N :(i
+
+761741*
+1@ @()
+
+762741*
+1@, @(D
+
+843141*
+1D D(#
+
+889265*
+1G G(
+
+889240*
+1G G(
+
+881741*
+1H H()
+
+882341*
+1H3 H(G
+
+882741*
+1HS H(k
+
+883141*
+1Hu H(ˆ

@@ -1,0 +1,27 @@
+
+Qcom.microsoft.gctoolkit.parser.unified.UnifiedGCLogTrace#get(I)Ljava/lang/String;\
+Rparser/src/main/java/com/microsoft/gctoolkit/parser/unified/UnifiedGCLogTrace.java ("1*ž
+1 (™
+–
+ (
+%0java.util.regex.Matcher"__id*e
+
+__unknown_file (I*G:
+8com.microsoft.gctoolkit.parser.unified.UnifiedGCLogTrace"	
+matcherÌÉ
+ (#
+%1java.lang.String"2java.util.regex.Matcher#group(I)Ljava/lang/String;*;
+
+__unknown_file (
+
+%0java.util.regex.Matcher**
+
+__unknown_file (
+
+indexint2group(I)"$
+ ($
+
+%1java.lang.String:
+ (
+indexintB<:
+8com.microsoft.gctoolkit.parser.unified.UnifiedGCLogTraceH

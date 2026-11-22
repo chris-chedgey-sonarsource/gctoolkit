@@ -1,0 +1,105 @@
+
+Bcom.microsoft.gctoolkit.GCToolKit#isDebugging(Ljava/lang/String;)ZB
+8api/src/main/java/com/microsoft/gctoolkit/GCToolKit.java0 0(&"7*‹
+24 4(#N
+L
+4 4(#
+%7java.lang.String"__id*"
+
+__unknown_file (
+""n
+l
+4- 4(<
+%8java.lang.String"__concat*
+4- 4(0
+-*+
+43 4(<
+
+	classNamejava.lang.Stringâß
+4 4(=
+%9boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*4
+
+__unknown_file (
+
+%7java.lang.String*4
+
+__unknown_file (
+
+%8java.lang.String2"contains(Ljava/lang/CharSequence;)P
+N
+4 4(=
+%10boolean"__not*+
+
+__unknown_file (
+
+%9boolean*
+1*Õ
+438 3(GN
+L
+38 3(G
+%5java.lang.String"__id*"
+
+__unknown_file (
+""éæ
+38 3([
+%6boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*4
+
+__unknown_file (
+
+%5java.lang.String*;
+
+__unknown_file (
+
+	classNamejava.lang.String2"contains(Ljava/lang/CharSequence;)*
+
+1
+2*È
+53 3($N
+L
+3 3($
+%3java.lang.String"__id*"
+
+__unknown_file (
+""ÑÎ
+3 3(4
+%4boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*4
+
+__unknown_file (
+
+%3java.lang.String*#
+
+__unknown_file (
+all2"contains(Ljava/lang/CharSequence;)*
+1
+2
+4*è
+62 2(#N
+L
+2 2(#
+%1java.lang.String"__id*"
+
+__unknown_file (
+""yw
+2 2(-
+%2boolean"java.lang.String#isEmpty()Z*4
+
+__unknown_file (
+
+%1java.lang.String2	isEmpty()*
+1
+5*d
+71 1(E
+C
+1 1(
+%0boolean"__id*"
+
+__unknown_file (
+""*
+1
+6*!
+11 4(@"
+1 4(@
+"":)
+0' 0(7
+	classNamejava.lang.StringB%"#
+!com.microsoft.gctoolkit.GCToolKitX

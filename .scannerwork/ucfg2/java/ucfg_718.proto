@@ -1,0 +1,39 @@
+
+Hcom.microsoft.gctoolkit.aggregator.JVMEventDispatcher#%field_initializerV
+Lapi/src/main/java/com/microsoft/gctoolkit/aggregator/JVMEventDispatcher.java ("1*¯
+1
+__unknown_file (b`
+b (u,
+%0&java.util.concurrent.ConcurrentHashMap"&java.util.concurrent.ConcurrentHashMapë
+é
+^ (w
+%1"0java.util.concurrent.ConcurrentHashMap#<init>()V*J
+
+__unknown_file (.
+,
+%0&java.util.concurrent.ConcurrentHashMap¨
+©
+ (xK7
+5com.microsoft.gctoolkit.aggregator.JVMEventDispatcher"
+eventConsumers"__id*J
+
+__unknown_file (.
+,
+%0&java.util.concurrent.ConcurrentHashMapè
+å
+; (F
+%2"__declareFunction*g
+
+__unknown_file (KI
+G__sonar_lambda_68$com.microsoft.gctoolkit.aggregator.JVMEventDispatcherÄ
+~
+ (GH7
+5com.microsoft.gctoolkit.aggregator.JVMEventDispatcher"
+nopConsumer"__id*"
+
+__unknown_file (
+
+%2"
+ Q(
+implicit returnB97
+5com.microsoft.gctoolkit.aggregator.JVMEventDispatcher

@@ -1,0 +1,46 @@
+
+Gcom.microsoft.gctoolkit.parser.GCParseRule#toString()Ljava/lang/String;N
+Dparser/src/main/java/com/microsoft/gctoolkit/parser/GCParseRule.java, ,("1*Ó
+1- -(€
+~
+- -(
+%0java.lang.String"__id*T
+
+__unknown_file (8*6,
+*com.microsoft.gctoolkit.parser.GCParseRule"
+namej
+h
+- -(!
+%1java.lang.String"__concat*$
+- -(
+
+%0java.lang.String*
+- -(!
+ -> ‹
+ˆ
+-$ -(+
+%2java.util.regex.Pattern"__id*W
+
+__unknown_file (;*9,
+*com.microsoft.gctoolkit.parser.GCParseRule"	
+pattern¤¡
+-$ -(6
+%3java.lang.String"4java.util.regex.Pattern#toString()Ljava/lang/String;*;
+
+__unknown_file (
+
+%2java.util.regex.Pattern2
+toString()z
+x
+- -(6
+%4java.lang.String"__concat*$
+- -(!
+
+%1java.lang.String*$
+-$ -(6
+
+%3java.lang.String"$
+- -(7
+
+%4java.lang.StringB.,
+*com.microsoft.gctoolkit.parser.GCParseRuleH

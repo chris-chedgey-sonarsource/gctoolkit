@@ -1,0 +1,60 @@
+
+\com.microsoft.gctoolkit.integration.collections.XYDataSet#maxOfY()Ljava/util/OptionalDouble;Y
+OIT/src/main/java/com/microsoft/gctoolkit/integration/collections/XYDataSet.java6 6( "1*ž
+17 7(”
+‘
+7 7(
+%0java.util.List"__id*i
+
+__unknown_file (M*K;
+9com.microsoft.gctoolkit.integration.collections.XYDataSet"
+
+dataSeries¢Ÿ
+7 7("
+%1java.util.stream.Stream"6java.util.Collection#stream()Ljava/util/stream/Stream;*2
+
+__unknown_file (
+
+%0java.util.List2stream()°
+­
+8 8(Z!
+%2java.util.function.Function"__declareFunction*k
+
+__unknown_file (OM
+K__sonar_lambda_51$com.microsoft.gctoolkit.integration.collections.XYDataSet£ 
+7 8([
+%3java.util.stream.Stream"Sjava.util.stream.Stream#map(Ljava/util/function/Function;)Ljava/util/stream/Stream;*;
+
+__unknown_file (
+
+%1java.util.stream.Stream*?
+
+__unknown_file (#
+!
+%2java.util.function.Function2"map(Ljava/util/function/Function;)¸
+µ
+9 9(0)
+%4#java.util.function.ToDoubleFunction"__declareFunction*k
+
+__unknown_file (OM
+K__sonar_lambda_52$com.microsoft.gctoolkit.integration.collections.XYDataSet×Ô
+7 9(1#
+%5java.util.stream.DoubleStream"ijava.util.stream.Stream#mapToDouble(Ljava/util/function/ToDoubleFunction;)Ljava/util/stream/DoubleStream;*;
+
+__unknown_file (
+
+%3java.util.stream.Stream*G
+
+__unknown_file (+
+)
+%4#java.util.function.ToDoubleFunction22mapToDouble(Ljava/util/function/ToDoubleFunction;)¶³
+7 :(
+%6java.util.OptionalDouble"=java.util.stream.DoubleStream#max()Ljava/util/OptionalDouble;*A
+
+__unknown_file (%
+#
+%5java.util.stream.DoubleStream2max()",
+7 :( 
+
+%6java.util.OptionalDoubleB=;
+9com.microsoft.gctoolkit.integration.collections.XYDataSetH

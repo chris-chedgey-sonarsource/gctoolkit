@@ -1,0 +1,294 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217187*java2.B‚
+
+R
+Mparser/src/test/java/com/microsoft/gctoolkit/parser/ShenandoahParserTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.microsoft.gctoolkit.parser7
+8
+3com.microsoft.gctoolkit.parser.ShenandoahParserTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(89:2)14
+
+simple-name15
+
+ShenandoahParserTest16
+(
+"Recovered#typeBindingLParserTest;018
+
+unknown19
+
+extends20
+
+
+uses21
+N
+Hcom.microsoft.gctoolkit.parser.ShenandoahParserTest#diarizer()LDiarizer;23
+
+method24
+
+	protected25
+
+(15:5)-(18:6)26
+
+diarizer27
+
+java.lang.Override28
+
+Diarizer30
+
+returns31
+
+annotated by33
+8
+2com.microsoft.gctoolkit.parser.jvm.UnifiedDiarizer35
+
+calls36
+n
+hcom.microsoft.gctoolkit.parser.ShenandoahParserTest#parser()Lcom/microsoft/gctoolkit/parser/GCLogParser;38
+
+(20:5)-(23:6)39
+
+parser40
+0
+*com.microsoft.gctoolkit.parser.GCLogParser42
+U
+Ocom.microsoft.gctoolkit.parser.ShenandoahParserTest#infoLevelShenandoahCycle()V44
+
+(28:5)-(88:6)45
+
+infoLevelShenandoahCycle46
+
+java.lang.String48
+
+is type49
+
+java.util.List51
+0
+*com.microsoft.gctoolkit.event.jvm.JVMEvent53
+
+
+references54
+
+java.util.List#size()I56
+>
+8com.microsoft.gctoolkit.event.shenandoah.ShenandoahCycle58
+-
+'java.util.List#get(I)Ljava/lang/Object;60
+
+ARG_061
+
+062
+
+java.lang.Throwable64J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j∂
+
+63
+636419
+
+32
+322819
+
+52
+525319
+G
+8B
+8910 *
+1 (":5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+29
+293019
+
+34
+343519
+
+57
+575819
+U
+37O
+373824 *
+1 (!28:5B$
+
+
+11
+25
+
+
+13
+39
+
+
+15
+40R
+
+28
+
+17
+171819
+
+41
+414219
+
+50
+505119
+M
+43G
+434424 *
+1 ()28:5B$
+
+
+11
+12
+
+
+13
+45
+
+
+15
+46
+
+55
+555624
+U
+22O
+222324 *
+1 ( 28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27R
+
+28
+
+47
+474819
+
+59
+596024r 
+
+81720*
+1+ (5
+
+81721*
+1+ (5
+
+222931*
+1 (
+
+223233*
+1 (
+
+223221*
+1 (
+
+222921*
+1 (
+
+223436*
+1 (#
+
+374131*
+1 (
+
+373233*
+1 (
+
+373221*
+1 (
+
+374121*
+1 (
+
+434749*
+1 (!
+
+434721*
+1	 (
+
+435049*
+1N N(#
+
+435021*
+1N	 N(
+
+435221*
+1N N(
+
+435054*
+1P# P(3
+
+435536*
+1P/ P(3
+
+435749*
+1Q Q(
+
+435721*
+1Q Q(
+
+435721*
+1Q# Q(2
+
+435231*
+1Q4 Q(C
+
+435054*
+1Q4 Q(C
+'
+435936*
+1Q@ Q(C2
+
+
+61
+62
+
+436349*
+1U U(
+
+436321*
+1U U(

@@ -1,0 +1,387 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220466*java2.BÖ
+^
+YIT/src/main/java/com/microsoft/gctoolkit/integration/aggregation/CMSCycleAggregation.java2
+	
+type3
+	
+MAIN4
+
+package6
+4
+/com.microsoft.gctoolkit.integration.aggregation7
+H
+Ccom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregation9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(6:1)-(38:2)14
+
+simple-name15
+
+CMSCycleAggregation16
+)
+#Recovered#typeBindingLAggregation;018
+
+unknown19
+
+extends20
+
+Collates22
+
+annotated by23
+&
+ Recovered#typeBindingLCollates;025
+
+
+uses26
+0
+*Recovered#typeBindingLCMSCycleAggregator;028
+U
+Ocom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregation.initialMark30
+
+field31
+
+private32
+
+(9:5)-(9:33)33
+
+initialMark34
+P
+Jcom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregation.remark36
+
+(10:5)-(10:28)37
+
+remark38
+Y
+Scom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregation.concurrentEvent40
+
+(11:5)-(11:37)41
+
+concurrentEvent42
+X
+Rcom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregation#initialMark()V44
+
+method45
+
+(13:5)-(15:6)46
+
+
+references47
+S
+Mcom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregation#remark()V49
+
+(17:5)-(19:6)50
+\
+Vcom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregation#concurrentEvent()V52
+
+(21:5)-(23:6)53
+[
+Ucom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregation#getInitialMark()I55
+
+(25:5)-(25:56)56
+
+getInitialMark57
+V
+Pcom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregation#getRemark()I59
+
+(26:5)-(26:46)60
+
+	getRemark61
+_
+Ycom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregation#getConcurrentEvent()I63
+
+(27:5)-(27:64)64
+
+getConcurrentEvent65
+W
+Qcom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregation#hasWarning()Z67
+
+(29:5)-(32:6)68
+
+
+hasWarning69
+
+java.lang.Override70
+T
+Ncom.microsoft.gctoolkit.integration.aggregation.CMSCycleAggregation#isEmpty()Z73
+
+(34:5)-(37:6)74
+
+isEmpty75J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¢
+
+21
+212219
+
+27
+272819
+M
+35G
+353631 *
+1
+ 
+(28:5B$
+
+
+11
+32
+
+
+13
+37
+
+
+15
+38
+M
+39G
+394031 *
+1 ( 28:5B$
+
+
+11
+32
+
+
+13
+41
+
+
+15
+42
+
+71
+717019
+
+17
+171819
+M
+29G
+293031 *
+1	 	(28:5B$
+
+
+11
+32
+
+
+13
+33
+
+
+15
+34
+M
+58G
+585945 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+60
+
+
+15
+61
+U
+72O
+727345 *
+1# #(28:5B$
+
+
+11
+12
+
+
+13
+74
+
+
+15
+75R
+
+70
+G
+8B
+8910 *
+1 (!:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+43G
+434445 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+46
+
+
+15
+34
+M
+51G
+515245 *
+1 ( 28:5B$
+
+
+11
+12
+
+
+13
+53
+
+
+15
+42
+M
+54G
+545545 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+56
+
+
+15
+57
+
+24
+242519
+U
+66O
+666745 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+68
+
+
+15
+69R
+
+70
+M
+62G
+626345 *
+1 ("28:5B$
+
+
+11
+12
+
+
+13
+64
+
+
+15
+65
+M
+48G
+484945 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+50
+
+
+15
+38rê
+
+81720*
+1* (5
+
+82123*
+1 ($
+
+82426*
+1 (
+
+
+82726*
+1 (
+
+81726*
+1* (5
+
+432947*
+1	 (
+
+483547*
+1	 (
+
+513947*
+1	 (
+
+542947*
+1* (5
+
+583547*
+1% (+
+
+623947*
+1. (=
+
+667123*
+1 (
+
+667126*
+1 (
+
+727123*
+1" "(
+
+727126*
+1" "(

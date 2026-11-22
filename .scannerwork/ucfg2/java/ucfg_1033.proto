@@ -1,0 +1,395 @@
+
+Bcom.microsoft.gctoolkit.jvm.Diary#generatesEvents()Ljava/util/Set;D
+8api/src/main/java/com/microsoft/gctoolkit/jvm/Diary.java¢ ¢(+"4*š
+2
+« «(o
+m
+
+«+ «(E5
+%13.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""
+
+
+« «(F
+%14"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*S
+
+__unknown_file (7
+5
+%13.com.microsoft.gctoolkit.aggregator.EventSource*
+1*š
+3
+© ©(o
+m
+
+©+ ©(B5
+%11.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""
+
+
+© ©(C
+%12"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*S
+
+__unknown_file (7
+5
+%11.com.microsoft.gctoolkit.aggregator.EventSource*
+1*è
+4
+£+ £(::8
+
+£/ £(8
+%0java.util.TreeSet"java.util.TreeSeth
+f
+
+£+ £(:
+%1"java.util.TreeSet#<init>()V*5
+
+__unknown_file (
+
+%0java.util.TreeSetm
+k
+
+£ £(; 
+generatedEventsjava.util.Set"__id*5
+
+__unknown_file (
+
+%0java.util.TreeSetn
+l
+
+¤< ¤(E4
+%2.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""Ž
+‹
+
+¤ ¤(F
+%3"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*R
+
+__unknown_file (6
+4
+%2.com.microsoft.gctoolkit.aggregator.EventSourcen
+l
+
+¥? ¥(H4
+%4.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""Ž
+‹
+
+¥ ¥(I
+%5"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*R
+
+__unknown_file (6
+4
+%4.com.microsoft.gctoolkit.aggregator.EventSourcen
+l
+
+¦* ¦(B4
+%6.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""Ž
+‹
+
+¦ ¦(C
+%7"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*R
+
+__unknown_file (6
+4
+%6.com.microsoft.gctoolkit.aggregator.EventSourcen
+l
+
+§* §(B4
+%8.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""Ž
+‹
+
+§ §(C
+%9"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*R
+
+__unknown_file (6
+4
+%8.com.microsoft.gctoolkit.aggregator.EventSource­ª
+
+¨ ¨(
+%10boolean"5com.microsoft.gctoolkit.jvm.Diary#isUnifiedLogging()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isUnifiedLogging()*
+2
+3*á 
+1
+¬ ¬(o
+m
+
+¬( ¬(B5
+%15.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""
+
+
+¬ ¬(C
+%16"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*S
+
+__unknown_file (7
+5
+%15.com.microsoft.gctoolkit.aggregator.EventSourceo
+m
+
+­. ­(F5
+%17.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""
+
+
+­ ­(G
+%18"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*S
+
+__unknown_file (7
+5
+%17.com.microsoft.gctoolkit.aggregator.EventSourceo
+m
+
+®1 ®(I5
+%19.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""
+
+
+® ®(J
+%20"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*S
+
+__unknown_file (7
+5
+%19.com.microsoft.gctoolkit.aggregator.EventSourceo
+m
+
+¯* ¯(B5
+%21.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""
+
+
+¯ ¯(C
+%22"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*S
+
+__unknown_file (7
+5
+%21.com.microsoft.gctoolkit.aggregator.EventSourceo
+m
+
+°( °(85
+%23.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""
+
+
+° °(9
+%24"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*S
+
+__unknown_file (7
+5
+%23.com.microsoft.gctoolkit.aggregator.EventSourceo
+m
+
+±' ±(65
+%25.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""
+
+
+± ±(7
+%26"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*S
+
+__unknown_file (7
+5
+%25.com.microsoft.gctoolkit.aggregator.EventSourceo
+m
+
+². ²(D5
+%27.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""
+
+
+² ²(E
+%28"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*S
+
+__unknown_file (7
+5
+%27.com.microsoft.gctoolkit.aggregator.EventSourceo
+m
+
+³9 ³(A5
+%29.com.microsoft.gctoolkit.aggregator.EventSource"__id*"
+
+__unknown_file (
+""
+
+
+³ ³(B
+%30"|com.microsoft.gctoolkit.jvm.Diary#evaluate(Ljava/util/Set;LSupportedFlags;Lcom/microsoft/gctoolkit/aggregator/EventSource;)V*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary*>
+
+__unknown_file ("
+ 
+generatedEventsjava.util.Set*"
+
+__unknown_file (
+""*S
+
+__unknown_file (7
+5
+%29.com.microsoft.gctoolkit.aggregator.EventSource"0
+
+´ ´("
+ 
+generatedEventsjava.util.SetB%#
+!com.microsoft.gctoolkit.jvm.DiaryH

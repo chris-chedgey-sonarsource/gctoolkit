@@ -1,0 +1,57 @@
+
+Rcom.microsoft.gctoolkit.io.GCLogFileZipSegment#tail(I)Ljava/util/stream/Collector;O
+Eapi/src/main/java/com/microsoft/gctoolkit/io/GCLogFileZipSegment.javaR( R(,"1*Ê
+
+1S S(¥
+¢
+S2 S(A!
+%0java.util.function.Supplier"__declareFunction*`
+
+__unknown_file (DB
+@__sonar_lambda_47$com.microsoft.gctoolkit.io.GCLogFileZipSegment§
+¤
+SC W(	#
+%1java.util.function.BiConsumer"__declareFunction*`
+
+__unknown_file (DB
+@__sonar_lambda_48$com.microsoft.gctoolkit.io.GCLogFileZipSegment«
+¨
+W \(	'
+%6!java.util.function.BinaryOperator"__declareFunction*`
+
+__unknown_file (DB
+@__sonar_lambda_49$com.microsoft.gctoolkit.io.GCLogFileZipSegment¦
+£
+\ \("
+%13java.util.function.Function"__declareFunction*`
+
+__unknown_file (DB
+@__sonar_lambda_50$com.microsoft.gctoolkit.io.GCLogFileZipSegmentà
+Ý
+S \(!
+%14java.util.stream.Collector"äjava.util.stream.Collector#of(Ljava/util/function/Supplier;Ljava/util/function/BiConsumer;Ljava/util/function/BinaryOperator;Ljava/util/function/Function;[Ljava/util/stream/Collector$Characteristics;)Ljava/util/stream/Collector;*:
+
+__unknown_file ("
+java.util.stream.Collector*?
+
+__unknown_file (#
+!
+%0java.util.function.Supplier*A
+
+__unknown_file (%
+#
+%1java.util.function.BiConsumer*E
+
+__unknown_file ()
+'
+%6!java.util.function.BinaryOperator*@
+
+__unknown_file ($
+"
+%13java.util.function.Function"/
+S \(#
+!
+%14java.util.stream.Collector:
+R- R(2
+nintB20
+.com.microsoft.gctoolkit.io.GCLogFileZipSegmentH

@@ -1,0 +1,267 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220442*java2.B¹	
+Q
+Lapi/src/main/java/com/microsoft/gctoolkit/event/zgc/ZGCReferenceSummary.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.zgc7
+:
+5com.microsoft.gctoolkit.event.zgc.ZGCReferenceSummary9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(3:1)-(24:2)14
+
+simple-name15
+
+ZGCReferenceSummary16
+G
+Acom.microsoft.gctoolkit.event.zgc.ZGCReferenceSummary.encountered18
+
+field19
+
+private20
+
+(4:5)-(4:36)21
+
+encountered22
+F
+@com.microsoft.gctoolkit.event.zgc.ZGCReferenceSummary.discovered24
+
+(5:5)-(5:35)25
+
+
+discovered26
+D
+>com.microsoft.gctoolkit.event.zgc.ZGCReferenceSummary.enqueued28
+
+(6:5)-(6:33)29
+
+enqueued30
+H
+Bcom.microsoft.gctoolkit.event.zgc.ZGCReferenceSummary#<init>(JJJ)V32
+
+method33
+
+(8:5)-(12:6)34
+
+calls35
+
+
+uses36
+
+
+references37
+M
+Gcom.microsoft.gctoolkit.event.zgc.ZGCReferenceSummary#getEncountered()J39
+
+(13:5)-(15:6)40
+
+getEncountered41
+L
+Fcom.microsoft.gctoolkit.event.zgc.ZGCReferenceSummary#getDiscovered()J43
+
+(17:5)-(19:6)44
+
+getDiscovered45
+J
+Dcom.microsoft.gctoolkit.event.zgc.ZGCReferenceSummary#getEnqueued()J47
+
+(21:5)-(23:6)48
+
+getEnqueued49J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jò
+M
+23G
+232419 *
+1 ("28:5B$
+
+
+11
+20
+
+
+13
+25
+
+
+15
+26
+M
+31G
+313233 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+34
+
+
+15
+16
+M
+38G
+383933 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+41
+M
+17G
+171819 *
+1 (#28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+G
+8B
+8910 *
+1 (!:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+27G
+272819 *
+1 ( 28:5B$
+
+
+11
+20
+
+
+13
+29
+
+
+15
+30
+M
+46G
+464733 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+49
+M
+42G
+424333 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+45rØ
+
+31835*
+1 (
+
+31836*
+1		 	(
+
+31837*
+1		 	(
+
+311737*
+1	 	(
+
+31836*
+1
+	 
+(
+
+31837*
+1
+	 
+(
+
+312337*
+1
+ 
+(
+
+31836*
+1	 (
+
+31837*
+1	 (
+
+312737*
+1 (
+
+381737*
+1 (
+
+422337*
+1 (
+
+462737*
+1 (

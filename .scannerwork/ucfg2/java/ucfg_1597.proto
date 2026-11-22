@@ -1,0 +1,32 @@
+
+Ccom.microsoft.gctoolkit.event.jvm.ApplicationStoppedTime#hasTTSP()ZY
+Oapi/src/main/java/com/microsoft/gctoolkit/event/jvm/ApplicationStoppedTime.java* *("1*˘
+1+ +( í
+è
++ +( 
+%0double"__id*o
+
+__unknown_file (S*Q:
+8com.microsoft.gctoolkit.event.jvm.ApplicationStoppedTime"
+timeToStopThreadsD
+B
++$ +(+
+%1double"__id*"
+
+__unknown_file (
+""r
+p
++ +(+
+%2boolean"	__compare*
++! +(#
+!=*
++ +( 
+
+%0double*
++$ +(+
+
+%1double"
++ +(,
+
+%2booleanB<:
+8com.microsoft.gctoolkit.event.jvm.ApplicationStoppedTimeHX

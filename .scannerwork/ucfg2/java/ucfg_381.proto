@@ -1,0 +1,109 @@
+
+5com.microsoft.gctoolkit.io.LogFileMetadata#magic(II)ZK
+Aapi/src/main/java/com/microsoft/gctoolkit/io/LogFileMetadata.java$ $("10*!
+4( ((@"
+( ((@
+""*é
+5(+ ((5x
+v
+(+ ((?
+%7boolean"	__compare*
+(6 ((8
+==*
+(+ ((5
+
+
+magicByte2int*
+(9 ((?
+
+field2int*
+4*Á
+6' '(4N
+L
+' '(4
+
+magicByte2int"__id*'
+
+__unknown_file (
+	
+%5intx
+v
+( (('
+%6boolean"	__compare*
+( (( 
+==*
+( ((
+
+
+magicByte1int*
+(! (('
+
+field1int*
+4
+5*Ú
+7& &(4N
+L
+& &(4
+
+magicByte1int"__id*'
+
+__unknown_file (
+	
+%4intãà
+' '(3	
+%5int"java.io.FileInputStream#read()I*H
+
+__unknown_file (,
+*
+magicByteReaderjava.io.FileInputStream2read()*
+6*ü
+8% %(Q{
+y
+% %(Q*
+magicByteReaderjava.io.FileInputStream"__id*;
+
+__unknown_file (
+
+%2java.io.FileInputStreamãà
+& &(3	
+%4int"java.io.FileInputStream#read()I*H
+
+__unknown_file (,
+*
+magicByteReaderjava.io.FileInputStream2read()*
+7*ê
+9%/ %(QDB
+%3 %(B
+%2java.io.FileInputStream"java.io.FileInputStream≥
+∞
+%/ %(Q
+%3"/java.io.FileInputStream#<init>(Ljava/io/File;)V*;
+
+__unknown_file (
+
+%2java.io.FileInputStream*0
+
+__unknown_file (
+
+%1java.io.File*
+8*¨
+10%C %(GÉ
+Ä
+%C %(G
+%0java.nio.file.Path"__id*T
+
+__unknown_file (8*6,
+*com.microsoft.gctoolkit.io.LogFileMetadata"
+pathéã
+%C %(P
+%1java.io.File")java.nio.file.Path#toFile()Ljava/io/File;*6
+
+__unknown_file (
+
+%0java.nio.file.Path2toFile()*
+9:
+$ $(
+field1int:
+$ $((
+field2intB.,
+*com.microsoft.gctoolkit.io.LogFileMetadataX

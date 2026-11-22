@@ -1,0 +1,140 @@
+
+Gcom.microsoft.gctoolkit.time.DateTimeStamp#toString()Ljava/lang/String;M
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.javaß ß("5*ö
+2
+ä ä(ûø
+
+ä ä(
+%7java.lang.StringBuilder"Kjava.lang.StringBuilder#append(Ljava/lang/String;)Ljava/lang/StringBuilder;*?
+
+__unknown_file (#
+!
+bufferjava.lang.StringBuilder*!
+
+__unknown_file (
+@2append(Ljava/lang/String;)P
+N
+
+ä4 ä(=
+%8java.util.Locale"__id*"
+
+__unknown_file (
+""µ²
+
+äF ä(T
+%9double":com.microsoft.gctoolkit.time.DateTimeStamp#getTimeStamp()D*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2getTimeStamp()Æ
+Ã
+
+ä& ä(U
+%10java.lang.String"bjava.lang.String#format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;*0
+
+__unknown_file ("
+java.lang.String*4
+
+__unknown_file (
+
+%8java.util.Locale*$
+
+__unknown_file (
+%.3f**
+
+__unknown_file (
+
+%9doubleŒ‰
+
+ä ä(V
+%11java.lang.StringBuilder"Kjava.lang.StringBuilder#append(Ljava/lang/String;)Ljava/lang/StringBuilder;*;
+
+__unknown_file (
+
+%7java.lang.StringBuilder*5
+
+__unknown_file (
+
+%10java.lang.String2append(Ljava/lang/String;)*
+1*Ø
+3
+ã ã(¶³
+
+ã ã(
+%6boolean":com.microsoft.gctoolkit.time.DateTimeStamp#hasTimeStamp()Z*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2hasTimeStamp()*
+1
+2*¯
+4
+â â(ÜÙ
+
+â â('
+%3java.time.ZonedDateTime"Qcom.microsoft.gctoolkit.time.DateTimeStamp#getDateTime()Ljava/time/ZonedDateTime;*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2getDateTime()¦£
+
+â â(2
+%4java.lang.String"4java.time.ZonedDateTime#toString()Ljava/lang/String;*;
+
+__unknown_file (
+
+%3java.time.ZonedDateTime2
+toString()Ž‹
+
+â â(3
+%5java.lang.StringBuilder"Kjava.lang.StringBuilder#append(Ljava/lang/String;)Ljava/lang/StringBuilder;*?
+
+__unknown_file (#
+!
+bufferjava.lang.StringBuilder*4
+
+__unknown_file (
+
+%4java.lang.String2append(Ljava/lang/String;)*
+3*Œ
+5
+à à(2FD
+
+à# à(0
+%0java.lang.StringBuilder"java.lang.StringBuildert
+r
+
+à à(2
+%1"!java.lang.StringBuilder#<init>()V*;
+
+__unknown_file (
+
+%0java.lang.StringBuildert
+r
+
+à à(3!
+bufferjava.lang.StringBuilder"__id*;
+
+__unknown_file (
+
+%0java.lang.StringBuilder¶³
+
+á á(
+%2boolean":com.microsoft.gctoolkit.time.DateTimeStamp#hasDateStamp()Z*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2hasDateStamp()*
+3
+4*æ
+1
+å å(«¨
+
+å å( 
+%12java.lang.String"4java.lang.StringBuilder#toString()Ljava/lang/String;*?
+
+__unknown_file (#
+!
+bufferjava.lang.StringBuilder2
+toString()"'
+
+å å(!
+
+%12java.lang.StringB.,
+*com.microsoft.gctoolkit.time.DateTimeStampH

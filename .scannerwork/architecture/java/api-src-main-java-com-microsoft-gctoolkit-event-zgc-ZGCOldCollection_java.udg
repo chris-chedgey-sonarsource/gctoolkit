@@ -1,0 +1,299 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219925*java2.Bì
+N
+Iapi/src/main/java/com/microsoft/gctoolkit/event/zgc/ZGCOldCollection.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.zgc7
+7
+2com.microsoft.gctoolkit.event.zgc.ZGCOldCollection9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(23:2)14
+
+simple-name15
+
+ZGCOldCollection16
+5
+/com.microsoft.gctoolkit.event.zgc.ZGCCollection18
+
+unknown19
+
+extends20
+
+
+uses21
+s
+mcom.microsoft.gctoolkit.event.zgc.ZGCOldCollection#<init>(LDateTimeStamp;LGarbageCollectionTypes;LGCCause;D)V23
+
+method24
+
+(8:5)-(10:6)25
++
+%Recovered#typeBindingLDateTimeStamp;027
+
+	has param28
+4
+.Recovered#typeBindingLGarbageCollectionTypes;030
+%
+Recovered#typeBindingLGCCause;032
+
+calls33
+
+is type34
+
+
+references35
+R
+Lcom.microsoft.gctoolkit.event.zgc.ZGCOldCollection#<init>(LDateTimeStamp;D)V37
+
+(12:5)-(14:6)38
+[
+Ucom.microsoft.gctoolkit.event.zgc.ZGCOldCollection#<init>(LDateTimeStamp;LGCCause;D)V40
+
+(16:5)-(18:6)41
+j
+dcom.microsoft.gctoolkit.event.zgc.ZGCOldCollection#<init>(LDateTimeStamp;LGarbageCollectionTypes;D)V43
+
+(20:5)-(22:6)44J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÕ
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+36G
+363724 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+38
+
+
+15
+16
+M
+22G
+222324 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+16
+
+29
+293019
+
+31
+313219
+M
+39G
+394024 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+41
+
+
+15
+16
+
+17
+171819
+
+26
+262719
+M
+42G
+424324 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+16rè
+
+81720*
+1' (4
+
+81721*
+1' (4
+
+222628*
+1 (*
+
+222928*
+16 (L
+
+223128*
+1U (\
+
+22833*
+1 (
+
+222634*
+1+ (4
+
+222621*
+1 (*
+
+222934*
+1M (S
+
+222921*
+16 (L
+
+223134*
+1] (b
+
+223121*
+1U (\
+
+221735*
+1		 	(
+
+221733*
+1		 	(
+
+221733*
+1		 	(
+
+362628*
+1 (*
+
+36833*
+1 (
+
+362634*
+1+ (4
+
+362621*
+1 (*
+
+361735*
+1	 (
+
+361733*
+1	 (
+
+361733*
+1	 (
+
+392628*
+1 (*
+
+393128*
+16 (=
+
+39833*
+1 (
+
+392634*
+1+ (4
+
+392621*
+1 (*
+
+393134*
+1> (C
+
+393121*
+16 (=
+
+391735*
+1	 (
+
+391733*
+1	 (
+
+391733*
+1	 (
+
+422628*
+1 (*
+
+422928*
+16 (L
+
+42833*
+1 (
+
+422634*
+1+ (4
+
+422621*
+1 (*
+
+422934*
+1M (S
+
+422921*
+16 (L
+
+421735*
+1	 (
+
+421733*
+1	 (
+
+421733*
+1	 (

@@ -1,0 +1,15 @@
+
+>com.microsoft.gctoolkit.event.jvm.Safepoint#getVmopDuration()IL
+Bapi/src/main/java/com/microsoft/gctoolkit/event/jvm/Safepoint.javaQ Q("1*¤
+1R R(|
+z
+R R(	
+%0int"__id*]
+
+__unknown_file (A*?-
++com.microsoft.gctoolkit.event.jvm.Safepoint"
+vmopDuration"
+R R(
+	
+%0intB/-
++com.microsoft.gctoolkit.event.jvm.SafepointHX

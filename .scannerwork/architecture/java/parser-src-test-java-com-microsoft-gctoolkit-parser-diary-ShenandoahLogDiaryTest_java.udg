@@ -1,0 +1,255 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571216997*java2.BŒ
+
+Z
+Uparser/src/test/java/com/microsoft/gctoolkit/parser/diary/ShenandoahLogDiaryTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+)
+$com.microsoft.gctoolkit.parser.diary7
+@
+;com.microsoft.gctoolkit.parser.diary.ShenandoahLogDiaryTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(37:2)14
+
+simple-name15
+
+ShenandoahLogDiaryTest16
+*
+$Recovered#typeBindingLLogDiaryTest;018
+
+unknown19
+
+extends20
+
+
+uses21
+e
+_com.microsoft.gctoolkit.parser.diary.ShenandoahLogDiaryTest#testForShenandoahLogDiaryPickups()V23
+
+method24
+
+(10:5)-(16:6)25
+&
+ testForShenandoahLogDiaryPickups26
+
+
+Test28
+
+annotated by29
+"
+Recovered#typeBindingLTest;031
+
+java.lang.String33
+
+is type34
+P
+Jcom.microsoft.gctoolkit.parser.diary.ShenandoahLogDiaryTest.shenandoahLogs36
+
+
+references37
+Q
+Kcom.microsoft.gctoolkit.parser.diary.ShenandoahLogDiaryTest.shenandoahDiary39
+S
+Mcom.microsoft.gctoolkit.parser.diary.ShenandoahLogDiaryTest.shenandoahUnknown41
+Q
+Kcom.microsoft.gctoolkit.parser.diary.ShenandoahLogDiaryTest.shenandoahKnown43
+
+field44
+
+private45
+
+(19:5)-(21:7)46
+
+shenandoahLogs47
+
+(24:5)-(27:7)48
+
+shenandoahDiary49
+
+(30:5)-(32:7)50
+
+shenandoahUnknown51
+
+(34:5)-(36:7)52
+
+shenandoahKnown53J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¤
+
+17
+171819
+M
+35G
+353644 *
+1# (128:5B$
+
+
+11
+45
+
+
+13
+46
+
+
+15
+47
+M
+40G
+404144 *
+1" (328:5B$
+
+
+11
+45
+
+
+13
+50
+
+
+15
+51
+
+27
+272819
+M
+42G
+424344 *
+1"" "(128:5B$
+
+
+11
+45
+
+
+13
+52
+
+
+15
+53
+G
+8B
+8910 *
+1 ($:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+30
+303119
+M
+38G
+383944 *
+1& (528:5B$
+
+
+11
+45
+
+
+13
+48
+
+
+15
+49
+M
+22G
+222324 *
+1 (128:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+26
+
+32
+323319rù
+
+81720*
+1- (9
+
+81721*
+1- (9
+
+222729*
+1
+ 
+(
+
+
+223021*
+1
+ 
+(
+
+
+223234*
+1 (
+
+223221*
+1 (
+
+223221*
+1 (*
+
+223537*
+1 (*
+
+223837*
+1M (\
+
+224037*
+1a (r
+
+224237*
+1w (†
+
+353234*
+1 ("
+
+353221*
+1 ( 
+
+353221*
+1# (1

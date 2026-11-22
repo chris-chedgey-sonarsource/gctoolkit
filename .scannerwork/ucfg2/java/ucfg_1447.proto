@@ -1,0 +1,81 @@
+
+ecom.microsoft.gctoolkit.io.GCLogFile#firstNLines(Ljava/util/stream/Stream;I)Ljava/util/stream/Stream;G
+;api/src/main/java/com/microsoft/gctoolkit/io/GCLogFile.javaç ç(&"1*ê
+1
+é é(ü
+ú
+
+è è(("
+%0java.util.function.Predicate"__declareFunction*W
+
+__unknown_file (;9
+7__sonar_lambda_117$com.microsoft.gctoolkit.io.GCLogFile≤Ø
+
+é è()
+%1java.util.stream.Stream"Wjava.util.stream.Stream#filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;*?
+
+__unknown_file (#
+!
+streamjava.util.stream.Stream*@
+
+__unknown_file ($
+"
+%0java.util.function.Predicate2&filter(Ljava/util/function/Predicate;)û
+õ
+
+ê ê(!!
+%2java.util.function.Function"__declareFunction*W
+
+__unknown_file (;9
+7__sonar_lambda_118$com.microsoft.gctoolkit.io.GCLogFile•¢
+
+é ê("
+%3java.util.stream.Stream"Sjava.util.stream.Stream#map(Ljava/util/function/Function;)Ljava/util/stream/Stream;*;
+
+__unknown_file (
+
+%1java.util.stream.Stream*?
+
+__unknown_file (#
+!
+%2java.util.function.Function2"map(Ljava/util/function/Function;)ü
+ú
+
+ë ë(+"
+%4java.util.function.Predicate"__declareFunction*W
+
+__unknown_file (;9
+7__sonar_lambda_119$com.microsoft.gctoolkit.io.GCLogFileÆ´
+
+é ë(,
+%7java.util.stream.Stream"Wjava.util.stream.Stream#filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;*;
+
+__unknown_file (
+
+%3java.util.stream.Stream*@
+
+__unknown_file ($
+"
+%4java.util.function.Predicate2&filter(Ljava/util/function/Predicate;)‹Ÿ
+
+é í(
+%8java.util.stream.Stream"9java.util.stream.Stream#limit(J)Ljava/util/stream/Stream;*;
+
+__unknown_file (
+
+%7java.util.stream.Stream**
+
+__unknown_file (
+
+limitint2limit(J)"-
+
+é í(
+
+%8java.util.stream.Stream:/
+
+ç' ç(=!
+streamjava.util.stream.Stream:
+
+ç> ç(G
+limitintB(&
+$com.microsoft.gctoolkit.io.GCLogFile

@@ -1,0 +1,21 @@
+
+Lcom.microsoft.gctoolkit.parser.diary.TestLogFile#getPath()Ljava/lang/String;T
+Jparser/src/test/java/com/microsoft/gctoolkit/parser/diary/TestLogFile.java/ /("1*Ë
+10 0(†
+ƒ
+0 0(
+%0java.io.File"__id*]
+
+__unknown_file (A*?2
+0com.microsoft.gctoolkit.parser.diary.TestLogFile"	
+logFileŒ‰
+0 0( 
+%1java.lang.String"(java.io.File#getPath()Ljava/lang/String;*0
+
+__unknown_file (
+
+%0java.io.File2	getPath()"$
+0 0(!
+
+%1java.lang.StringB42
+0com.microsoft.gctoolkit.parser.diary.TestLogFileH

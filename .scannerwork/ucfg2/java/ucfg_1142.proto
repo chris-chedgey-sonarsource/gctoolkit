@@ -1,0 +1,15 @@
+
+Acom.microsoft.gctoolkit.event.jvm.Safepoint#getCleanupDuration()IL
+Bapi/src/main/java/com/microsoft/gctoolkit/event/jvm/Safepoint.javaM M(!"1*§
+1N N(
+}
+N N(	
+%0int"__id*`
+
+__unknown_file (D*B-
++com.microsoft.gctoolkit.event.jvm.Safepoint"
+cleanupDuration"
+N N(
+	
+%0intB/-
++com.microsoft.gctoolkit.event.jvm.SafepointHX

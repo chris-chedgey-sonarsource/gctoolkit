@@ -1,0 +1,225 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219740*java2.B®
+H
+Capi/src/test/java/com/microsoft/gctoolkit/io/RotatingGCLogTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.microsoft.gctoolkit.io7
+1
+,com.microsoft.gctoolkit.io.RotatingGCLogTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(12:1)-(26:2)14
+
+simple-name15
+
+RotatingGCLogTest16
+K
+Ecom.microsoft.gctoolkit.io.RotatingGCLogTest#orderRotatingLogsTest()V18
+
+method19
+
+	protected20
+
+(14:5)-(25:6)21
+
+orderRotatingLogsTest22
+
+
+Test24
+
+unknown25
+
+annotated by26
+"
+Recovered#typeBindingLTest;028
+
+
+uses29
+
+java.nio.file.Path31
+
+is type32
+2
+,com.microsoft.gctoolkit.io.RotatingGCLogFile34
+
+calls35
+
+LogFileMetadata37
+
+returns38
+
+
+references39
+Q
+Kcom.microsoft.gctoolkit.io.RotatingGCLogFile#getMetaData()LLogFileMetadata;41
+
+java.io.File43
+
+java.lang.System45
+
+java.io.PrintStream47
+
+java.lang.System.out49
+
+java.io.IOException51J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jô
+
+46
+464725
+M
+17G
+171819 *
+1
+ (28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+
+33
+333425
+
+36
+363725
+
+44
+444525
+
+50
+505125
+
+42
+424325
+
+48
+484925
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+23
+232425
+
+27
+272825
+
+30
+303125
+
+40
+404119rí
+
+172326*
+1 (
+
+
+172729*
+1 (
+
+
+173032*
+1 (
+
+173029*
+1	 (
+
+173332*
+1 (#
+
+173329*
+1 (
+
+173335*
+1* (;
+
+173638*
+1 (-
+
+173339*
+1 (-
+
+174035*
+1" (-
+
+173638*
+1 (-
+
+173339*
+1 (-
+
+174035*
+1" (-
+
+173029*
+1\ (`
+
+174229*
+1n (r
+
+173638*
+1 (
+
+173339*
+1 (
+
+174035*
+1 (
+
+174429*
+1S (Y
+
+174629*
+1Z (]
+
+174839*
+1Z (]
+
+175032*
+1 (!
+
+175029*
+1 (

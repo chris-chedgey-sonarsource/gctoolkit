@@ -1,0 +1,59 @@
+
+4com.microsoft.gctoolkit.GCToolKit#%field_initializerB
+8api/src/main/java/com/microsoft/gctoolkit/GCToolKit.java( (("1*‘
+1
+__unknown_file (86
+LN L(W
+%0java.util.HashSet"java.util.HashSetf
+d
+LJ L(Y
+%1"java.util.HashSet#<init>()V*5
+
+__unknown_file (
+
+%0java.util.HashSet
+
+L L(ZD#
+!com.microsoft.gctoolkit.GCToolKit"
+registeredDataSourceParsers"__id*5
+
+__unknown_file (
+
+%0java.util.HashSetp
+n
+N N(38#
+!com.microsoft.gctoolkit.GCToolKit"
+jvmEventChannel"__id*"
+
+__unknown_file (
+""r
+p
+O O(7:#
+!com.microsoft.gctoolkit.GCToolKit"
+dataSourceChannel"__id*"
+
+__unknown_file (
+""><
+
+Õ9 Õ(D
+%2java.util.ArrayList"java.util.ArrayListl
+j
+
+Õ5 Õ(F
+%3"java.util.ArrayList#<init>()V*7
+
+__unknown_file (
+
+%2java.util.ArrayListˆ
+…
+
+Õ Õ(G8#
+!com.microsoft.gctoolkit.GCToolKit"
+additiveParsers"__id*7
+
+__unknown_file (
+
+%2java.util.ArrayList"
+( ô(
+implicit returnB%#
+!com.microsoft.gctoolkit.GCToolKit

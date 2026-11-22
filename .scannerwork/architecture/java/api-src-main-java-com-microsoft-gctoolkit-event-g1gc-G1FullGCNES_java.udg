@@ -1,0 +1,208 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218113*java2.Bñ
+J
+Eapi/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1FullGCNES.java2
+	
+type3
+	
+MAIN4
+
+package6
+'
+"com.microsoft.gctoolkit.event.g1gc7
+3
+.com.microsoft.gctoolkit.event.g1gc.G1FullGCNES9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(12:1)-(21:2)14
+
+simple-name15
+
+G1FullGCNES16
+1
++com.microsoft.gctoolkit.event.g1gc.G1FullGC18
+
+unknown19
+
+extends20
+
+
+uses21
+“
+Œcom.microsoft.gctoolkit.event.g1gc.G1FullGCNES#<init>(Lcom/microsoft/gctoolkit/time/DateTimeStamp;Lcom/microsoft/gctoolkit/event/GCCause;D)V23
+
+method24
+
+(13:5)-(15:6)25
+0
+*com.microsoft.gctoolkit.time.DateTimeStamp27
+
+	has param28
++
+%com.microsoft.gctoolkit.event.GCCause30
+
+calls31
+
+is type32
+
+
+references33
+«
+¤com.microsoft.gctoolkit.event.g1gc.G1FullGCNES#<init>(Lcom/microsoft/gctoolkit/time/DateTimeStamp;LGarbageCollectionTypes;Lcom/microsoft/gctoolkit/event/GCCause;D)V35
+
+(17:5)-(19:6)36
+4
+.Recovered#typeBindingLGarbageCollectionTypes;038J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j·
+M
+22G
+222324 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+16
+
+37
+373819
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+34G
+343524 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+36
+
+
+15
+16
+
+26
+262719
+
+17
+171819
+
+29
+293019rœ
+
+81720*
+1" (*
+
+81721*
+1" (*
+
+222628*
+1 (%
+
+222928*
+11 (8
+
+22831*
+1 (
+
+222632*
+1& (/
+
+222621*
+1 (%
+
+222932*
+19 (>
+
+222921*
+11 (8
+
+22833*
+1	 (
+
+22831*
+1	 (
+
+22831*
+1	 (
+
+342628*
+1 (%
+
+343728*
+11 (G
+
+342928*
+1N (U
+
+34831*
+1 (
+
+342632*
+1& (/
+
+342621*
+1 (%
+
+343732*
+1H (L
+
+343721*
+11 (G
+
+342932*
+1V ([
+
+342921*
+1N (U
+
+341733*
+1	 (
+
+341731*
+1	 (
+
+341731*
+1	 (

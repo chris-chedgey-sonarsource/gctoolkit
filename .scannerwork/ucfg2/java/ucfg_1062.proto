@@ -1,0 +1,29 @@
+
+Pcom.microsoft.gctoolkit.time.DateTimeStamp#getComparator()Ljava/util/Comparator;M
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.java×. ×(;"1*š
+1
+Ú Ú(q
+o
+
+Ú Ý(	
+%0java.util.Comparator"__declareFunction*2
+
+__unknown_file (
+__sonar_lambda_84$é
+æ
+
+Ú Ý(
+
+%3java.util.Comparator"Ljava.util.Comparator#nullsLast(Ljava/util/Comparator;)Ljava/util/Comparator;*4
+
+__unknown_file ("
+java.util.Comparator*8
+
+__unknown_file (
+
+%0java.util.Comparator"*
+
+Ú Ý(
+
+%3java.util.ComparatorB.",
+*com.microsoft.gctoolkit.time.DateTimeStamp

@@ -1,0 +1,14 @@
+
+Ocom.microsoft.gctoolkit.parser.vmops.SafepointTrace#getVMOP()Ljava/lang/String;W
+Mparser/src/main/java/com/microsoft/gctoolkit/parser/vmops/SafepointTrace.java ("1*Ÿ
+1 (|
+z
+ ("	
+%0int"__id*]
+
+__unknown_file (A*?5
+3com.microsoft.gctoolkit.parser.vmops.SafepointTrace"
+VMOP"
+ ($
+""B75
+3com.microsoft.gctoolkit.parser.vmops.SafepointTraceH

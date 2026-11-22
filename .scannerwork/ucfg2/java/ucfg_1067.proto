@@ -1,0 +1,128 @@
+
+=com.microsoft.gctoolkit.time.DateTimeStamp#toEpochInMillis()DM
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.javaé é(!"3*Õ
+2
+ë ë($Ž
+‹
+
+ë ë($
+%2java.time.ZonedDateTime"__id*X
+
+__unknown_file (<*:,
+*com.microsoft.gctoolkit.time.DateTimeStamp"
+
+dateTime 
+
+ë ë(4
+
+%3long"5java.time.chrono.ChronoZonedDateTime#toEpochSecond()J*;
+
+__unknown_file (
+
+%2java.time.ZonedDateTime2toEpochSecond()m
+k
+
+ë ë(;
+
+%4long"__calculate*
+
+ë5 ë(6
+**
+
+ë ë(4
+
+
+%3long*
+
+ë7 ë(;2èŽ
+‹
+
+ëI ë(Q
+%5java.time.ZonedDateTime"__id*X
+
+__unknown_file (<*:,
+*com.microsoft.gctoolkit.time.DateTimeStamp"
+
+dateTime†ƒ
+
+ëI ë([	
+%6int""java.time.ZonedDateTime#getNano()I*;
+
+__unknown_file (
+
+%5java.time.ZonedDateTime2	getNano()o
+m
+
+ë@ ë(k
+%7double"__calculate*
+
+ë] ë(^
+/*
+
+ë@ ë(\
+	
+%6int*
+
+ë_ ë(k
+""x
+v
+
+ë ë(l
+%8double"__calculate*
+
+ë= ë(>
++*
+
+ë ë(<
+
+
+%4long*
+
+ë? ë(l
+
+%7double"
+
+ë ë(m
+
+%8double*·
+3
+ê ê(Ž
+‹
+
+ê ê(
+%0java.time.ZonedDateTime"__id*X
+
+__unknown_file (<*:,
+*com.microsoft.gctoolkit.time.DateTimeStamp"
+
+dateTime„
+
+
+ê ê(
+%1boolean"	__compare*
+
+ê ê(
+!=*-
+
+ê ê(
+
+%0java.time.ZonedDateTime*
+
+ê ê(
+""*
+1
+2*u
+1
+í í(F
+D
+
+í í(
+%9double"__id*"
+
+__unknown_file (
+"""
+
+í í(
+
+%9doubleB.,
+*com.microsoft.gctoolkit.time.DateTimeStampHX

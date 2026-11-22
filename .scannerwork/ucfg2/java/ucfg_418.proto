@@ -1,0 +1,15 @@
+
+Lcom.microsoft.gctoolkit.io.GCLogFileZipSegment#getPath()Ljava/nio/file/Path;O
+Eapi/src/main/java/com/microsoft/gctoolkit/io/GCLogFileZipSegment.java1 1("1*¿
+12 2(‡
+„
+2 2(
+%0java.nio.file.Path"__id*X
+
+__unknown_file (<*:0
+.com.microsoft.gctoolkit.io.GCLogFileZipSegment"
+path"&
+2 2(
+
+%0java.nio.file.PathB20
+.com.microsoft.gctoolkit.io.GCLogFileZipSegmentH

@@ -1,0 +1,15 @@
+
+@com.microsoft.gctoolkit.event.jvm.Safepoint#getWaitingToBlock()IL
+Bapi/src/main/java/com/microsoft/gctoolkit/event/jvm/Safepoint.java= =( "1*¦
+1> >(~
+|
+> >(	
+%0int"__id*_
+
+__unknown_file (C*A-
++com.microsoft.gctoolkit.event.jvm.Safepoint"
+waitingToBlock"
+> >(
+	
+%0intB/-
++com.microsoft.gctoolkit.event.jvm.SafepointHX

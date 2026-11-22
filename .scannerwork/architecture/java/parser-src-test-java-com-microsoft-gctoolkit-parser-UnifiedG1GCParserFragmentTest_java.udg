@@ -1,0 +1,407 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217925*java2.B¼
+[
+Vparser/src/test/java/com/microsoft/gctoolkit/parser/UnifiedG1GCParserFragmentTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.microsoft.gctoolkit.parser7
+A
+<com.microsoft.gctoolkit.parser.UnifiedG1GCParserFragmentTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(24:1)-(185:2)14
+
+simple-name15
+#
+UnifiedG1GCParserFragmentTest16
+/
+)com.microsoft.gctoolkit.parser.ParserTest18
+
+unknown19
+
+extends20
+
+
+uses21
+W
+Qcom.microsoft.gctoolkit.parser.UnifiedG1GCParserFragmentTest#diarizer()LDiarizer;23
+
+method24
+
+	protected25
+
+(26:5)-(29:6)26
+
+diarizer27
+
+java.lang.Override28
+
+Diarizer30
+
+returns31
+
+annotated by33
+X
+Rcom.microsoft.gctoolkit.parser.UnifiedG1GCParserFragmentTest#parser()LGCLogParser;35
+
+(31:5)-(34:6)36
+
+parser37
+
+GCLogParser39
+a
+[com.microsoft.gctoolkit.parser.UnifiedG1GCParserFragmentTest#testNewDecoratorCombination()V41
+
+(37:5)-(100:6)42
+!
+testNewDecoratorCombination43
+
+
+Test45
+"
+Recovered#typeBindingLTest;047
+
+java.lang.String49
+
+is type50
+
+java.util.List52
+&
+ Recovered#typeBindingLJVMEvent;054
+
+
+references55
+_
+Ycom.microsoft.gctoolkit.parser.ParserTest#feedParser([Ljava/lang/String;)Ljava/util/List;57
+
+calls58
+%
+Recovered#typeBindingLG1Young;060
+
+java.lang.Throwable62
+X
+Rcom.microsoft.gctoolkit.parser.UnifiedG1GCParserFragmentTest#testSurvivorRecord()V64
+
+(102:5)-(184:6)65
+
+testSurvivorRecord66
+,
+&Recovered#typeBindingLSurvivorRecord;068
++
+%com.microsoft.gctoolkit.event.GCCause70
+?
+9com.microsoft.gctoolkit.event.GCCause.G1_EVACUATION_PAUSE72
+/
+)Recovered#typeBindingLMemoryPoolSummary;074
+(
+"Recovered#typeBindingLCPUSummary;076J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jé
+
+61
+616219
+
+32
+322819
+
+75
+757619
+M
+63G
+636424 *
+1g g(#28:5B$
+
+
+11
+12
+
+
+13
+65
+
+
+15
+66
+U
+22O
+222324 *
+1 ( 28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27R
+
+28
+
+29
+293019
+
+38
+383919
+
+17
+171819
+
+67
+676819
+U
+34O
+343524 *
+1   (!28:5B$
+
+
+11
+25
+
+
+13
+36
+
+
+15
+37R
+
+28
+G
+8B
+8910 *
+1 (+:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+51
+515219
+
+53
+535419
+M
+40G
+404124 *
+1& &(,28:5B$
+
+
+11
+12
+
+
+13
+42
+
+
+15
+43
+
+44
+444519
+
+73
+737419
+
+56
+565724
+
+46
+464719
+
+48
+484919
+
+71
+717219
+
+59
+596019
+
+69
+697019rÓ
+
+
+81720*
+14 (>
+
+81721*
+14 (>
+
+222931*
+1 (
+
+223233*
+1 (
+
+223221*
+1 (
+
+222921*
+1 (
+
+343831*
+1   (
+
+343233*
+1 (
+
+343221*
+1 (
+
+343821*
+1   (
+
+404433*
+1% %(
+
+
+404621*
+1% %(
+
+
+404850*
+1' '(
+
+404821*
+1'	 '(
+
+405150*
+1[ [(!
+
+405121*
+1[	 [(
+
+405321*
+1[ [(
+
+405131*
+1[$ [(.
+
+401755*
+1[$ [(.
+
+405658*
+1[$ [(.
+
+405921*
+1_% _(,
+
+405921*
+1`% `(,
+
+406150*
+1a a(
+
+406121*
+1a a(
+
+634433*
+1f f(
+
+
+634621*
+1f f(
+
+
+634850*
+1h h(
+
+634821*
+1h	 h(
+
+635150*
+1œ œ(!
+
+635121*
+1œ	 œ(
+
+635321*
+1œ œ(
+
+635131*
+1œ$ œ(.
+
+631755*
+1œ$ œ(.
+
+635658*
+1œ$ œ(.
+
+635921*
+1 %  (,
+
+635950*
+1¡ ¡(
+
+635921*
+1¡ ¡(
+
+635921*
+1¡ ¡(%
+
+636750*
+1¢ ¢(*
+
+636721*
+1¢ ¢(
+
+636921*
+1¬% ¬(,
+
+636921*
+1¬- ¬(@
+
+637155*
+1¬- ¬(@
+
+637350*
+1­ ­(0
+
+637321*
+1­ ­(
+
+637550*
+1± ±("
+
+637521*
+1± ±(
+
+636150*
+1µ µ(
+
+636121*
+1µ µ(

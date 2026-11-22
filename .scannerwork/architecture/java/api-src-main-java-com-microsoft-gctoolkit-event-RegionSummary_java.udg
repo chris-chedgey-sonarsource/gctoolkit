@@ -1,0 +1,278 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217200*java2.B®
+G
+Bapi/src/main/java/com/microsoft/gctoolkit/event/RegionSummary.java2
+	
+type3
+	
+MAIN4
+
+package6
+"
+com.microsoft.gctoolkit.event7
+0
++com.microsoft.gctoolkit.event.RegionSummary9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(28:2)14
+
+simple-name15
+
+RegionSummary16
+8
+2com.microsoft.gctoolkit.event.RegionSummary.before18
+
+field19
+
+private20
+
+(7:5)-(7:30)21
+
+before22
+7
+1com.microsoft.gctoolkit.event.RegionSummary.after24
+
+(8:5)-(8:29)25
+
+after26
+:
+4com.microsoft.gctoolkit.event.RegionSummary.assigned28
+
+(9:5)-(9:32)29
+
+assigned30
+>
+8com.microsoft.gctoolkit.event.RegionSummary#<init>(III)V32
+
+method33
+
+(11:5)-(15:6)34
+
+calls35
+
+
+uses36
+
+
+references37
+>
+8com.microsoft.gctoolkit.event.RegionSummary#getBefore()I39
+
+(17:5)-(19:6)40
+
+	getBefore41
+=
+7com.microsoft.gctoolkit.event.RegionSummary#getAfter()I43
+
+(21:5)-(23:6)44
+
+getAfter45
+@
+:com.microsoft.gctoolkit.event.RegionSummary#getAssigned()I47
+
+(25:5)-(27:6)48
+
+getAssigned49J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jò
+M
+31G
+313233 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+34
+
+
+15
+16
+M
+42G
+424333 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+45
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+23G
+232419 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+25
+
+
+15
+26
+M
+17G
+171819 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+M
+38G
+383933 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+41
+M
+46G
+464733 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+49
+M
+27G
+272819 *
+1	 	(28:5B$
+
+
+11
+20
+
+
+13
+29
+
+
+15
+30rô
+
+31835*
+1 (
+
+31836*
+1	 (
+
+31837*
+1	 (
+
+311737*
+1 (
+
+31836*
+1	 (
+
+31837*
+1	 (
+
+312337*
+1 (
+
+31836*
+1	 (
+
+31837*
+1	 (
+
+312737*
+1 (
+
+38836*
+1 (
+
+38837*
+1 (
+
+381737*
+1 (
+
+42836*
+1 (
+
+42837*
+1 (
+
+422337*
+1 (
+
+46836*
+1 (
+
+46837*
+1 (
+
+462737*
+1 (

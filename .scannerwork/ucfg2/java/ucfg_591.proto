@@ -1,0 +1,22 @@
+
+Vcom.microsoft.gctoolkit.sample.collections.XYDataSet#stream()Ljava/util/stream/Stream;X
+Nsample/src/main/java/com/microsoft/gctoolkit/sample/collections/XYDataSet.javaL L("1*Ò
+1M M(è
+å
+M M(
+%0java.util.List"__id*d
+
+__unknown_file (H*F6
+4com.microsoft.gctoolkit.sample.collections.XYDataSet"
+
+dataSeries¢ü
+M M("
+%1java.util.stream.Stream"6java.util.Collection#stream()Ljava/util/stream/Stream;*2
+
+__unknown_file (
+
+%0java.util.List2stream()"+
+M M(#
+
+%1java.util.stream.StreamB86
+4com.microsoft.gctoolkit.sample.collections.XYDataSetH

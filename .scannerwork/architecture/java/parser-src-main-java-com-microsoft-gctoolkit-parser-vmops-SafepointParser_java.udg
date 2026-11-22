@@ -1,0 +1,441 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220102*java2.Bû
+S
+Nparser/src/main/java/com/microsoft/gctoolkit/parser/vmops/SafepointParser.java2
+	
+type3
+	
+MAIN4
+
+package6
+)
+$com.microsoft.gctoolkit.parser.vmops7
+9
+4com.microsoft.gctoolkit.parser.vmops.SafepointParser9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(15:1)-(46:2)14
+
+simple-name15
+
+SafepointParser16
+3
+-Recovered#typeBindingLPreUnifiedGCLogParser;018
+
+unknown19
+
+extends20
+/
+)Recovered#typeBindingLSafepointPatterns;022
+
+
+implements23
+
+
+uses24
+D
+>com.microsoft.gctoolkit.parser.vmops.SafepointParser#<init>()V26
+
+method27
+
+(17:5)-(17:32)28
+
+calls29
+Z
+Tcom.microsoft.gctoolkit.parser.vmops.SafepointParser#eventsProduced()Ljava/util/Set;31
+
+(19:5)-(22:6)32
+
+eventsProduced33
+
+java.lang.Override34
+
+java.util.Set36
+
+returns37
+
+annotated by39
+)
+#Recovered#typeBindingLEventSource;041
+
+
+references42
+9
+3java.util.Set#of(Ljava/lang/Object;)Ljava/util/Set;44
+V
+Pcom.microsoft.gctoolkit.parser.vmops.SafepointParser#getName()Ljava/lang/String;46
+
+(24:5)-(26:6)47
+
+getName48
+
+java.lang.String50
+W
+Qcom.microsoft.gctoolkit.parser.vmops.SafepointParser#process(Ljava/lang/String;)V52
+
+	protected53
+
+(28:5)-(35:6)54
+
+process55
+
+	has param56
+
+is type57
+,
+&Recovered#typeBindingLSafepointTrace;059
+1
++com.microsoft.gctoolkit.event.jvm.Safepoint61
+
+PreUnifiedGCLogParser63
+1
++com.microsoft.gctoolkit.message.ChannelName65
+I
+Ccom.microsoft.gctoolkit.message.ChannelName.JVM_EVENT_PARSER_OUTBOX67
+2
+,java.lang.String#equals(Ljava/lang/Object;)Z69
+L
+Fcom.microsoft.gctoolkit.parser.vmops.SafepointParser#accepts(LDiary;)Z71
+
+(37:5)-(40:6)72
+
+accepts73
+#
+Recovered#typeBindingLDiary;075
+X
+Rcom.microsoft.gctoolkit.parser.vmops.SafepointParser#publishTo(LJVMEventChannel;)V77
+
+(42:5)-(45:6)78
+
+	publishTo79
+-
+'Recovered#typeBindingLJVMEventChannel;081J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jç
+
+40
+404119
+
+64
+646519
+
+38
+383419
+
+62
+626319
+M
+25G
+252627 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+28
+
+
+15
+16
+
+35
+353619
+
+74
+747519
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+66
+666719
+
+43
+434427
+
+58
+585919
+
+60
+606119
+U
+70O
+707127 *
+1& &(28:5B$
+
+
+11
+12
+
+
+13
+72
+
+
+15
+73R
+
+34
+U
+30O
+303127 *
+1 (+28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+33R
+
+34
+
+68
+686927
+
+17
+171819
+
+21
+212219
+U
+76O
+767727 *
+1+ +(28:5B$
+
+
+11
+12
+
+
+13
+78
+
+
+15
+79R
+
+34
+M
+51G
+515227 *
+1 (28:5B$
+
+
+11
+53
+
+
+13
+54
+
+
+15
+55
+
+49
+495019
+
+80
+808119
+M
+45G
+454627 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+47
+
+
+15
+48r 
+
+
+81720*
+1& (;
+
+82123*
+1G (X
+
+81724*
+1& (;
+
+82124*
+1G (X
+
+25829*
+1 (
+
+303537*
+1 (
+
+303839*
+1 (
+
+303824*
+1 (
+
+303524*
+1 (
+
+304024*
+1 (
+
+303537*
+1 (
+
+303542*
+1 (
+
+304329*
+1 (
+
+454937*
+1 (
+
+454924*
+1 (
+
+514956*
+1 ("
+
+514957*
+1# ('
+
+514924*
+1 ("
+
+515857*
+1 (
+
+515824*
+1	 (
+
+516057*
+1 ( 
+
+516024*
+1 (
+
+51842*
+1   (
+
+516224*
+1   (
+
+51842*
+1   (
+
+516424*
+1   (&
+
+516424*
+1 '  (>
+
+516642*
+1 '  (>
+
+514942*
+1! !(
+
+516829*
+1! !(
+
+51842*
+1" "(
+
+516224*
+1" "(
+
+51842*
+1" "(
+
+516424*
+1" "('
+
+516424*
+1"( "(?
+
+516642*
+1"( "(?
+
+707456*
+1& &(!
+
+703839*
+1% %(
+
+703824*
+1% %(
+
+707457*
+1&" &('
+
+707424*
+1& &(!
+
+768056*
+1+ +(*
+
+763839*
+1* *(
+
+763824*
+1* *(
+
+768057*
+1++ +(.
+
+768024*
+1+ +(*
+
+76842*
+1,	 ,(
+
+766224*
+1,	 ,(
+
+76842*
+1,	 ,(

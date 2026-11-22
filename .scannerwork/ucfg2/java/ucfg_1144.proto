@@ -1,0 +1,15 @@
+
+?com.microsoft.gctoolkit.event.jvm.Safepoint#getPageTrapCount()IL
+Bapi/src/main/java/com/microsoft/gctoolkit/event/jvm/Safepoint.javaU U("1*¥
+1V V(}
+{
+V V(	
+%0int"__id*^
+
+__unknown_file (B*@-
++com.microsoft.gctoolkit.event.jvm.Safepoint"
+pageTrapCount"
+V V(
+	
+%0intB/-
++com.microsoft.gctoolkit.event.jvm.SafepointHX

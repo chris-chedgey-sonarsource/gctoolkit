@@ -1,0 +1,30 @@
+
+>__sonar_lambda_22$com.microsoft.gctoolkit.vertx.io.TestLogFileO
+Evertx/src/test/java/com/microsoft/gctoolkit/vertx/io/TestLogFile.java(% ((X"1*Ë
+1(@ ((Hw
+u
+(@ ((W
+%29java.lang.String"__concat**
+(@ ((H
+
+fileNamejava.lang.String*
+(K ((W
+
+ not foundKI
+(/ ((?!
+%30java.lang.RuntimeException"java.lang.RuntimeExceptionÄ
+Á
+(+ ((X
+%31"6java.lang.RuntimeException#<init>(Ljava/lang/String;)V*?
+
+__unknown_file (#
+!
+%30java.lang.RuntimeException*5
+
+__unknown_file (
+
+%29java.lang.String"/
+(+ ((X#
+!
+%30java.lang.RuntimeExceptionB0.
+,com.microsoft.gctoolkit.vertx.io.TestLogFile

@@ -1,0 +1,55 @@
+
+Fcom.microsoft.gctoolkit.io.RotatingLogFileMetadata#getNumberOfFiles()IS
+Iapi/src/main/java/com/microsoft/gctoolkit/io/RotatingLogFileMetadata.javaA A("5*»
+2F F(±
+Æ
+F F(
+
+%3void"Bcom.microsoft.gctoolkit.io.RotatingLogFileMetadata#findSegments()V*R
+
+__unknown_file (64
+2com.microsoft.gctoolkit.io.RotatingLogFileMetadata*
+1*À
+3D D(¥
+±
+D D(!
+
+%2void"Ecom.microsoft.gctoolkit.io.RotatingLogFileMetadata#findZIPSegments()V*R
+
+__unknown_file (64
+2com.microsoft.gctoolkit.io.RotatingLogFileMetadata*
+1*˚
+5B B(z
+x
+B B(
+%0"__id*`
+
+__unknown_file (D*B4
+2com.microsoft.gctoolkit.io.RotatingLogFileMetadata"
+
+segmentsY
+W
+B B("
+%1"	__compare*
+B B(
+==*
+B B(
+
+%0*
+B B("
+""*
+1
+2
+3*ù
+1G G(z
+x
+G G( 
+%4"__id*`
+
+__unknown_file (D*B4
+2com.microsoft.gctoolkit.io.RotatingLogFileMetadata"
+
+segments"
+G G((
+""B64
+2com.microsoft.gctoolkit.io.RotatingLogFileMetadataHX

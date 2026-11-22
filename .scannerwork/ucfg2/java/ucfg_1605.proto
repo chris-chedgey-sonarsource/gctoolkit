@@ -1,0 +1,107 @@
+
+©com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummary#sum(Lcom/microsoft/gctoolkit/event/zgc/ZGCReclaimedSummary;)Lcom/microsoft/gctoolkit/event/zgc/ZGCReclaimedSummary;V
+Lapi/src/main/java/com/microsoft/gctoolkit/event/zgc/ZGCReclaimedSummary.java (""3*T
+2 ("E
+ (97
+5com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummary*½
+3 (
+š
+ (
+%0boolean"	__compare*
+ (
+==*L
+ (@
+>
+other5com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummary*
+ (
+""*
+1
+2*ù	
+1' (4‰
+†
+' (4
+
+%1long"__id*h
+
+__unknown_file (L*J7
+5com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummary"
+relocateStart
+
+7 (J
+
+%2long"__id*o
+
+__unknown_file (S*Q
+>
+other5com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummary"
+relocateStartl
+j
+' (J
+
+%3long"__calculate*
+5 (6
++*
+' (4
+
+
+%1long*
+7 (J
+
+
+%2long‡
+„
+L (W
+
+%4long"__id*f
+
+__unknown_file (J*H7
+5com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummary"
+relocateEndŽ
+‹
+Z (k
+
+%5long"__id*m
+
+__unknown_file (Q*O
+>
+other5com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummary"
+relocateEndl
+j
+L (k
+
+%6long"__calculate*
+X (Y
++*
+L (W
+
+
+%4long*
+Z (k
+
+
+%5long€~
+ (&;
+%75com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummary"5com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummary…
+‚
+ (l
+%8"Acom.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummary#<init>(JJ)V*Y
+
+__unknown_file (=
+;
+%75com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummary*(
+
+__unknown_file (
+
+
+%3long*(
+
+__unknown_file (
+
+
+%6long"I
+ (m=
+;
+%75com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummary:J
+# (<>
+other5com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummaryB97
+5com.microsoft.gctoolkit.event.zgc.ZGCReclaimedSummaryH

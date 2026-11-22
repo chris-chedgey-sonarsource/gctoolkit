@@ -1,0 +1,22 @@
+
+Dcom.microsoft.gctoolkit.integration.collections.XYDataSet#isEmpty()ZY
+OIT/src/main/java/com/microsoft/gctoolkit/integration/collections/XYDataSet.java ("1*¸
+1   (”
+‘
+   (
+%0java.util.List"__id*i
+
+__unknown_file (M*K;
+9com.microsoft.gctoolkit.integration.collections.XYDataSet"
+
+dataSeriesus
+   (#
+%1boolean"java.util.List#isEmpty()Z*2
+
+__unknown_file (
+
+%0java.util.List2	isEmpty()"
+   ($
+
+%1booleanB=;
+9com.microsoft.gctoolkit.integration.collections.XYDataSetHX

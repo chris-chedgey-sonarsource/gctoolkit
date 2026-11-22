@@ -1,0 +1,59 @@
+
+xcom.microsoft.gctoolkit.event.g1gc.G1GCPauseEvent#getArchiveRegionSummary()Lcom/microsoft/gctoolkit/event/RegionSummary;R
+Hapi/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1GCPauseEvent.javad d(0"4*›
+2e: e(>¨
+©
+e: e(L1
+%4+com.microsoft.gctoolkit.event.RegionSummary"__id*d
+
+__unknown_file (H*F3
+1com.microsoft.gctoolkit.event.g1gc.G1GCPauseEvent"
+archiveRegionó
+î
+e: e(L1
+%2+com.microsoft.gctoolkit.event.RegionSummary"__id*O
+
+__unknown_file (3
+1
+%4+com.microsoft.gctoolkit.event.RegionSummary*
+1*ô
+3e, e(7i
+g
+e, e(71
+%3+com.microsoft.gctoolkit.event.RegionSummary"__id*"
+
+__unknown_file (
+""ó
+î
+e, e(71
+%2+com.microsoft.gctoolkit.event.RegionSummary"__id*O
+
+__unknown_file (3
+1
+%3+com.microsoft.gctoolkit.event.RegionSummary*
+1*ﬂ
+4e e(¨
+©
+e e(!1
+%0+com.microsoft.gctoolkit.event.RegionSummary"__id*d
+
+__unknown_file (H*F3
+1com.microsoft.gctoolkit.event.g1gc.G1GCPauseEvent"
+archiveRegionê
+ç
+e e()
+%1boolean"	__compare*
+e" e($
+==*?
+e e(!3
+1
+%0+com.microsoft.gctoolkit.event.RegionSummary*
+e% e()
+""*
+2
+3*N
+1e e(M"?
+e e(M3
+1
+%2+com.microsoft.gctoolkit.event.RegionSummaryB53
+1com.microsoft.gctoolkit.event.g1gc.G1GCPauseEventH

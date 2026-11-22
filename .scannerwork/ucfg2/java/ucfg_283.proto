@@ -1,0 +1,32 @@
+
+icom.microsoft.gctoolkit.parser.G1GCForwardReference#postEvacuateCSetPhaseNames()Ljava/util/stream/Stream;Y
+Mparser/src/main/java/com/microsoft/gctoolkit/parser/G1GCForwardReference.javaÅ Å(-"1*•
+1
+Æ Æ(-£
+ 
+
+Æ Æ(-
+%0java.util.Map"__id*w
+
+__unknown_file ([*Y5
+3com.microsoft.gctoolkit.parser.G1GCForwardReference" 
+postEvacuateCSetPhaseDurationsˆ…
+
+Æ Æ(6
+%1java.util.Set"%java.util.Map#keySet()Ljava/util/Set;*1
+
+__unknown_file (
+
+%0java.util.Map2keySet()£ 
+
+Æ Æ(?
+%2java.util.stream.Stream"6java.util.Collection#stream()Ljava/util/stream/Stream;*1
+
+__unknown_file (
+
+%1java.util.Set2stream()"-
+
+Æ Æ(@
+
+%2java.util.stream.StreamB75
+3com.microsoft.gctoolkit.parser.G1GCForwardReference

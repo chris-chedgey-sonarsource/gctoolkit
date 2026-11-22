@@ -1,0 +1,122 @@
+
+[com.microsoft.gctoolkit.parser.io.SafepointLogFile#streamZipFile()Ljava/util/stream/Stream;V
+Lparser/src/main/java/com/microsoft/gctoolkit/parser/io/SafepointLogFile.java9 9( "4*±
+2> >(‘Ž
+> >($
+%5boolean"%java.util.zip.ZipEntry#isDirectory()Z*=
+
+__unknown_file (!
+
+entryjava.util.zip.ZipEntry2isDirectory()*
+1
+3*Ñ
+3= =(ÉÆ
+= =(,
+%4java.util.zip.ZipEntry"Cjava.util.zip.ZipInputStream#getNextEntry()Ljava/util/zip/ZipEntry;*G
+
+__unknown_file (+
+)
+	zipStreamjava.util.zip.ZipInputStream2getNextEntry()o
+m
+= =(,
+entryjava.util.zip.ZipEntry"__id*:
+
+__unknown_file (
+
+%4java.util.zip.ZipEntry*
+2*œ
+4:6 :(;‹
+ˆ
+:K :(O
+%0java.nio.file.Path"__id*\
+
+__unknown_file (@*>4
+2com.microsoft.gctoolkit.parser.io.SafepointLogFile"
+pathÿ
+ü
+:6 :(P
+%1java.io.InputStream"hjava.nio.file.Files#newInputStream(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/io/InputStream;*3
+
+__unknown_file ("
+java.nio.file.Files*6
+
+__unknown_file (
+
+%0java.nio.file.PathNL
+:' :(5"
+%2java.util.zip.ZipInputStream"java.util.zip.ZipInputStreamË
+È
+:# :(Q
+%3";java.util.zip.ZipInputStream#<init>(Ljava/io/InputStream;)V*@
+
+__unknown_file ($
+"
+%2java.util.zip.ZipInputStream*7
+
+__unknown_file (
+
+%1java.io.InputStream
+}
+: :(R)
+	zipStreamjava.util.zip.ZipInputStream"__id*@
+
+__unknown_file ($
+"
+%2java.util.zip.ZipInputStreamW
+U
+; ;(
+entryjava.util.zip.ZipEntry"__id*"
+
+__unknown_file (
+""*
+3*¸
+1?P ?(YLJ
+?< ?(O!
+%6java.io.BufferedInputStream"java.io.BufferedInputStreamÙ
+Ö
+?8 ?(Z
+%7":java.io.BufferedInputStream#<init>(Ljava/io/InputStream;)V*?
+
+__unknown_file (#
+!
+%6java.io.BufferedInputStream*G
+
+__unknown_file (+
+)
+	zipStreamjava.util.zip.ZipInputStreamHF
+?& ?(7
+%8java.io.InputStreamReader"java.io.InputStreamReaderÍ
+Ê
+?" ?([
+%9"8java.io.InputStreamReader#<init>(Ljava/io/InputStream;)V*=
+
+__unknown_file (!
+
+%8java.io.InputStreamReader*?
+
+__unknown_file (#
+!
+%6java.io.BufferedInputStreamCA
+? ?(!
+%10java.io.BufferedReader"java.io.BufferedReaderÂ
+¿
+? ?(\
+%11"0java.io.BufferedReader#<init>(Ljava/io/Reader;)V*;
+
+__unknown_file (
+
+%10java.io.BufferedReader*=
+
+__unknown_file (!
+
+%8java.io.InputStreamReader¬©
+? ?(d
+%12java.util.stream.Stream"7java.io.BufferedReader#lines()Ljava/util/stream/Stream;*;
+
+__unknown_file (
+
+%10java.io.BufferedReader2lines()",
+? ?(e 
+
+%12java.util.stream.StreamB64
+2com.microsoft.gctoolkit.parser.io.SafepointLogFile

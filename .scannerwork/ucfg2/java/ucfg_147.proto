@@ -1,0 +1,105 @@
+
+Gcom.microsoft.gctoolkit.event.jvm.JVMEvent#toString()Ljava/lang/String;K
+Aapi/src/main/java/com/microsoft/gctoolkit/event/jvm/JVMEvent.java* *("4*–
+2/ /(ÿü
+/ /($
+%9java.lang.StringBuilder"Kjava.lang.StringBuilder#append(Ljava/lang/String;)Ljava/lang/StringBuilder;*?
+
+__unknown_file (#
+!
+stringjava.lang.StringBuilder*'
+
+__unknown_file (	
+unknown2append(Ljava/lang/String;)*
+1*í
+3- -(s
+q
+- -(#
+%7"__id*Y
+
+__unknown_file (=*;,
+*com.microsoft.gctoolkit.event.jvm.JVMEvent"
+	timeStampáÞ
+- -(/
+%8"Kjava.lang.StringBuilder#append(Ljava/lang/Object;)Ljava/lang/StringBuilder;*?
+
+__unknown_file (#
+!
+stringjava.lang.StringBuilder*"
+
+__unknown_file (
+""2append(Ljava/lang/Object;)*
+1*«	
+4+1 +(9ª§
++1 +(;
+%0java.lang.Class",java.lang.Object#getClass()Ljava/lang/Class;*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.event.jvm.JVMEvent2
+getClass()ž›
++1 +(K
+%1java.lang.String"1java.lang.Class#getSimpleName()Ljava/lang/String;*3
+
+__unknown_file (
+
+%0java.lang.Class2getSimpleName()DB
++# +(0
+%2java.lang.StringBuilder"java.lang.StringBuilder»
+¸
++ +(L
+%3"3java.lang.StringBuilder#<init>(Ljava/lang/String;)V*;
+
+__unknown_file (
+
+%2java.lang.StringBuilder*4
+
+__unknown_file (
+
+%1java.lang.Stringõò
++ +(X
+%4java.lang.StringBuilder"Kjava.lang.StringBuilder#append(Ljava/lang/String;)Ljava/lang/StringBuilder;*;
+
+__unknown_file (
+
+%2java.lang.StringBuilder*!
+
+__unknown_file (
+@2append(Ljava/lang/String;)r
+p
++ +(Y!
+stringjava.lang.StringBuilder"__id*;
+
+__unknown_file (
+
+%4java.lang.StringBuilders
+q
+, ,(
+%5"__id*Y
+
+__unknown_file (=*;,
+*com.microsoft.gctoolkit.event.jvm.JVMEvent"
+	timeStampY
+W
+, ,(
+%6"	__compare*
+, ,(
+!=*
+, ,(
+
+%5*
+, ,(
+""*
+2
+3*à
+10 0(©¦
+0 0( 
+%10java.lang.String"4java.lang.StringBuilder#toString()Ljava/lang/String;*?
+
+__unknown_file (#
+!
+stringjava.lang.StringBuilder2
+toString()"%
+0 0(!
+
+%10java.lang.StringB.,
+*com.microsoft.gctoolkit.event.jvm.JVMEventH

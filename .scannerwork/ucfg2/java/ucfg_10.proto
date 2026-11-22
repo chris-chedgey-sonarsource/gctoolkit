@@ -1,0 +1,78 @@
+
+[com.microsoft.gctoolkit.parser.unittests.ParserTest#findGarbageCollector(I)Ljava/util/List;W
+Mparser/src/test/java/com/microsoft/gctoolkit/parser/unittests/ParserTest.javaQ) Q(="1*ø
+1R R(#—
+”
+R R(#
+%0java.util.Map"__id*m
+
+__unknown_file (Q*O5
+3com.microsoft.gctoolkit.parser.unittests.ParserTest"
+collectorNameMappingŠ‡
+R S(
+%1java.util.Set"'java.util.Map#entrySet()Ljava/util/Set;*1
+
+__unknown_file (
+
+%0java.util.Map2
+entrySet()¡
+R T(
+%2java.util.stream.Stream"6java.util.Collection#stream()Ljava/util/stream/Stream;*1
+
+__unknown_file (
+
+%1java.util.Set2stream()ª
+§
+U U(:"
+%3java.util.function.Predicate"__declareFunction*d
+
+__unknown_file (HF
+D__sonar_lambda_0$com.microsoft.gctoolkit.parser.unittests.ParserTest¬©
+R U(;
+%6java.util.stream.Stream"Wjava.util.stream.Stream#filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;*;
+
+__unknown_file (
+
+%2java.util.stream.Stream*@
+
+__unknown_file ($
+"
+%3java.util.function.Predicate2&filter(Ljava/util/function/Predicate;)©
+¦
+V V(&!
+%7java.util.function.Function"__declareFunction*d
+
+__unknown_file (HF
+D__sonar_lambda_1$com.microsoft.gctoolkit.parser.unittests.ParserTest£ 
+R V('
+%8java.util.stream.Stream"Sjava.util.stream.Stream#map(Ljava/util/function/Function;)Ljava/util/stream/Stream;*;
+
+__unknown_file (
+
+%6java.util.stream.Stream*?
+
+__unknown_file (#
+!
+%7java.util.function.Function2"map(Ljava/util/function/Function;)®
+«
+W W(, 
+%9java.util.stream.Collector"@java.util.stream.Collectors#toList()Ljava/util/stream/Collector;*;
+
+__unknown_file ("
+java.util.stream.Collectors™–
+R W(-
+%10java.util.List"Ojava.util.stream.Stream#collect(Ljava/util/stream/Collector;)Ljava/lang/Object;*;
+
+__unknown_file (
+
+%8java.util.stream.Stream*>
+
+__unknown_file ("
+ 
+%9java.util.stream.Collector2%collect(Ljava/util/stream/Collector;)"#
+R W(.
+
+%10java.util.List:
+Q> Q(M
+indexintB75
+3com.microsoft.gctoolkit.parser.unittests.ParserTest

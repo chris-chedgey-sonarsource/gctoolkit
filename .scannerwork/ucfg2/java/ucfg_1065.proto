@@ -1,0 +1,23 @@
+
+__sonar_lambda_87$
+__unknown_file ("1*¢
+1M
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.javaä9 ä(Wôñ
+M
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.javaä9 ä(W
+%0"Wjava.time.chrono.ChronoZonedDateTime#compareTo(Ljava/time/chrono/ChronoZonedDateTime;)I*R
+ (F
+D
+__receiver__sonar_lambda_87$$java.time.chrono.ChronoZonedDateTime*:
+ (.
+,
+arg0$java.time.chrono.ChronoZonedDateTime21compareTo(Ljava/time/chrono/ChronoZonedDateTime;)"W
+M
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.javaä9 ä(W
+
+%0:P
+ (D
+__receiver__sonar_lambda_87$$java.time.chrono.ChronoZonedDateTime:8
+ (,
+arg0$java.time.chrono.ChronoZonedDateTimeB.",
+*com.microsoft.gctoolkit.time.DateTimeStamp

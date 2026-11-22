@@ -1,0 +1,1389 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218460*java2.Bà/
+_
+Zvertx/src/test/java/com/microsoft/gctoolkit/vertx/io/GarbageCollectionEventSourceTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+%
+ com.microsoft.gctoolkit.vertx.io7
+F
+Acom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(30:1)-(168:2)14
+
+simple-name15
+&
+ GarbageCollectionEventSourceTest16
+\
+Vcom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest.END_OF_DATA_SENTINEL18
+
+field19
+
+private20
+
+(32:5)-(32:87)21
+
+END_OF_DATA_SENTINEL22
+
+java.lang.String24
+
+unknown25
+
+is type26
+
+
+uses27
+u
+ocom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest#loadLogFile(Ljava/nio/file/Path;Z)LGCLogFile;29
+
+method30
+
+(34:5)-(36:6)31
+
+loadLogFile32
+
+	GCLogFile34
+
+returns35
+
+java.nio.file.Path37
+
+	has param38
+c
+]com.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest#testRotatingLogDirectory()V40
+
+(38:5)-(43:6)41
+
+testRotatingLogDirectory42
+
+
+Test44
+
+annotated by45
+"
+Recovered#typeBindingLTest;047
+
+
+references48
+s
+mcom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest#assertExpectedLineCountInLog(ILGCLogFile;)V50
+
+calls51
+
+ARG_052
+
+7221053
+
+ARG_154
+
+
+true55
+e
+_com.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest#testPlainTextFileLineCount()V57
+
+(45:5)-(49:6)58
+ 
+testPlainTextFileLineCount59
+
+43160460
+c
+]com.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest#testGZipTarFileLineCount()V62
+
+(51:5)-(55:6)63
+
+testGZipTarFileLineCount64
+
+41005565
+
+false66
+f
+`com.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest#testSingleLogInZipLineCount()V68
+
+(57:5)-(61:6)69
+!
+testSingleLogInZipLineCount70
+d
+^com.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest#testRotatingLogsLineCount()V72
+
+(63:5)-(67:6)73
+
+testRotatingLogsLineCount74
+l
+fcom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest#testRotatingLogsRotatingLineCount()V76
+
+(69:5)-(73:6)77
+'
+!testRotatingLogsRotatingLineCount78
+~
+xcom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest#testZippedDirectoryWithRotatingLogRotatingLineCount()V80
+
+(78:5)-(82:6)81
+9
+3testZippedDirectoryWithRotatingLogRotatingLineCount82
+Y
+Scom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest#disableCaching()V84
+
+(84:5)-(87:6)85
+
+disableCaching86
+
+java.lang.System88
+Z
+Tjava.lang.System#setProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;90
+"
+vertx.disableFileCPResolving91
+
+vertx.disableFileCaching92
+
+(89:5)-(106:6)93
+"
+assertExpectedLineCountInLog94
+'
+!Recovered#typeBindingLGCLogFile;096
+U
+Ocom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest$GCLogConsumer98
+;
+4com.microsoft.gctoolkit.vertx.VertxDataSourceChannel100
+a
+Zcom.microsoft.gctoolkit.vertx.VertxDataSourceChannel#registerListener(LDataSourceParser;)V102
+
+java.io.IOException104
+
+java.lang.Throwable106
+9
+2java.lang.Throwable#getMessage()Ljava/lang/String;108
+b
+[com.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest$GCLogConsumer#awaitEOF()V110
+g
+`com.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest$GCLogConsumer#getEventCount()I112
+
+(108:5)-(161:6)113
+
+GCLogConsumer114
+/
+(Recovered#typeBindingLDataSourceParser;0116
+
+
+implements117
+Z
+Scom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest$GCLogConsumer.eof119
+
+(110:9)-(110:66)120
+
+
+eof121
+*
+#java.util.concurrent.CountDownLatch123
+a
+Zcom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest$GCLogConsumer.eventCount125
+
+(111:9)-(111:45)126
+
+
+eventCount127
+m
+fcom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest$GCLogConsumer#channel()LChannelName;129
+
+(113:9)-(116:10)130
+
+channel131
+
+java.lang.Override132
+
+ChannelName134
+s
+lcom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest$GCLogConsumer#receive(Ljava/lang/String;)V137
+
+(118:9)-(124:10)138
+
+receive139
+3
+,java.lang.String#equals(Ljava/lang/Object;)Z141
+7
+0java.util.concurrent.CountDownLatch#countDown()V143
+
+(126:9)-(133:10)144
+
+awaitEOF145
+3
+,java.util.concurrent.CountDownLatch#await()V147
+%
+java.lang.InterruptedException149
+
+java.lang.Thread151
+&
+java.lang.Thread#interrupted()Z153
+§
+úcom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest$GCLogConsumer#<init>(Lcom/microsoft/gctoolkit/vertx/io/GarbageCollectionEventSourceTest;)V155
+
+	protected156
+
+(135:9)-(136:10)157
+
+(138:9)-(140:10)158
+
+getEventCount159
+t
+mcom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest$GCLogConsumer#publishTo(LJVMEventChannel;)V161
+
+(142:9)-(145:10)162
+
+	publishTo163
+.
+'Recovered#typeBindingLJVMEventChannel;0165
+&
+java.lang.IllegalStateException167
+Ç
+{com.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest$GCLogConsumer#diary(Lcom/microsoft/gctoolkit/jvm/Diary;)V169
+
+(147:9)-(150:10)170
+
+diary171
+(
+!com.microsoft.gctoolkit.jvm.Diary173
+Ñ
+}com.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest$GCLogConsumer#accepts(Lcom/microsoft/gctoolkit/jvm/Diary;)Z175
+
+(152:9)-(155:10)176
+
+accepts177
+v
+ocom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest$GCLogConsumer#eventsProduced()Ljava/util/Set;179
+
+(157:9)-(160:10)180
+
+eventsProduced181
+
+java.util.Set183
+5
+.com.microsoft.gctoolkit.aggregator.EventSource185
+(
+!java.util.Set#of()Ljava/util/Set;187
+h
+acom.microsoft.gctoolkit.vertx.io.GarbageCollectionEventSourceTest#testEqualsForDifferentObject()V189
+
+(163:5)-(167:6)190
+#
+testEqualsForDifferentObject191
+,
+%com.microsoft.gctoolkit.event.GCEvent193
+8
+1com.microsoft.gctoolkit.event.generational.DefNew195
+1
+*com.microsoft.gctoolkit.time.DateTimeStamp197
+,
+%com.microsoft.gctoolkit.event.GCCause199
+3
+,com.microsoft.gctoolkit.event.GCCause.WARMUP201J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¥
+
+166
+16616725
+
+135
+13513225
+
+152
+15215330
+
+87
+878825
+M
+71G
+717230 *
+1@ @(*28:5B$
+
+
+11
+12
+
+
+13
+73
+
+
+15
+74
+M
+67G
+676830 *
+1: :(,28:5B$
+
+
+11
+12
+
+
+13
+69
+
+
+15
+70
+
+99
+9910025
+
+194
+19419525
+S
+118L
+11811919 *
+1n& n()297:5B&
+
+
+11
+20
+
+13
+120
+
+15
+121
+
+142
+14214330
+
+186
+18618730
+
+192
+19219325
+
+43
+434425
+M
+56G
+565730 *
+1. .(+28:5B$
+
+
+11
+12
+
+
+13
+58
+
+
+15
+59
+
+200
+20020125
+G
+8B
+8910 *
+1 (.:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+150
+15015125
+M
+17G
+171819 *
+1 !  (528:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+
+33
+333425
+
+36
+363725
+O
+97I
+979810 *
+1l l( 28:5B&
+
+
+11
+20
+
+13
+113
+
+15
+114
+
+182
+18218325
+V
+154O
+15415530 *
+1á	 á(297:5B'
+
+11
+156
+
+13
+157
+
+15
+114
+
+122
+12212325
+M
+49G
+495030 *
+1Y Y(.28:5B$
+
+
+11
+20
+
+
+13
+93
+
+
+15
+94
+M
+83G
+838430 *
+1T T('28:5B$
+
+
+11
+20
+
+
+13
+85
+
+
+15
+86
+M
+61G
+616230 *
+14 4()28:5B$
+
+
+11
+12
+
+
+13
+63
+
+
+15
+64
+
+133
+13313425
+
+101
+10110230
+^
+174W
+17417530 *
+1ô ô(297:5B&
+
+
+11
+12
+
+13
+176
+
+15
+177R
+
+132
+
+46
+464725
+
+198
+19819925
+
+105
+10510625
+\
+136U
+13613730 *
+1w w(297:5B&
+
+
+11
+12
+
+13
+138
+
+15
+139R
+
+132
+
+172
+17217325
+\
+128U
+12812930 *
+1r r(#297:5B&
+
+
+11
+12
+
+13
+130
+
+15
+131R
+
+132
+
+146
+14614730
+
+107
+10710830
+T
+188M
+18818930 *
+1§ §(-28:5B&
+
+
+11
+12
+
+13
+190
+
+15
+191
+
+89
+899030
+^
+168W
+16816930 *
+1î î(297:5B&
+
+
+11
+12
+
+13
+170
+
+15
+171R
+
+132
+M
+39G
+394030 *
+1' '()28:5B$
+
+
+11
+12
+
+
+13
+41
+
+
+15
+42
+^
+178W
+17817930 *
+1û! û(/297:5B&
+
+
+11
+12
+
+13
+180
+
+15
+181R
+
+132
+
+23
+232425
+S
+124L
+12412519 *
+1o o((297:5B&
+
+
+11
+20
+
+13
+126
+
+15
+127
+
+184
+18418525
+^
+160W
+16016130 *
+1è è(297:5B&
+
+
+11
+12
+
+13
+162
+
+15
+163R
+
+132
+
+103
+10310425
+
+95
+959625
+M
+28G
+282930 *
+1" "("28:5B$
+
+
+11
+20
+
+
+13
+31
+
+
+15
+32
+
+148
+14814925
+S
+109L
+10911030 *
+1~ ~(297:5B&
+
+
+11
+12
+
+13
+144
+
+15
+145
+
+140
+14014130
+M
+79G
+798030 *
+1O O(D28:5B$
+
+
+11
+12
+
+
+13
+81
+
+
+15
+82
+V
+111O
+11111230 *
+1ä ä(297:5B'
+
+11
+156
+
+13
+158
+
+15
+159
+
+196
+19619725
+M
+75G
+757630 *
+1F F(228:5B$
+
+
+11
+12
+
+
+13
+77
+
+
+15
+78
+
+164
+16416525
+
+115
+11511625rÕ'
+
+172326*
+1   ( 
+
+172327*
+1   ( 
+
+172327*
+1 !  (5
+
+283335*
+1" "(
+
+283638*
+1"# "('
+
+283327*
+1" "(
+
+283626*
+1"( "(,
+
+283627*
+1"# "('
+
+394345*
+1& &(
+
+
+394627*
+1& &(
+
+
+393626*
+1( ((
+
+393627*
+1(	 ((
+
+39848*
+1)	 )(%
+'
+394951*
+1)	 )(%2
+
+
+52
+53
+
+393335*
+1)- )(8
+
+39848*
+1)- )(8
+'
+392851*
+1)- )(82
+
+
+54
+55
+
+564345*
+1- -(
+
+
+564627*
+1- -(
+
+
+563626*
+1/ /(
+
+563627*
+1/	 /(
+
+56848*
+10	 0(%
+'
+564951*
+10	 0(%2
+
+
+52
+60
+
+614345*
+13 3(
+
+
+614627*
+13 3(
+
+
+613626*
+15 5(
+
+613627*
+15	 5(
+
+61848*
+16	 6(%
+'
+614951*
+16	 6(%2
+
+
+52
+65
+
+613335*
+16. 6(9
+
+61848*
+16. 6(9
+'
+612851*
+16. 6(92
+
+
+54
+66
+
+674345*
+19 9(
+
+
+674627*
+19 9(
+
+
+673626*
+1; ;(
+
+673627*
+1;	 ;(
+
+67848*
+1<	 <(%
+'
+674951*
+1<	 <(%2
+
+
+52
+60
+
+673335*
+1<. <(9
+
+67848*
+1<. <(9
+'
+672851*
+1<. <(92
+
+
+54
+66
+
+714345*
+1? ?(
+
+
+714627*
+1? ?(
+
+
+713626*
+1A A(
+
+713627*
+1A	 A(
+
+71848*
+1B	 B(%
+'
+714951*
+1B	 B(%2
+
+
+52
+53
+
+713335*
+1B- B(8
+
+71848*
+1B- B(8
+'
+712851*
+1B- B(82
+
+
+54
+55
+
+754345*
+1E E(
+
+
+754627*
+1E E(
+
+
+753626*
+1G G(
+
+753627*
+1G	 G(
+
+75848*
+1H	 H(%
+'
+754951*
+1H	 H(%2
+
+
+52
+53
+
+753335*
+1H- H(8
+
+75848*
+1H- H(8
+'
+752851*
+1H- H(82
+
+
+54
+55
+
+794345*
+1N N(
+
+
+794627*
+1N N(
+
+
+793626*
+1P P(
+
+793627*
+1P	 P(
+
+79848*
+1Q	 Q(%
+'
+794951*
+1Q	 Q(%2
+
+
+52
+53
+
+793335*
+1Q1 Q(<
+
+79848*
+1Q1 Q(<
+'
+792851*
+1Q1 Q(<2
+
+
+54
+55
+
+832335*
+1U	 U(
+
+838748*
+1U	 U(
+3
+838951*
+1U U(2
+
+
+52
+91
+
+
+54
+55
+
+838727*
+1U	 U(
+
+832335*
+1V	 V(
+
+838748*
+1V	 V(
+3
+838951*
+1V V(2
+
+
+52
+92
+
+
+54
+55
+
+838727*
+1V	 V(
+
+499538*
+1YJ Y(S
+
+499526*
+1YT Y([
+
+499527*
+1YJ Y(S
+
+49848*
+1Z	 Z(
+
+498351*
+1Z	 Z(
+
+499726*
+1[ [(
+
+499727*
+1[	 [(
+
+499748*
+1[	 [(
+
+499751*
+1[& [(3
+
+499926*
+1\  \('
+
+499927*
+1\	 \(
+
+499951*
+1\. \(D
+
+499948*
+1]	 ](!
+
+4910151*
+1] ](!
+
+4910326*
+1d d(
+
+4910327*
+1d d(
+
+492335*
+1e e(
+
+4910548*
+1e e(
+
+4910751*
+1e e(
+
+499748*
+1g	 g(
+
+4910951*
+1g g(
+
+499748*
+1i- i(C
+
+4911151*
+1i6 i(C
+
+97115117*
+1l, l(<
+
+9711527*
+1l, l(<
+
+11812226*
+1n n(%
+
+11812227*
+1n n(%
+
+11812227*
+1n& n()
+
+11812251*
+1n0 n(>
+
+12813335*
+1r r(
+
+12813545*
+1q	 q(
+
+12813527*
+1q
+ q(
+
+12813327*
+1r r(
+
+1362338*
+1w w(#
+
+13613545*
+1v	 v(
+
+13613527*
+1v
+ v(
+
+1362326*
+1w$ w(+
+
+1362327*
+1w w(#
+
+13612448*
+1x x(
+
+1362348*
+1y y(-
+
+13614051*
+1y' y(-
+
+1361748*
+1y y(&
+
+1362327*
+1y y(&
+
+1361748*
+1y y(&
+
+13612248*
+1z z("
+
+13614251*
+1z z("
+
+13611848*
+1z z(
+
+13612227*
+1z z(
+
+13611848*
+1z z(
+
+10912248*
+1Ä Ä(
+
+10914651*
+1Ä Ä(
+
+10911848*
+1Ä Ä(
+
+10912227*
+1Ä Ä(
+
+10911848*
+1Ä Ä(
+
+10914826*
+1Å+ Å(,
+
+10914827*
+1Å Å(*
+
+10915048*
+1Ç Ç(#
+
+10915251*
+1Ç Ç(#
+
+10915027*
+1Ç Ç(
+
+1549751*
+1á	 á(
+
+11112448*
+1ã ã(
+
+16016438*
+1è è(.
+
+16013545*
+1é	 é(
+
+16013527*
+1é
+ é(
+
+16016426*
+1è/ è(6
+
+16016427*
+1è è(.
+
+16016651*
+1ê ê(,
+
+16817238*
+1î î( 
+
+16813545*
+1ì	 ì(
+
+16813527*
+1ì
+ ì(
+
+16817226*
+1î! î(&
+
+16817227*
+1î î( 
+
+16816651*
+1ï ï(,
+
+17417238*
+1ô  ô(%
+
+17413545*
+1ò	 ò(
+
+17413527*
+1ò
+ ò(
+
+17417226*
+1ô& ô(+
+
+17417227*
+1ô  ô(%
+
+17818235*
+1û û( 
+
+17813545*
+1ù	 ù(
+
+17813527*
+1ù
+ ù(
+
+17818227*
+1û û(
+
+17818427*
+1û û(
+
+17818235*
+1ü ü(
+
+17818248*
+1ü ü(
+
+17818651*
+1ü ü(
+
+1884345*
+1£ £(
+
+
+1884627*
+1£ £(
+
+
+18819226*
+1• •(
+
+18819227*
+1•	 •(
+
+18819451*
+1• •(%
+
+18819651*
+1•* •(7
+
+18819827*
+1•Y •(`
+
+18819827*
+1•a •(g
+
+18820048*
+1•a •(g

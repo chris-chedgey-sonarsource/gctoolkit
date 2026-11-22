@@ -1,0 +1,470 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571215955*java2.Bò
+P
+Kparser/src/main/java/com/microsoft/gctoolkit/parser/UnifiedGCLogParser.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.microsoft.gctoolkit.parser7
+6
+1com.microsoft.gctoolkit.parser.UnifiedGCLogParser9
+
+class10
+
+access11
+
+	protected12
+
+
+full-range13
+
+(11:1)-(38:2)14
+
+simple-name15
+
+UnifiedGCLogParser16
+0
+*com.microsoft.gctoolkit.parser.GCLogParser18
+
+unknown19
+
+extends20
+
+
+uses21
+>
+8com.microsoft.gctoolkit.parser.UnifiedGCLogParser.LOGGER23
+
+field24
+
+private25
+
+(13:5)-(13:95)26
+
+LOGGER27
+
+java.util.logging.Logger29
+
+is type30
+
+returns31
+
+
+references32
+V
+Pjava.util.logging.Logger#getLogger(Ljava/lang/String;)Ljava/util/logging/Logger;34
+
+method35
+
+calls36
+
+java.lang.String38
+
+java.lang.Class40
+1
++java.lang.Class#getName()Ljava/lang/String;42
+=
+7com.microsoft.gctoolkit.parser.UnifiedGCLogParser.DEBUG44
+
+(14:5)-(14:80)45
+
+DEBUG46
+
+java.lang.Boolean48
+7
+1java.lang.Boolean#getBoolean(Ljava/lang/String;)Z50
+
+ARG_051
+
+microsoft.debug52
+A
+;com.microsoft.gctoolkit.parser.UnifiedGCLogParser#<init>()V54
+
+public55
+
+(16:5)-(16:35)56
+Y
+Scom.microsoft.gctoolkit.parser.UnifiedGCLogParser#advanceClock(Ljava/lang/String;)V58
+
+(18:5)-(25:6)59
+
+advanceClock60
+
+	has param61
++
+%Recovered#typeBindingLDateTimeStamp;063
+O
+Icom.microsoft.gctoolkit.parser.GCLogParser#advanceClock(LDateTimeStamp;)V65
+
+java.lang.Throwable67
+e
+_java.util.logging.Logger#log(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V69
+
+java.util.logging.Level71
+"
+java.util.logging.Level.FINE73
+j
+dcom.microsoft.gctoolkit.parser.UnifiedGCLogParser#notYetImplemented(LGCLogTrace;Ljava/lang/String;)V75
+
+(27:5)-(29:6)76
+
+notYetImplemented77
+(
+"Recovered#typeBindingLGCLogTrace;079
+?
+9com.microsoft.gctoolkit.parser.UnifiedGCLogParser#noop()V81
+
+(34:5)-(37:6)82
+
+
+noop83
+
+java.io.PrintStream85
+6
+0java.io.PrintStream#println(Ljava/lang/String;)V87
+
+java.lang.System89
+
+java.lang.System.out91J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jü
+
+64
+646535
+
+66
+666719
+
+33
+333435
+G
+8B
+8910 *
+1 (":5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+80G
+808135 *
+1"
+ "(28:5B$
+
+
+11
+12
+
+
+13
+82
+
+
+15
+83
+
+88
+888919
+
+90
+909119
+
+70
+707119
+
+17
+171819
+
+41
+414235
+
+47
+474819
+
+68
+686935
+M
+74G
+747535 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+76
+
+
+15
+77
+
+37
+373819
+
+72
+727319
+
+84
+848519
+
+49
+495035
+
+86
+868735
+
+28
+282919
+
+78
+787919
+M
+57G
+575835 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+59
+
+
+15
+60
+
+39
+394019
+M
+53G
+535435 *
+1 (28:5B$
+
+
+11
+55
+
+
+13
+56
+
+
+15
+16
+M
+22G
+222324 *
+1! ('28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+M
+43G
+434424 *
+1" ('28:5B$
+
+
+11
+25
+
+
+13
+45
+
+
+15
+46
+
+62
+626319r¡
+
+
+81720*
+1+ (6
+
+81721*
+1+ (6
+
+222830*
+1 ( 
+
+222821*
+1 ( 
+
+222821*
+1! ('
+
+222831*
+1* (:
+
+222832*
+1* (:
+
+223336*
+11 (:
+
+222821*
+1* (0
+
+223731*
+1; ([
+
+223932*
+1; ([
+
+224136*
+1T ([
+
+22821*
+1; (M
+
+434732*
+1* (<
+'
+434936*
+12 (<2
+
+
+51
+52
+
+434721*
+1* (1
+
+53836*
+1 (
+
+573761*
+1 (
+
+573730*
+1 ($
+
+573721*
+1 (
+
+576230*
+1 (
+
+576221*
+1 (
+
+571732*
+1 (
+
+576436*
+1 (
+
+57832*
+1 (
+
+571721*
+1 (
+
+57832*
+1 (
+
+576630*
+1 (
+
+576621*
+1 (
+
+572832*
+1 (
+
+576836*
+1 (
+
+572232*
+1 (
+
+572821*
+1 (
+
+572232*
+1 (
+
+577021*
+1 (
+
+577021*
+1 ("
+
+577232*
+1 ("
+
+747861*
+1 (&
+
+743761*
+1. (4
+
+747830*
+1' (,
+
+747821*
+1 (&
+
+743730*
+15 (9
+
+743721*
+1. (4
+
+804332*
+1# #(
+
+808432*
+1$ $(
+'
+808636*
+1$ $(2
+
+
+51
+83
+
+808821*
+1$ $(
+
+808421*
+1$ $(
+
+809032*
+1$ $(

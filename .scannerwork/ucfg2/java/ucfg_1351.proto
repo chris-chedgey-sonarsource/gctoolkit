@@ -1,0 +1,18 @@
+
+6__sonar_lambda_103$com.microsoft.gctoolkit.sample.Main
+__unknown_file ("1*…
+1G
+=sample/src/main/java/com/microsoft/gctoolkit/sample/Main.java: :(=ãà
+G
+=sample/src/main/java/com/microsoft/gctoolkit/sample/Main.java: :(=
+%0"ccom.microsoft.gctoolkit.sample.aggregation.HeapOccupancyAfterCollectionSummary#get()Ljava/util/Map;*¢
+ (•
+’
+@__receiver__sonar_lambda_103$com.microsoft.gctoolkit.sample.MainNcom.microsoft.gctoolkit.sample.aggregation.HeapOccupancyAfterCollectionSummary2get()"Q
+G
+=sample/src/main/java/com/microsoft/gctoolkit/sample/Main.java: :(=
+
+%0:Ÿ
+ (’
+@__receiver__sonar_lambda_103$com.microsoft.gctoolkit.sample.MainNcom.microsoft.gctoolkit.sample.aggregation.HeapOccupancyAfterCollectionSummaryB'%
+#com.microsoft.gctoolkit.sample.Main

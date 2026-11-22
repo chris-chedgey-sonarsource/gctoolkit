@@ -1,0 +1,1627 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571215502*java2.B°:
+_
+Zapi/src/main/java/com/microsoft/gctoolkit/event/generational/GenerationalGCPauseEvent.java2
+	
+type3
+	
+MAIN4
+
+package6
+/
+*com.microsoft.gctoolkit.event.generational7
+H
+Ccom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(151:2)14
+
+simple-name15
+
+GenerationalGCPauseEvent16
+1
++Recovered#typeBindingLGenerationalGCEvent;018
+
+unknown19
+
+extends20
+
+
+uses21
+O
+Icom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.young23
+
+field24
+
+private25
+
+(15:5)-(15:37)26
+
+young27
+
+MemoryPoolSummary29
+
+is type30
+Q
+Kcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.tenured32
+
+(16:5)-(16:39)33
+
+tenured34
+N
+Hcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.heap36
+
+(17:5)-(17:36)37
+
+
+heap38
+Y
+Scom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.permOrMetaspace40
+
+(18:5)-(18:47)41
+
+permOrMetaspace42
+W
+Qcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.nonClassspace44
+
+(19:5)-(19:45)45
+
+nonClassspace46
+T
+Ncom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.classspace48
+
+(20:5)-(20:42)49
+
+
+classspace50
+\
+Vcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.referenceGCSummary52
+
+(21:5)-(21:51)53
+
+referenceGCSummary54
+
+ReferenceGCSummary56
+f
+`com.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.classUnloadingProcessingTime58
+
+(22:5)-(22:49)59
+"
+classUnloadingProcessingTime60
+c
+]com.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.symbolTableProcessingTime62
+
+(23:5)-(23:46)63
+
+symbolTableProcessingTime64
+c
+]com.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.stringTableProcessingTime66
+
+(24:5)-(24:46)67
+
+stringTableProcessingTime68
+l
+fcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.symbolAndStringTableProcessingTime70
+
+(25:5)-(25:55)71
+(
+"symbolAndStringTableProcessingTime72
+^
+Xcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.binaryTreeDictionary74
+
+(26:5)-(26:55)75
+
+binaryTreeDictionary76
+
+BinaryTreeDictionary78
+X
+Rcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.survivorRecord80
+
+(27:5)-(27:43)81
+
+survivorRecord82
+6
+0com.microsoft.gctoolkit.event.jvm.SurvivorRecord84
+T
+Ncom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent.cpuSummary86
+
+(29:5)-(29:35)87
+
+
+cpuSummary88
+
+
+CPUSummary90
+£
+úcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#<init>(LDateTimeStamp;Lcom/microsoft/gctoolkit/event/GarbageCollectionTypes;LGCCause;D)V92
+
+method93
+
+(31:5)-(33:6)94
++
+%Recovered#typeBindingLDateTimeStamp;096
+
+	has param97
+:
+4com.microsoft.gctoolkit.event.GarbageCollectionTypes99
+&
+Recovered#typeBindingLGCCause;0101
+
+calls102
+d
+]com.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#add(LMemoryPoolSummary;)V104
+
+(35:5)-(37:6)105
+
+
+add106
+0
+)Recovered#typeBindingLMemoryPoolSummary;0108
+
+
+references109
+w
+pcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#add(LMemoryPoolSummary;LMemoryPoolSummary;)V111
+
+(39:5)-(44:6)112
+ã
+Écom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#add(LMemoryPoolSummary;LMemoryPoolSummary;LMemoryPoolSummary;)V114
+
+(46:5)-(50:6)115
+y
+rcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#addPermOrMetaSpaceRecord(LMemoryPoolSummary;)V117
+
+(52:5)-(54:6)118
+
+addPermOrMetaSpaceRecord119
+n
+gcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#addClassspace(LMemoryPoolSummary;)V121
+
+(56:5)-(58:6)122
+
+addClassspace123
+q
+jcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#addNonClassspace(LMemoryPoolSummary;)V125
+
+(60:5)-(62:6)126
+
+addNonClassspace127
+e
+^com.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#add(LReferenceGCSummary;)V129
+
+(64:5)-(66:6)130
+1
+*Recovered#typeBindingLReferenceGCSummary;0132
+]
+Vcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#add(LCPUSummary;)V134
+
+(68:5)-(70:6)135
+)
+"Recovered#typeBindingLCPUSummary;0137
+h
+acom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getYoung()LMemoryPoolSummary;139
+
+(72:5)-(74:6)140
+
+getYoung141
+
+returns142
+j
+ccom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getTenured()LMemoryPoolSummary;144
+
+(76:5)-(78:6)145
+
+
+getTenured146
+g
+`com.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getHeap()LMemoryPoolSummary;148
+
+(80:5)-(82:6)149
+
+getHeap150
+r
+kcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getPermOrMetaspace()LMemoryPoolSummary;152
+
+(84:5)-(86:6)153
+
+getPermOrMetaspace154
+p
+icom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getNonClassspace()LMemoryPoolSummary;156
+
+(88:5)-(90:6)157
+
+getNonClassspace158
+m
+fcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getClassspace()LMemoryPoolSummary;160
+
+(92:5)-(94:6)161
+
+getClassspace162
+v
+ocom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getReferenceGCSummary()LReferenceGCSummary;164
+
+(96:5)-(98:6)165
+
+getReferenceGCSummary166
+f
+_com.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getCpuSummary()LCPUSummary;168
+
+(100:5)-(102:6)169
+
+getCpuSummary170
+w
+pcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#addReferenceGCSummary(LReferenceGCSummary;)V172
+
+(104:5)-(106:6)173
+
+addReferenceGCSummary174
+Ñ
+}com.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#addClassUnloadingAndStringTableProcessingDurations(DDDD)V176
+
+(112:5)-(117:6)177
+9
+2addClassUnloadingAndStringTableProcessingDurations178
+É
+|com.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#add(Lcom/microsoft/gctoolkit/event/jvm/SurvivorRecord;)V180
+
+(119:5)-(121:6)181
+ë
+âcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getSurvivorRecord()Lcom/microsoft/gctoolkit/event/jvm/SurvivorRecord;183
+
+(123:5)-(125:6)184
+
+getSurvivorRecord185
+m
+fcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getClassUnloadingProcessingTime()D187
+
+(127:5)-(129:6)188
+&
+getClassUnloadingProcessingTime189
+j
+ccom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getSymbolTableProcessingTime()D191
+
+(131:5)-(133:6)192
+#
+getSymbolTableProcessingTime193
+j
+ccom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getStringTableProcessingTime()D195
+
+(135:5)-(137:6)196
+#
+getStringTableProcessingTime197
+s
+lcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getSymbolAndStringTableProcessingTime()D199
+
+(139:5)-(141:6)200
+,
+%getSymbolAndStringTableProcessingTime201
+{
+tcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#addBinaryTreeDictionary(LBinaryTreeDictionary;)V203
+
+(143:5)-(145:6)204
+
+addBinaryTreeDictionary205
+3
+,Recovered#typeBindingLBinaryTreeDictionary;0207
+z
+scom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getBinaryTreeDictionary()LBinaryTreeDictionary;209
+
+(147:5)-(149:6)210
+
+getBinaryTreeDictionary211J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jè
+M
+65G
+656624 *
+1 (-28:5B$
+
+
+11
+25
+
+
+13
+67
+
+
+15
+68
+R
+143K
+14314493 *
+1L L((28:5B&
+
+
+11
+12
+
+13
+145
+
+15
+146
+R
+133K
+13313493 *
+1D D(28:5B&
+
+
+11
+12
+
+13
+135
+
+15
+106
+
+100
+10010119
+T
+208M
+20820993 *
+1ì! ì(828:5B&
+
+
+11
+12
+
+13
+210
+
+15
+211
+R
+113K
+11311493 *
+1. .(28:5B&
+
+
+11
+12
+
+13
+115
+
+15
+106
+R
+120K
+12012193 *
+18 8(28:5B&
+
+
+11
+12
+
+13
+122
+
+15
+123
+T
+194M
+19419593 *
+1á á(/28:5B&
+
+
+11
+12
+
+13
+196
+
+15
+197
+
+28
+282919
+M
+61G
+616224 *
+1 (-28:5B$
+
+
+11
+25
+
+
+13
+63
+
+
+15
+64
+R
+155K
+15515693 *
+1X X(.28:5B&
+
+
+11
+12
+
+13
+157
+
+15
+158
+
+107
+10710819
+R
+103K
+10310493 *
+1# #(28:5B&
+
+
+11
+12
+
+13
+105
+
+15
+106
+M
+35G
+353624 *
+1 (#28:5B$
+
+
+11
+25
+
+
+13
+37
+
+
+15
+38
+R
+167K
+16716893 *
+1d d($28:5B&
+
+
+11
+12
+
+13
+169
+
+15
+170
+M
+69G
+697024 *
+1 (628:5B$
+
+
+11
+25
+
+
+13
+71
+
+
+15
+72
+
+89
+899019
+G
+8B
+8910 *
+1 (/:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+R
+147K
+14714893 *
+1P P(%28:5B&
+
+
+11
+12
+
+13
+149
+
+15
+150
+T
+202M
+20220393 *
+1è è((28:5B&
+
+
+11
+12
+
+13
+204
+
+15
+205
+M
+43G
+434424 *
+1 (,28:5B$
+
+
+11
+25
+
+
+13
+45
+
+
+15
+46
+
+206
+20620719
+R
+138K
+13813993 *
+1H H(&28:5B&
+
+
+11
+12
+
+13
+140
+
+15
+141
+T
+190M
+19019193 *
+1É É(/28:5B&
+
+
+11
+12
+
+13
+192
+
+15
+193
+R
+179K
+17918093 *
+1w w(28:5B&
+
+
+11
+12
+
+13
+181
+
+15
+106
+
+83
+838419
+R
+175K
+17517693 *
+1p p(C28:5B&
+
+
+11
+12
+
+13
+177
+
+15
+178
+R
+182K
+18218393 *
+1{ {(,28:5B&
+
+
+11
+12
+
+13
+184
+
+15
+185
+R
+163K
+16316493 *
+1` `(428:5B&
+
+
+11
+12
+
+13
+165
+
+15
+166
+R
+159K
+15916093 *
+1\ \(+28:5B&
+
+
+11
+12
+
+13
+161
+
+15
+162
+M
+85G
+858624 *
+1 ("28:5B$
+
+
+11
+25
+
+
+13
+87
+
+
+15
+88
+R
+116K
+11611793 *
+14 4()28:5B&
+
+
+11
+12
+
+13
+118
+
+15
+119
+
+131
+13113219
+
+136
+13613719
+M
+57G
+575824 *
+1 (028:5B$
+
+
+11
+25
+
+
+13
+59
+
+
+15
+60
+M
+79G
+798024 *
+1 (*28:5B$
+
+
+11
+25
+
+
+13
+81
+
+
+15
+82
+M
+31G
+313224 *
+1 (&28:5B$
+
+
+11
+25
+
+
+13
+33
+
+
+15
+34
+M
+51G
+515224 *
+1  (228:5B$
+
+
+11
+25
+
+
+13
+53
+
+
+15
+54
+M
+91G
+919293 *
+1 ($28:5B$
+
+
+11
+12
+
+
+13
+94
+
+
+15
+16
+
+55
+555619
+R
+124K
+12412593 *
+1< <(!28:5B&
+
+
+11
+12
+
+13
+126
+
+15
+127
+
+98
+989919
+
+17
+171819
+M
+22G
+222324 *
+1 ($28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+M
+73G
+737424 *
+1" (628:5B$
+
+
+11
+25
+
+
+13
+75
+
+
+15
+76
+R
+151K
+15115293 *
+1T T(028:5B&
+
+
+11
+12
+
+13
+153
+
+15
+154
+M
+39G
+394024 *
+1 (.28:5B$
+
+
+11
+25
+
+
+13
+41
+
+
+15
+42
+R
+128K
+12812993 *
+1@ @(28:5B&
+
+
+11
+12
+
+13
+130
+
+15
+106
+
+77
+777819
+R
+186K
+18618793 *
+1 (228:5B&
+
+
+11
+12
+
+13
+188
+
+15
+189
+R
+110K
+11011193 *
+1' '(28:5B&
+
+
+11
+12
+
+13
+112
+
+15
+106
+T
+198M
+19819993 *
+1ã ã(828:5B&
+
+
+11
+12
+
+13
+200
+
+15
+201
+M
+47G
+474824 *
+1 ()28:5B$
+
+
+11
+25
+
+
+13
+49
+
+
+15
+50
+
+95
+959619
+R
+171K
+17117293 *
+1h h(&28:5B&
+
+
+11
+12
+
+13
+173
+
+15
+174rã/
+
+81720*
+18 (K
+
+81721*
+18 (K
+
+222830*
+1 (
+
+222821*
+1 (
+
+222821*
+1 ($
+
+312830*
+1 (
+
+312821*
+1 (
+
+312821*
+1 (&
+
+352830*
+1 (
+
+352821*
+1 (
+
+352821*
+1 (#
+
+392830*
+1 (
+
+392821*
+1 (
+
+392821*
+1 (.
+
+432830*
+1 (
+
+432821*
+1 (
+
+432821*
+1 (,
+
+472830*
+1 (
+
+472821*
+1 (
+
+472821*
+1 ()
+
+515530*
+1 (
+
+515521*
+1 (
+
+515521*
+1  (2
+
+737730*
+1 (!
+
+737721*
+1 (!
+
+737721*
+1" (6
+
+798330*
+1 (
+
+798321*
+1 (
+
+798321*
+1 (*
+
+858930*
+1 (
+
+858921*
+1 (
+
+858921*
+1 ("
+
+919597*
+1% (2
+
+919897*
+1> (T
+
+9110097*
+1[ (b
+
+918102*
+1 ($
+
+919530*
+13 (<
+
+919521*
+1% (2
+
+919830*
+1U (Y
+
+919821*
+1> (T
+
+9110030*
+1c (h
+
+9110021*
+1[ (b
+
+10310797*
+1# #(&
+
+10310730*
+1#' #(+
+
+10310721*
+1# #(&
+
+103821*
+1$	 $(
+
+1038109*
+1$	 $(
+
+1032821*
+1$ $(
+
+10335109*
+1$ $(
+
+11010797*
+1' '(&
+
+11010797*
+1'. '(?
+
+11010730*
+1'' '(,
+
+11010721*
+1' '(&
+
+11010730*
+1'@ '(D
+
+11010721*
+1'. '(?
+
+1108109*
+1(	 ((
+
+110113102*
+1( ((
+
+1108109*
+1(	 ((
+
+110821*
+1(	 ((
+
+1108109*
+1(	 ((
+
+11310797*
+1. .(&
+
+11310797*
+1.. .(?
+
+11310797*
+1.I .(Z
+
+11310730*
+1.' .(,
+
+11310721*
+1. .(&
+
+11310730*
+1.@ .(G
+
+11310721*
+1.. .(?
+
+11310730*
+1.[ .(_
+
+11310721*
+1.I .(Z
+
+113821*
+1/	 /(
+
+1138109*
+1/	 /(
+
+1132821*
+1/ /(
+
+11322109*
+1/ /(
+
+113821*
+10	 0(
+
+1138109*
+10	 0(
+
+1132821*
+10 0(
+
+11331109*
+10 0(
+
+113821*
+11	 1(
+
+1138109*
+11	 1(
+
+1132821*
+11 1(
+
+11335109*
+11 1(
+
+11610797*
+14* 4(;
+
+11610730*
+14< 4(Q
+
+11610721*
+14* 4(;
+
+1162821*
+15	 5(
+
+11639109*
+15	 5(
+
+12010797*
+18 8(0
+
+12010730*
+181 8(5
+
+12010721*
+18 8(0
+
+1202821*
+19	 9(
+
+12047109*
+19	 9(
+
+12410797*
+1<" <(3
+
+12410730*
+1<4 <(8
+
+12410721*
+1<" <(3
+
+1242821*
+1=	 =(
+
+12443109*
+1=	 =(
+
+12813197*
+1@ @('
+
+12813130*
+1@( @(:
+
+12813121*
+1@ @('
+
+128821*
+1A	 A(
+
+1288109*
+1A	 A(
+
+1285521*
+1A A( 
+
+12851109*
+1A A( 
+
+13313697*
+1D D(
+
+13313630*
+1D  D('
+
+13313621*
+1D D(
+
+133821*
+1E	 E(
+
+1338109*
+1E	 E(
+
+1338921*
+1E E(
+
+13385109*
+1E E(
+
+13828142*
+1H H(
+
+1382821*
+1H H(
+
+138821*
+1I I(
+
+1388109*
+1I I(
+
+1382821*
+1I I(
+
+13822109*
+1I I(
+
+14328142*
+1L L(
+
+1432821*
+1L L(
+
+143821*
+1M M(
+
+1438109*
+1M M(
+
+1432821*
+1M M(
+
+14331109*
+1M M(
+
+14728142*
+1P P(
+
+1472821*
+1P P(
+
+147821*
+1Q Q(
+
+1478109*
+1Q Q(
+
+1472821*
+1Q Q(
+
+14735109*
+1Q Q(
+
+15128142*
+1T T(
+
+1512821*
+1T T(
+
+151821*
+1U U(
+
+1518109*
+1U U(
+
+1512821*
+1U U($
+
+15139109*
+1U U($
+
+15528142*
+1X X(
+
+1552821*
+1X X(
+
+155821*
+1Y Y(
+
+1558109*
+1Y Y(
+
+1552821*
+1Y Y("
+
+15543109*
+1Y Y("
+
+15928142*
+1\ \(
+
+1592821*
+1\ \(
+
+159821*
+1] ](
+
+1598109*
+1] ](
+
+1592821*
+1] ](
+
+15947109*
+1] ](
+
+16355142*
+1` `(
+
+1635521*
+1` `(
+
+163821*
+1a a(
+
+1638109*
+1a a(
+
+1635521*
+1a a('
+
+16351109*
+1a a('
+
+16789142*
+1d d(
+
+1678921*
+1d d(
+
+167821*
+1e e(
+
+1678109*
+1e e(
+
+1678921*
+1e e(
+
+16785109*
+1e e(
+
+17113197*
+1h' h(9
+
+17113130*
+1h: h(A
+
+17113121*
+1h' h(9
+
+171821*
+1i	 i(
+
+1718109*
+1i	 i(
+
+1715521*
+1i i( 
+
+17151109*
+1i i( 
+
+175821*
+1q	 q(
+
+1758109*
+1q	 q(
+
+17557109*
+1q q(*
+
+175821*
+1r	 r(
+
+1758109*
+1r	 r(
+
+17561109*
+1r r('
+
+175821*
+1s	 s(
+
+1758109*
+1s	 s(
+
+17565109*
+1s s('
+
+175821*
+1t	 t(
+
+1758109*
+1t	 t(
+
+17569109*
+1t t(0
+
+1798397*
+1w w(#
+
+1798330*
+1w$ w(*
+
+1798321*
+1w w(#
+
+179821*
+1x	 x(
+
+1798109*
+1x	 x(
+
+1798321*
+1x x(
+
+17979109*
+1x x(
+
+18283142*
+1{ {(
+
+1828321*
+1{ {(
+
+1828321*
+1| |(
+
+18279109*
+1| |(
+
+186821*
+1Ä Ä(
+
+1868109*
+1Ä Ä(
+
+18657109*
+1Ä Ä(1
+
+190821*
+1Ñ Ñ(
+
+1908109*
+1Ñ Ñ(
+
+19061109*
+1Ñ Ñ(.
+
+194821*
+1à à(
+
+1948109*
+1à à(
+
+19465109*
+1à à(.
+
+198821*
+1å å(
+
+1988109*
+1å å(
+
+19869109*
+1å å(7
+
+20220697*
+1è) è(=
+
+20220630*
+1è> è(H
+
+20220621*
+1è) è(=
+
+202821*
+1ê	 ê(
+
+2028109*
+1ê	 ê(
+
+2027721*
+1ê ê("
+
+20273109*
+1ê ê("
+
+20877142*
+1ì ì( 
+
+2087721*
+1ì ì( 
+
+208821*
+1î î(
+
+2088109*
+1î î(
+
+2087721*
+1î î()
+
+20873109*
+1î î()

@@ -1,0 +1,27 @@
+
+Icom.microsoft.gctoolkit.parser.JHiccupTrace#getGroup(I)Ljava/lang/String;O
+Eparser/src/main/java/com/microsoft/gctoolkit/parser/JHiccupTrace.java5 5("1*è
+16 6(ä
+á
+6 6(
+%0java.util.regex.Matcher"__id*V
+
+__unknown_file (:*8-
++com.microsoft.gctoolkit.parser.JHiccupTrace"
+traceÃ…
+6 6(!
+%1java.lang.String"2java.util.regex.Matcher#group(I)Ljava/lang/String;*;
+
+__unknown_file (
+
+%0java.util.regex.Matcher**
+
+__unknown_file (
+
+indexint2group(I)"$
+6 6("
+
+%1java.lang.String:
+5 5($
+indexintB/-
++com.microsoft.gctoolkit.parser.JHiccupTraceH

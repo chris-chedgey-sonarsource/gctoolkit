@@ -1,0 +1,57 @@
+
+ccom.microsoft.gctoolkit.time.DateTimeStamp#compareTo(Lcom/microsoft/gctoolkit/time/DateTimeStamp;)IM
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.javaÓ Ó("startingBlock*Ô
+startingBlock
+Ó Ó(5°
+­
+
+Ò Ò(
+%2"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*Y
+
+__unknown_file (=
+;
+dateTimeStamp*com.microsoft.gctoolkit.time.DateTimeStamp}
+{
+
+Ó' Ó(4;
+dateTimeStamp*com.microsoft.gctoolkit.time.DateTimeStamp"__annotation*"
+
+__unknown_file (
+
+%2*
+1*ò
+1
+Ô Ô(T
+R
+
+Ô Ô(
+%0java.util.Comparator"__id*"
+
+__unknown_file (
+""ïì
+
+Ô Ô(6	
+%1int"Cjava.util.Comparator#compare(Ljava/lang/Object;Ljava/lang/Object;)I*8
+
+__unknown_file (
+
+%0java.util.Comparator*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp*Y
+
+__unknown_file (=
+;
+dateTimeStamp*com.microsoft.gctoolkit.time.DateTimeStamp2-compare(Ljava/lang/Object;Ljava/lang/Object;)"
+
+Ô Ô(7
+	
+%1int:I
+
+Ó Ó(4;
+dateTimeStamp*com.microsoft.gctoolkit.time.DateTimeStampB.,
+*com.microsoft.gctoolkit.time.DateTimeStampHX

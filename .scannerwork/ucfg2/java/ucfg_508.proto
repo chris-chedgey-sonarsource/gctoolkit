@@ -1,0 +1,40 @@
+
+Lcom.microsoft.gctoolkit.vertx.DataSourceVerticle#equals(Ljava/lang/Object;)ZS
+Ivertx/src/main/java/com/microsoft/gctoolkit/vertx/DataSourceVerticle.javaJ J("startingBlock*Š
+startingBlockJ J('Œ
+‰
+I I(
+%1"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*7
+
+__unknown_file (
+
+otherjava.lang.ObjectY
+W
+J! J(&
+otherjava.lang.Object"__annotation*"
+
+__unknown_file (
+
+%1*
+1*Ó
+1M M(¦
+£
+M M(
+%0boolean"	__compare*
+M M(
+==*@
+M M(42
+0com.microsoft.gctoolkit.vertx.DataSourceVerticle*'
+M M(
+
+otherjava.lang.Object"
+M M(
+
+%0boolean:%
+J J(&
+otherjava.lang.ObjectB42
+0com.microsoft.gctoolkit.vertx.DataSourceVerticleHX

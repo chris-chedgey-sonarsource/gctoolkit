@@ -1,0 +1,21 @@
+
+Ncom.microsoft.gctoolkit.integration.io.TestLogFile#getPath()Ljava/lang/String;R
+HIT/src/test/java/com/microsoft/gctoolkit/integration/io/TestLogFile.java) )("1*Í
+1* *(ˆ
+…
+* *(
+%0java.io.File"__id*_
+
+__unknown_file (C*A4
+2com.microsoft.gctoolkit.integration.io.TestLogFile"	
+logFileŒ‰
+* *( 
+%1java.lang.String"(java.io.File#getPath()Ljava/lang/String;*0
+
+__unknown_file (
+
+%0java.io.File2	getPath()"$
+* *(!
+
+%1java.lang.StringB64
+2com.microsoft.gctoolkit.integration.io.TestLogFileH

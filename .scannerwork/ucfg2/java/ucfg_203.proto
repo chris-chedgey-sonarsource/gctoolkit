@@ -1,0 +1,145 @@
+
+qcom.microsoft.gctoolkit.parser.PreUnifiedG1GCParser#setGarbageCollectionTypeForwardReference(Ljava/lang/String;)ZY
+Mparser/src/main/java/com/microsoft/gctoolkit/parser/PreUnifiedG1GCParser.java§ §(<"8*·
+2
+¯7 ¯(;ž
+›
+
+¯ ¯(;c5
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser"*
+(concurrentCollectionTypeForwardReference"__id*"
+
+__unknown_file (
+""*
+1*ã
+3
+­7 ­(Mt
+r
+
+­7 ­(Y:
+%54com.microsoft.gctoolkit.event.GarbageCollectionTypes"__id*"
+
+__unknown_file (
+""Ô
+Ñ
+
+­ ­(Yc5
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser"*
+(concurrentCollectionTypeForwardReference"__id*X
+
+__unknown_file (<
+:
+%54com.microsoft.gctoolkit.event.GarbageCollectionTypes*
+1*í
+4
+¬ ¬(ËÈ
+
+¬ ¬(+
+%4boolean",java.lang.String#equals(Ljava/lang/Object;)Z*'
+
+__unknown_file (	
+cleanup*8
+
+__unknown_file (
+
+gcTypejava.lang.String2equals(Ljava/lang/Object;)*
+2
+3*ã
+5
+«7 «(Mt
+r
+
+«7 «(`:
+%34com.microsoft.gctoolkit.event.GarbageCollectionTypes"__id*"
+
+__unknown_file (
+""Ô
+Ñ
+
+« «(`c5
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser"*
+(concurrentCollectionTypeForwardReference"__id*X
+
+__unknown_file (<
+:
+%34com.microsoft.gctoolkit.event.GarbageCollectionTypes*
+1*ê
+6
+ª ª(ÈÅ
+
+ª ª((
+%2boolean",java.lang.String#equals(Ljava/lang/Object;)Z*$
+
+__unknown_file (
+mark*8
+
+__unknown_file (
+
+gcTypejava.lang.String2equals(Ljava/lang/Object;)*
+4
+5*ã
+7
+©7 ©(Mt
+r
+
+©7 ©(f:
+%14com.microsoft.gctoolkit.event.GarbageCollectionTypes"__id*"
+
+__unknown_file (
+""Ô
+Ñ
+
+© ©(fc5
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser"*
+(concurrentCollectionTypeForwardReference"__id*X
+
+__unknown_file (<
+:
+%14com.microsoft.gctoolkit.event.GarbageCollectionTypes*
+1*ö
+8
+¨ ¨(ÔÑ
+
+¨ ¨(-
+%0boolean",java.lang.String#equals(Ljava/lang/Object;)Z*0
+
+__unknown_file (
+root-region-scan*8
+
+__unknown_file (
+
+gcTypejava.lang.String2equals(Ljava/lang/Object;)*
+6
+7*ª
+1
+° °(7Õ
+Ò
+
+° °(7:
+%64com.microsoft.gctoolkit.event.GarbageCollectionTypes"__id*
+
+__unknown_file (e*c5
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser"*
+(concurrentCollectionTypeForwardReference¡
+ž
+
+° °(?
+%7boolean"	__compare*
+
+°8 °(:
+!=*J
+
+° °(7<
+:
+%64com.microsoft.gctoolkit.event.GarbageCollectionTypes*
+
+°; °(?
+"""
+
+° °(@
+
+%7boolean:(
+
+§= §(J
+gcTypejava.lang.StringB75
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParserX

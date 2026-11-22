@@ -1,0 +1,22 @@
+
+Lcom.microsoft.gctoolkit.parser.collection.MRUQueue#entrySet()Ljava/util/Set;V
+Lparser/src/main/java/com/microsoft/gctoolkit/parser/collection/MRUQueue.javaW W($"1*’
+1X X(ç
+ä
+X X(
+%0java.util.HashMap"__id*_
+
+__unknown_file (C*A4
+2com.microsoft.gctoolkit.parser.collection.MRUQueue"	
+entriesíè
+X X(!
+%1java.util.Set"+java.util.HashMap#entrySet()Ljava/util/Set;*5
+
+__unknown_file (
+
+%0java.util.HashMap2
+entrySet()"!
+X X("
+
+%1java.util.SetB64
+2com.microsoft.gctoolkit.parser.collection.MRUQueueH

@@ -1,0 +1,59 @@
+
+pcom.microsoft.gctoolkit.event.LabelledGCEventType#fromLabel(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;R
+Hapi/src/main/java/com/microsoft/gctoolkit/event/LabelledGCEventType.java7 (@"1*¹	
+1 (š—
+ (4	
+%0E[]"5java.lang.Class#getEnumConstants()[Ljava/lang/Object;*5
+
+__unknown_file (
+
+typejava.lang.Class2getEnumConstants()Î
+Ë
+ (5
+%1java.util.stream.Stream"Ejava.util.Arrays#stream([Ljava/lang/Object;)Ljava/util/stream/Stream;*0
+
+__unknown_file ("
+java.util.Arrays*'
+
+__unknown_file (
+	
+%0E[]w
+u
+ (A"
+%2java.util.function.Predicate"__declareFunction*2
+
+__unknown_file (
+__sonar_lambda_73$¬©
+ (B
+%5java.util.stream.Stream"Wjava.util.stream.Stream#filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;*;
+
+__unknown_file (
+
+%1java.util.stream.Stream*@
+
+__unknown_file ($
+"
+%2java.util.function.Predicate2&filter(Ljava/util/function/Predicate;)ª§
+ (
+%6java.util.Optional"7java.util.stream.Stream#findFirst()Ljava/util/Optional;*;
+
+__unknown_file (
+
+%5java.util.stream.Stream2findFirst()ÏÌ
+ (
+%7E"?java.util.Optional#orElse(Ljava/lang/Object;)Ljava/lang/Object;*6
+
+__unknown_file (
+
+%6java.util.Optional*"
+
+__unknown_file (
+""2orElse(Ljava/lang/Object;)"
+ (	
+
+%7E:#
+A (O
+typejava.lang.Class:%
+A (M
+labeljava.lang.StringB5"3
+1com.microsoft.gctoolkit.event.LabelledGCEventTypeH

@@ -1,0 +1,68 @@
+
+:com.microsoft.gctoolkit.time.DateTimeStamp#hasDateStamp()ZM
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.javaƒ ƒ("3*∫
+2
+≈+ ≈(/W
+U
+
+≈+ ≈(/
+%2java.time.ZonedDateTime"__id*"
+
+__unknown_file (
+""‹Ÿ
+
+≈7 ≈(D
+%3java.time.ZonedDateTime"Qcom.microsoft.gctoolkit.time.DateTimeStamp#getDateTime()Ljava/time/ZonedDateTime;*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2getDateTime()ÈÊ
+
+≈+ ≈(E
+%4boolean"3java.time.ZonedDateTime#equals(Ljava/lang/Object;)Z*;
+
+__unknown_file (
+
+%2java.time.ZonedDateTime*;
+
+__unknown_file (
+
+%3java.time.ZonedDateTime2equals(Ljava/lang/Object;)*
+1*Ö
+3
+≈ ≈(‹Ÿ
+
+≈ ≈(
+%0java.time.ZonedDateTime"Qcom.microsoft.gctoolkit.time.DateTimeStamp#getDateTime()Ljava/time/ZonedDateTime;*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2getDateTime()Ñ
+Å
+
+≈ ≈('
+%1boolean"	__compare*
+
+≈  ≈("
+==*-
+
+≈ ≈(
+
+%0java.time.ZonedDateTime*
+
+≈# ≈('
+""*
+1
+2*x
+1
+≈ ≈(FH
+F
+
+≈ ≈(F
+%5boolean"__not*"
+
+__unknown_file (
+"""
+
+≈ ≈(G
+
+%5booleanB.,
+*com.microsoft.gctoolkit.time.DateTimeStampHX

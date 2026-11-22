@@ -1,0 +1,113 @@
+
+\com.microsoft.gctoolkit.parser.collection.MRUQueue#get(Ljava/lang/Object;)Ljava/lang/Object;V
+Lparser/src/main/java/com/microsoft/gctoolkit/parser/collection/MRUQueue.java ("startingBlock*ª
+2 (ç
+ä
+ (
+%3java.util.LinkedList"__id*\
+
+__unknown_file (@*>4
+2com.microsoft.gctoolkit.parser.collection.MRUQueue"
+keys„‡
+ (#
+%4boolean"4java.util.LinkedList#offerFirst(Ljava/lang/Object;)Z*8
+
+__unknown_file (
+
+%3java.util.LinkedList*5
+
+__unknown_file (
+
+keyjava.lang.Object2offerFirst(Ljava/lang/Object;)ç
+ä
+ (
+%5java.util.HashMap"__id*_
+
+__unknown_file (C*A4
+2com.microsoft.gctoolkit.parser.collection.MRUQueue"	
+entriesé
+ã
+ (#
+%6V"__mapGet*5
+
+__unknown_file (
+
+%5java.util.HashMap*5
+
+__unknown_file (
+
+keyjava.lang.Object"
+ ($	
+
+%6V*Ç
+3 (ç
+ä
+ (
+%0java.util.LinkedList"__id*\
+
+__unknown_file (@*>4
+2com.microsoft.gctoolkit.parser.collection.MRUQueue"
+keys€ÿ
+ (
+%1boolean"0java.util.LinkedList#remove(Ljava/lang/Object;)Z*8
+
+__unknown_file (
+
+%0java.util.LinkedList*5
+
+__unknown_file (
+
+keyjava.lang.Object2remove(Ljava/lang/Object;)u
+s
+ (
+%2boolean"	__compare*
+ (
+!=*%
+ (
+
+keyjava.lang.Object*
+ (
+""*
+1
+2*ø
+startingBlock (ä
+á
+ (
+%7"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*5
+
+__unknown_file (
+
+keyjava.lang.Objectí
+è
+ ("
+%8"
+__annotate*:
+
+__unknown_file (
+java.lang.SuppressWarnings*5
+
+__unknown_file (
+
+keyjava.lang.Object{
+y
+ (
+keyjava.lang.Object"__annotation*"
+
+__unknown_file (
+
+%7*"
+
+__unknown_file (
+
+%8*
+3*!
+1 ("
+ (
+"":#
+ (
+keyjava.lang.ObjectB64
+2com.microsoft.gctoolkit.parser.collection.MRUQueueH

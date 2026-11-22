@@ -1,0 +1,31 @@
+
+kcom.microsoft.gctoolkit.sample.aggregation.HeapOccupancyAfterCollectionSummary#toString()Ljava/lang/String;r
+hsample/src/main/java/com/microsoft/gctoolkit/sample/aggregation/HeapOccupancyAfterCollectionSummary.java# #("1*í
+1$ $(œ
+™
+$ $(*
+%0"__id*€
+
+__unknown_file (d*bP
+Ncom.microsoft.gctoolkit.sample.aggregation.HeapOccupancyAfterCollectionSummary"
+aggregationsL
+J
+$ $(1
+%1"__concat*
+$ $(
+
+Collected *
+$ $(1
+""]
+[
+$ $(Q
+%2"__concat*
+$ $(1
+
+%1*+
+$4 $(Q
+ different collection types"
+$ $(R
+
+%2BRP
+Ncom.microsoft.gctoolkit.sample.aggregation.HeapOccupancyAfterCollectionSummaryH

@@ -1,0 +1,284 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571216495*java2.Bƒ
+Y
+Tparser/src/test/java/com/microsoft/gctoolkit/parser/unittests/G1GCMetaspaceTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+-
+(com.microsoft.gctoolkit.parser.unittests7
+?
+:com.microsoft.gctoolkit.parser.unittests.G1GCMetaspaceTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(14:1)-(38:2)14
+
+simple-name15
+
+G1GCMetaspaceTest16
+9
+3com.microsoft.gctoolkit.parser.unittests.ParserTest18
+
+unknown19
+
+extends20
+
+
+uses21
+]
+Wcom.microsoft.gctoolkit.parser.unittests.G1GCMetaspaceTest#countMetaspaceRecordsTest()V23
+
+method24
+
+(16:5)-(29:6)25
+
+countMetaspaceRecordsTest26
+
+
+Test28
+
+annotated by29
+"
+Recovered#typeBindingLTest;031
+
+java.lang.String33
+
+is type34
+H
+Bcom.microsoft.gctoolkit.parser.unittests.G1GCMetaspaceTest.details36
+
+
+references37
+
+java.nio.file.Path39
+E
+?com.microsoft.gctoolkit.parser.unittests.ParserTest$TestResults41
+
+returns42
+«
+¤com.microsoft.gctoolkit.parser.unittests.ParserTest#testRegionalSingleLogFile(Ljava/nio/file/Path;)Lcom/microsoft/gctoolkit/parser/unittests/ParserTest$TestResults;44
+
+calls45
+W
+Qcom.microsoft.gctoolkit.parser.unittests.G1GCMetaspaceTest.permGenMetaspaceCounts47
+`
+Zcom.microsoft.gctoolkit.parser.unittests.ParserTest$TestResults#getMetaSpaceRecordCount()I49
+
+java.io.IOException51
+
+java.lang.Throwable53
+8
+2java.lang.Throwable#getMessage()Ljava/lang/String;55
+
+field56
+
+private57
+
+(31:5)-(33:7)58
+
+details59
+
+(35:5)-(37:7)60
+
+permGenMetaspaceCounts61J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j’
+
+52
+525319
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+17
+171819
+M
+35G
+353656 *
+1 (28:5B$
+
+
+11
+57
+
+
+13
+58
+
+
+15
+59
+
+48
+484924
+M
+22G
+222324 *
+1 (*28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+26
+
+50
+505119
+
+54
+545524
+M
+46G
+464756 *
+1# #()28:5B$
+
+
+11
+57
+
+
+13
+60
+
+
+15
+61
+
+27
+272819
+
+43
+434424
+
+30
+303119
+
+32
+323319
+
+40
+404119
+
+38
+383919r×
+
+81720*
+1( (2
+
+81721*
+1( (2
+
+222729*
+1 (
+
+
+223021*
+1 (
+
+
+223234*
+1 (
+
+223221*
+1 (
+
+223221*
+1 (#
+
+223537*
+1 (#
+
+223834*
+1 (
+
+223821*
+1 (
+
+224034*
+1 ((
+
+224021*
+1 (
+
+224037*
+1 (
+
+224042*
+1+ (D
+
+221737*
+1+ (D
+
+224345*
+1+ (D
+
+224637*
+1 (4
+
+224037*
+1; (^
+
+224845*
+1G (^
+
+225034*
+1" (%
+
+225021*
+1 (!
+
+223242*
+1 ($
+
+225237*
+1 ($
+
+225445*
+1 ($
+
+353234*
+1 (
+
+353221*
+1 (
+
+353221*
+1 (

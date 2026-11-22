@@ -1,0 +1,143 @@
+
+—com.microsoft.gctoolkit.event.MemoryPoolSummary#add(Lcom/microsoft/gctoolkit/event/MemoryPoolSummary;)Lcom/microsoft/gctoolkit/event/MemoryPoolSummary;P
+Fapi/src/main/java/com/microsoft/gctoolkit/event/MemoryPoolSummary.java, ,( "1*æ
+1. .(,ÛØ
+. .(.
+
+%0long"Ocom.microsoft.gctoolkit.event.MemoryPoolSummary#getOccupancyBeforeCollection()J*O
+
+__unknown_file (31
+/com.microsoft.gctoolkit.event.MemoryPoolSummary2getOccupancyBeforeCollection()îë
+.1 .(a
+
+%1long"Ocom.microsoft.gctoolkit.event.MemoryPoolSummary#getOccupancyBeforeCollection()J*b
+
+__unknown_file (F
+D
+memoryPoolSummary/com.microsoft.gctoolkit.event.MemoryPoolSummary2getOccupancyBeforeCollection()l
+j
+. .(a
+
+%2long"__calculate*
+./ .(0
++*
+. .(.
+
+
+%0long*
+.1 .(a
+
+
+%1longÑÎ
+/ /()
+
+%3long"Jcom.microsoft.gctoolkit.event.MemoryPoolSummary#getSizeBeforeCollection()J*O
+
+__unknown_file (31
+/com.microsoft.gctoolkit.event.MemoryPoolSummary2getSizeBeforeCollection()äá
+/, /(W
+
+%4long"Jcom.microsoft.gctoolkit.event.MemoryPoolSummary#getSizeBeforeCollection()J*b
+
+__unknown_file (F
+D
+memoryPoolSummary/com.microsoft.gctoolkit.event.MemoryPoolSummary2getSizeBeforeCollection()l
+j
+/ /(W
+
+%5long"__calculate*
+/* /(+
++*
+/ /()
+
+
+%3long*
+/, /(W
+
+
+%4longÙÖ
+0 0(-
+
+%6long"Ncom.microsoft.gctoolkit.event.MemoryPoolSummary#getOccupancyAfterCollection()J*O
+
+__unknown_file (31
+/com.microsoft.gctoolkit.event.MemoryPoolSummary2getOccupancyAfterCollection()ìé
+00 0(_
+
+%7long"Ncom.microsoft.gctoolkit.event.MemoryPoolSummary#getOccupancyAfterCollection()J*b
+
+__unknown_file (F
+D
+memoryPoolSummary/com.microsoft.gctoolkit.event.MemoryPoolSummary2getOccupancyAfterCollection()l
+j
+0 0(_
+
+%8long"__calculate*
+0. 0(/
++*
+0 0(-
+
+
+%6long*
+00 0(_
+
+
+%7longÏÌ
+1 1((
+
+%9long"Icom.microsoft.gctoolkit.event.MemoryPoolSummary#getSizeAfterCollection()J*O
+
+__unknown_file (31
+/com.microsoft.gctoolkit.event.MemoryPoolSummary2getSizeAfterCollection()ãà
+1+ 1(U
+%10long"Icom.microsoft.gctoolkit.event.MemoryPoolSummary#getSizeAfterCollection()J*b
+
+__unknown_file (F
+D
+memoryPoolSummary/com.microsoft.gctoolkit.event.MemoryPoolSummary2getSizeAfterCollection()n
+l
+1 1(U
+%11long"__calculate*
+1) 1(*
++*
+1 1((
+
+
+%9long*
+1+ 1(U
+
+%10longus
+- -($6
+%12/com.microsoft.gctoolkit.event.MemoryPoolSummary"/com.microsoft.gctoolkit.event.MemoryPoolSummaryÒ
+Ï
+- 1(V
+%13"=com.microsoft.gctoolkit.event.MemoryPoolSummary#<init>(JJJJ)V*T
+
+__unknown_file (8
+6
+%12/com.microsoft.gctoolkit.event.MemoryPoolSummary*(
+
+__unknown_file (
+
+
+%2long*(
+
+__unknown_file (
+
+
+%5long*(
+
+__unknown_file (
+
+
+%8long*)
+
+__unknown_file (
+
+%11long"D
+- 1(W8
+6
+%12/com.microsoft.gctoolkit.event.MemoryPoolSummary:P
+,! ,(DD
+memoryPoolSummary/com.microsoft.gctoolkit.event.MemoryPoolSummaryB31
+/com.microsoft.gctoolkit.event.MemoryPoolSummaryH

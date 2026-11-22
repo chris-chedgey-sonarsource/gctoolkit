@@ -1,0 +1,15 @@
+
+>com.microsoft.gctoolkit.event.jvm.Safepoint#getSpinDuration()IL
+Bapi/src/main/java/com/microsoft/gctoolkit/event/jvm/Safepoint.javaA A("1*¤
+1B B(|
+z
+B B(	
+%0int"__id*]
+
+__unknown_file (A*?-
++com.microsoft.gctoolkit.event.jvm.Safepoint"
+spinDuration"
+B B(
+	
+%0intB/-
++com.microsoft.gctoolkit.event.jvm.SafepointHX

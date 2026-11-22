@@ -1,0 +1,13 @@
+
+Bcom.microsoft.gctoolkit.jvm.PreUnifiedJavaVirtualMachine#<init>()VY
+Oapi/src/main/java/com/microsoft/gctoolkit/jvm/PreUnifiedJavaVirtualMachine.java ()"startingBlock*Ê
+startingBlock (‘
+Ž
+ (
+%0"$AbstractJavaVirtualMachine#<init>()V*X
+
+__unknown_file (<:
+8com.microsoft.gctoolkit.jvm.PreUnifiedJavaVirtualMachine"
+ (
+implicit returnB<:
+8com.microsoft.gctoolkit.jvm.PreUnifiedJavaVirtualMachine

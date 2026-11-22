@@ -1,0 +1,581 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220077*java2.B’
+e
+`parser/src/test/java/com/microsoft/gctoolkit/parser/unittests/UnifiedGenerationalParserTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+-
+(com.microsoft.gctoolkit.parser.unittests7
+K
+Fcom.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(98:2)14
+
+simple-name15
+#
+UnifiedGenerationalParserTest16
+(
+"Recovered#typeBindingLParserTest;018
+
+unknown19
+
+extends20
+
+
+uses21
+b
+\com.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest#testForDetailsLogs()V23
+
+method24
+
+(15:5)-(27:6)25
+
+testForDetailsLogs26
+
+
+Test28
+
+annotated by29
+"
+Recovered#typeBindingLTest;031
+
+java.lang.String33
+
+is type34
+T
+Ncom.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest.details36
+
+
+references37
+
+java.nio.file.Path39
+)
+#Recovered#typeBindingLTestResults;041
+o
+icom.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest.detailsNumberOfDifferentCollectors43
+Z
+Tcom.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest.detailsCounts45
+
+java.io.IOException47
+
+returns48
+
+java.lang.Throwable50
+8
+2java.lang.Throwable#getMessage()Ljava/lang/String;52
+
+calls53
+
+field54
+
+private55
+
+(29:5)-(31:7)56
+
+details57
+
+(33:5)-(35:7)58
+(
+"detailsNumberOfDifferentCollectors59
+
+(37:5)-(40:7)60
+
+detailsCounts61
+l
+fcom.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest#testCMSLogsMissingTimeStamps()V63
+
+(42:5)-(54:6)64
+"
+testCMSLogsMissingTimeStamps65
+P
+Jcom.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest.cms67
+k
+ecom.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest.cmsNumberOfDifferentCollectors69
+V
+Pcom.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest.cmsCounts71
+
+(56:5)-(58:7)72
+	
+cms73
+
+(60:5)-(62:7)74
+$
+cmsNumberOfDifferentCollectors75
+
+(64:5)-(67:7)76
+
+	cmsCounts77
+^
+Xcom.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest#testSerialLogs()V79
+
+(70:5)-(82:6)80
+
+testSerialLogs81
+S
+Mcom.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest.serial83
+n
+hcom.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest.serialNumberOfDifferentCollectors85
+Y
+Scom.microsoft.gctoolkit.parser.unittests.UnifiedGenerationalParserTest.serialCounts87
+
+(84:5)-(87:7)88
+
+serial89
+
+(89:5)-(91:7)90
+'
+!serialNumberOfDifferentCollectors91
+
+(93:5)-(97:7)92
+
+serialCounts93J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j±	
+
+49
+495019
+M
+66G
+666754 *
+18# 8(&28:5B$
+
+
+11
+55
+
+
+13
+72
+
+
+15
+73
+M
+35G
+353654 *
+1# (*28:5B$
+
+
+11
+55
+
+
+13
+56
+
+
+15
+57
+M
+42G
+424354 *
+1!  !(B28:5B$
+
+
+11
+55
+
+
+13
+58
+
+
+15
+59
+
+46
+464719
+M
+82G
+828354 *
+1T# T()28:5B$
+
+
+11
+55
+
+
+13
+88
+
+
+15
+89
+G
+8B
+8910 *
+1 (+:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+44G
+444554 *
+1%" %(/28:5B$
+
+
+11
+55
+
+
+13
+60
+
+
+15
+61
+
+51
+515224
+M
+22G
+222324 *
+1 (#28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+26
+M
+86G
+868754 *
+1]" ](.28:5B$
+
+
+11
+55
+
+
+13
+92
+
+
+15
+93
+
+17
+171819
+M
+68G
+686954 *
+1<  <(>28:5B$
+
+
+11
+55
+
+
+13
+74
+
+
+15
+75
+M
+62G
+626324 *
+1+ +(-28:5B$
+
+
+11
+12
+
+
+13
+64
+
+
+15
+65
+M
+78G
+787924 *
+1G G(28:5B$
+
+
+11
+12
+
+
+13
+80
+
+
+15
+81
+
+27
+272819
+M
+70G
+707154 *
+1@" @(+28:5B$
+
+
+11
+55
+
+
+13
+76
+
+
+15
+77
+
+40
+404119
+M
+84G
+848554 *
+1Y  Y(A28:5B$
+
+
+11
+55
+
+
+13
+90
+
+
+15
+91
+
+30
+303119
+
+32
+323319
+
+38
+383919rˆ
+
+81720*
+14 (>
+
+81721*
+14 (>
+
+222729*
+1 (
+
+
+223021*
+1 (
+
+
+223234*
+1 (
+
+223221*
+1 (
+
+223221*
+1 (#
+
+223537*
+1 (#
+
+223834*
+1 (
+
+223821*
+1 (
+
+224034*
+1 ((
+
+224021*
+1 (
+
+224237*
+13 (U
+
+224437*
+1Z (g
+
+224634*
+1" (%
+
+224621*
+1 (!
+
+223248*
+1 ($
+
+224937*
+1 ($
+
+225153*
+1 ($
+
+353234*
+1 ("
+
+353221*
+1 ( 
+
+353221*
+1# (*
+
+622729*
+1* *(
+
+
+623021*
+1* *(
+
+
+623234*
+1- -(
+
+623221*
+1- -(
+
+623221*
+1- -(
+
+626637*
+1- -(
+
+623834*
+1/ /(
+
+623821*
+1/ /(
+
+624034*
+10 0((
+
+624021*
+10 0(
+
+626837*
+113 1(Q
+
+627037*
+11V 1(_
+
+624634*
+12" 2(%
+
+624621*
+12 2(!
+
+623248*
+13 3($
+
+624937*
+13 3($
+
+625153*
+13 3($
+
+663234*
+18 8("
+
+663221*
+18 8( 
+
+663221*
+18# 8(&
+
+782729*
+1F F(
+
+
+783021*
+1F F(
+
+
+783234*
+1I I(
+
+783221*
+1I I(
+
+783221*
+1I I("
+
+788237*
+1I I("
+
+783834*
+1K K(
+
+783821*
+1K K(
+
+784034*
+1L L((
+
+784021*
+1L L(
+
+788437*
+1M3 M(T
+
+788637*
+1MY M(e
+
+784634*
+1N" N(%
+
+784621*
+1N N(!
+
+783248*
+1O O($
+
+784937*
+1O O($
+
+785153*
+1O O($
+
+823234*
+1T T("
+
+823221*
+1T T( 
+
+823221*
+1T# T()

@@ -1,0 +1,15 @@
+
+>com.microsoft.gctoolkit.event.jvm.Safepoint#getSyncDuration()IL
+Bapi/src/main/java/com/microsoft/gctoolkit/event/jvm/Safepoint.javaI I("1*¤
+1J J(|
+z
+J J(	
+%0int"__id*]
+
+__unknown_file (A*?-
++com.microsoft.gctoolkit.event.jvm.Safepoint"
+syncDuration"
+J J(
+	
+%0intB/-
++com.microsoft.gctoolkit.event.jvm.SafepointHX

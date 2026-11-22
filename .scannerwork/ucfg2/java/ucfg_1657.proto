@@ -1,0 +1,46 @@
+
+Dcom.microsoft.gctoolkit.io.SingleLogFileMetadata#getNumberOfFiles()IQ
+Gapi/src/main/java/com/microsoft/gctoolkit/io/SingleLogFileMetadata.java ("4*W
+2( ()A
+?
+( ()
+%2"__id*'
+
+__unknown_file (
+	
+%4int*
+1*W
+3$ (%A
+?
+$ (%
+%2"__id*'
+
+__unknown_file (
+	
+%3int*
+1*ñ
+4 (w
+u
+ (
+%0"__id*]
+
+__unknown_file (A*?2
+0com.microsoft.gctoolkit.io.SingleLogFileMetadata"	
+logFileY
+W
+ ( 
+%1"	__compare*
+ (
+!=*
+ (
+
+%0*
+ ( 
+""*
+2
+3*!
+1 (*"
+ (*
+
+%2B42
+0com.microsoft.gctoolkit.io.SingleLogFileMetadataHX

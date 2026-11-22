@@ -1,0 +1,181 @@
+
+;__sonar_lambda_67$com.microsoft.gctoolkit.parser.GCLogTraceO
+Cparser/src/main/java/com/microsoft/gctoolkit/parser/GCLogTrace.java¥$ ­(	"5*ð
+3
+© ©(åâ
+
+© ©(&
+%29java.lang.StringBuilder":java.lang.StringBuilder#append(I)Ljava/lang/StringBuilder;*E
+
+__unknown_file ()
+'
+debugMessagejava.lang.StringBuilder*&
+
+__unknown_file (
+
+
+iint2	append(I)ú÷
+
+© ©(3
+%30java.lang.StringBuilder"Kjava.lang.StringBuilder#append(Ljava/lang/String;)Ljava/lang/StringBuilder;*<
+
+__unknown_file ( 
+
+%29java.lang.StringBuilder*"
+
+__unknown_file (
+: 2append(Ljava/lang/String;)áÞ
+
+© ©(G
+%31"Kjava.lang.StringBuilder#append(Ljava/lang/Object;)Ljava/lang/StringBuilder;*<
+
+__unknown_file ( 
+
+%30java.lang.StringBuilder*"
+
+__unknown_file (
+""2append(Ljava/lang/Object;)Ž
+‹
+
+©O ©(e
+%32java.lang.String"2java.lang.System#lineSeparator()Ljava/lang/String;*0
+
+__unknown_file ("
+java.lang.System*
+4*³
+4
+¨ ¨(­ª
+
+¨  ¨(,
+
+%26int"7com.microsoft.gctoolkit.parser.GCLogTrace#groupCount()I*I
+
+__unknown_file (-+
+)com.microsoft.gctoolkit.parser.GCLogTrace2groupCount()l
+j
+
+¨  ¨(0
+
+%27int"__calculate*
+
+¨- ¨(.
++*
+
+¨  ¨(,
+
+
+%26int*
+
+¨/ ¨(02t
+r
+
+¨ ¨(0
+%28boolean"	__compare*
+
+¨ ¨(
+<*
+
+¨ ¨(
+
+
+iint*
+
+¨  ¨(0
+
+
+%27int*
+1
+3*¹
+
+5
+¦) ¦(<GE
+
+¦- ¦(:
+%20java.lang.StringBuilder"java.lang.StringBuilderv
+t
+
+¦) ¦(<
+%21"!java.lang.StringBuilder#<init>()V*<
+
+__unknown_file ( 
+
+%20java.lang.StringBuilder{
+y
+
+¦ ¦(='
+debugMessagejava.lang.StringBuilder"__id*<
+
+__unknown_file ( 
+
+%20java.lang.StringBuilderš
+
+§ §(+
+%22java.lang.StringBuilder"Kjava.lang.StringBuilder#append(Ljava/lang/String;)Ljava/lang/StringBuilder;*E
+
+__unknown_file ()
+'
+debugMessagejava.lang.StringBuilder*<
+
+__unknown_file ( 
+
+
+threadNamejava.lang.String2append(Ljava/lang/String;)‹ˆ
+
+§ §(I
+%23java.lang.StringBuilder"Kjava.lang.StringBuilder#append(Ljava/lang/String;)Ljava/lang/StringBuilder;*<
+
+__unknown_file ( 
+
+%22java.lang.StringBuilder*3
+
+__unknown_file (
+, not implemented: 2append(Ljava/lang/String;)áÞ
+
+§ §(]
+%24"Kjava.lang.StringBuilder#append(Ljava/lang/Object;)Ljava/lang/StringBuilder;*<
+
+__unknown_file ( 
+
+%23java.lang.StringBuilder*"
+
+__unknown_file (
+""2append(Ljava/lang/Object;)Ž
+‹
+
+§e §({
+%25java.lang.String"2java.lang.System#lineSeparator()Ljava/lang/String;*0
+
+__unknown_file ("
+java.lang.System@
+>
+
+¨ ¨(
+iint"__id* 
+
+__unknown_file (2*
+4*™
+1
+« «(ª§
+
+« «(L
+%33java.lang.StringBuilder"Kjava.lang.StringBuilder#append(Ljava/lang/String;)Ljava/lang/StringBuilder;*E
+
+__unknown_file ()
+'
+debugMessagejava.lang.StringBuilder*I
+
+__unknown_file (-+
+)-----------------------------------------2append(Ljava/lang/String;)±®
+
+¬ ¬(*
+%34java.lang.String"4java.lang.StringBuilder#toString()Ljava/lang/String;*E
+
+__unknown_file ()
+'
+debugMessagejava.lang.StringBuilder2
+toString()"'
+
+¬ ¬(+
+
+%34java.lang.StringB-+
+)com.microsoft.gctoolkit.parser.GCLogTrace

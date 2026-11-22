@@ -1,0 +1,30 @@
+
+C__sonar_lambda_140$com.microsoft.gctoolkit.parser.diary.TestLogFileT
+Jparser/src/test/java/com/microsoft/gctoolkit/parser/diary/TestLogFile.java(% ((X"1*Ë
+1(@ ((Hw
+u
+(@ ((W
+%29java.lang.String"__concat**
+(@ ((H
+
+fileNamejava.lang.String*
+(K ((W
+
+ not foundKI
+(/ ((?!
+%30java.lang.RuntimeException"java.lang.RuntimeExceptionÄ
+Á
+(+ ((X
+%31"6java.lang.RuntimeException#<init>(Ljava/lang/String;)V*?
+
+__unknown_file (#
+!
+%30java.lang.RuntimeException*5
+
+__unknown_file (
+
+%29java.lang.String"/
+(+ ((X#
+!
+%30java.lang.RuntimeExceptionB42
+0com.microsoft.gctoolkit.parser.diary.TestLogFile

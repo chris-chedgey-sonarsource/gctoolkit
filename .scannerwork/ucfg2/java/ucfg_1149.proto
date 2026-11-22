@@ -1,0 +1,29 @@
+
+@com.microsoft.gctoolkit.parser.AbstractLogTrace#groupNotNull(I)ZS
+Iparser/src/main/java/com/microsoft/gctoolkit/parser/AbstractLogTrace.java! !("1*¡
+1" "(þû
+" "(
+%0java.lang.String"Mcom.microsoft.gctoolkit.parser.AbstractLogTrace#getGroup(I)Ljava/lang/String;*O
+
+__unknown_file (31
+/com.microsoft.gctoolkit.parser.AbstractLogTrace**
+
+__unknown_file (
+
+indexint2getGroup(I)t
+r
+" "(&
+%1boolean"	__compare*
+" "(!
+!=*$
+" "(
+
+%0java.lang.String*
+"" "(&
+"""
+" "('
+
+%1boolean:
+!  !()
+indexintB31
+/com.microsoft.gctoolkit.parser.AbstractLogTraceHX

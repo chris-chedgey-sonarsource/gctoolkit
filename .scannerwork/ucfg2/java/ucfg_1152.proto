@@ -1,0 +1,27 @@
+
+Mcom.microsoft.gctoolkit.parser.AbstractLogTrace#getGroup(I)Ljava/lang/String;S
+Iparser/src/main/java/com/microsoft/gctoolkit/parser/AbstractLogTrace.java- -("1*“
+1. .(Ž
+‹
+. .(
+%0java.util.regex.Matcher"__id*Z
+
+__unknown_file (>*<1
+/com.microsoft.gctoolkit.parser.AbstractLogTrace"
+traceÌÉ
+. .(!
+%1java.lang.String"2java.util.regex.Matcher#group(I)Ljava/lang/String;*;
+
+__unknown_file (
+
+%0java.util.regex.Matcher**
+
+__unknown_file (
+
+indexint2group(I)"$
+. .("
+
+%1java.lang.String:
+- -($
+indexintB31
+/com.microsoft.gctoolkit.parser.AbstractLogTraceH

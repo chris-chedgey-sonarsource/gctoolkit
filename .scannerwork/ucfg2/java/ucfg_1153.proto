@@ -1,0 +1,36 @@
+
+Bcom.microsoft.gctoolkit.parser.AbstractLogTrace#getDoubleGroup(I)DS
+Iparser/src/main/java/com/microsoft/gctoolkit/parser/AbstractLogTrace.java1 1( "1*©
+12 2(Ž
+‹
+2 2($
+%0java.util.regex.Matcher"__id*Z
+
+__unknown_file (>*<1
+/com.microsoft.gctoolkit.parser.AbstractLogTrace"
+traceÌÉ
+2 2(1
+%1java.lang.String"2java.util.regex.Matcher#group(I)Ljava/lang/String;*;
+
+__unknown_file (
+
+%0java.util.regex.Matcher**
+
+__unknown_file (
+
+indexint2group(I)š
+2 2(2
+%2double"Tcom.microsoft.gctoolkit.parser.AbstractLogTrace#convertToDouble(Ljava/lang/String;)D*O
+
+__unknown_file (31
+/com.microsoft.gctoolkit.parser.AbstractLogTrace*4
+
+__unknown_file (
+
+%1java.lang.String2#convertToDouble(Ljava/lang/String;)"
+2 2(3
+
+%2double:
+1! 1(*
+indexintB31
+/com.microsoft.gctoolkit.parser.AbstractLogTraceHX

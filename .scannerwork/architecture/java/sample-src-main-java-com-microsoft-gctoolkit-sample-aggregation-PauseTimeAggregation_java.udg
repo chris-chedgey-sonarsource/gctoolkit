@@ -1,0 +1,130 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217277*java2.Bì
+^
+Ysample/src/main/java/com/microsoft/gctoolkit/sample/aggregation/PauseTimeAggregation.java2
+	
+type3
+	
+MAIN4
+
+package6
+/
+*com.microsoft.gctoolkit.sample.aggregation7
+D
+?com.microsoft.gctoolkit.sample.aggregation.PauseTimeAggregation9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(10:1)-(17:2)14
+
+simple-name15
+
+PauseTimeAggregation16
+)
+#Recovered#typeBindingLAggregation;018
+
+unknown19
+
+extends20
+
+Collates22
+
+annotated by23
+&
+ Recovered#typeBindingLCollates;025
+
+
+uses26
+1
++Recovered#typeBindingLPauseTimeAggregator;028
+]
+Wcom.microsoft.gctoolkit.sample.aggregation.PauseTimeAggregation#recordPauseDuration(D)V30
+
+method31
+
+(16:5)-(16:63)32
+
+recordPauseDuration33J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jè
+
+21
+212219
+M
+29G
+293031 *
+1 (-28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+33
+
+27
+272819
+
+17
+171819
+
+24
+242519
+G
+8B
+8910 *
+1 (+:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16r‚
+
+81720*
+14 (?
+
+82123*
+1
+ 
+(%
+
+82426*
+1
+ 
+(
+
+
+82726*
+1
+ 
+(
+
+81726*
+14 (?

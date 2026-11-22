@@ -1,0 +1,262 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220190*java2.BÛ
+O
+Japi/src/main/java/com/microsoft/gctoolkit/event/jvm/ClassspaceSummary.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.jvm7
+8
+3com.microsoft.gctoolkit.event.jvm.ClassspaceSummary9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(29:2)14
+
+simple-name15
+
+ClassspaceSummary16
+5
+/com.microsoft.gctoolkit.event.MemoryPoolSummary18
+
+unknown19
+
+extends20
+
+
+uses21
+B
+<com.microsoft.gctoolkit.event.jvm.ClassspaceSummary.reserved23
+
+field24
+
+private25
+
+(9:5)-(9:33)26
+
+reserved27
+C
+=com.microsoft.gctoolkit.event.jvm.ClassspaceSummary.available29
+
+(10:5)-(10:34)30
+
+	available31
+G
+Acom.microsoft.gctoolkit.event.jvm.ClassspaceSummary#<init>(JJJJ)V33
+
+method34
+
+(12:5)-(14:6)35
+
+calls36
+
+
+references37
+H
+Bcom.microsoft.gctoolkit.event.jvm.ClassspaceSummary#<init>(JJJJJ)V39
+
+(16:5)-(20:6)40
+H
+Bcom.microsoft.gctoolkit.event.jvm.ClassspaceSummary#getReserved()J42
+
+(22:5)-(24:6)43
+
+getReserved44
+I
+Ccom.microsoft.gctoolkit.event.jvm.ClassspaceSummary#getAvailable()J46
+
+(26:5)-(28:6)47
+
+getAvailable48J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j∑
+M
+45G
+454634 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+47
+
+
+15
+48
+
+17
+171819
+M
+22G
+222324 *
+1	 	( 28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+M
+41G
+414234 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+43
+
+
+15
+44
+M
+28G
+282924 *
+1
+ 
+(!28:5B$
+
+
+11
+25
+
+
+13
+30
+
+
+15
+31
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+32G
+323334 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+35
+
+
+15
+16
+M
+38G
+383934 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+16r€
+
+81720*
+1( (9
+
+81721*
+1( (9
+
+32836*
+1 (
+
+32837*
+1	 (
+
+32836*
+1	 (
+
+32836*
+1	 (
+
+38836*
+1 (
+
+381737*
+1	 (
+
+381736*
+1	 (
+
+381736*
+1	 (
+
+38821*
+1	 (
+
+38837*
+1	 (
+
+382237*
+1 (
+
+38821*
+1	 (
+
+38837*
+1	 (
+
+382837*
+1 (
+
+412237*
+1 (
+
+452837*
+1 (

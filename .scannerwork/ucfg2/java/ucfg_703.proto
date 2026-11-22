@@ -1,0 +1,140 @@
+
+com.microsoft.gctoolkit.parser.GenerationalZGCParserTest#checkLiveSummary(Lcom/microsoft/gctoolkit/event/zgc/ZGCLiveSummary;JJJ)Z^
+Rparser/src/test/java/com/microsoft/gctoolkit/parser/GenerationalZGCParserTest.java¦ ¦($"5*ä
+2
+§r §(yÍÊ
+§r §(Š
+
+%6long"Bcom.microsoft.gctoolkit.event.zgc.ZGCLiveSummary#getRelocateEnd()J*Y
+
+__unknown_file (=
+;
+summary0com.microsoft.gctoolkit.event.zgc.ZGCLiveSummary2getRelocateEnd()~
+|
+§ §(¡
+
+%7long"__calculate*
+§› §(œ
+**%
+§ §(š
+
+relocateEndlong*
+§ §(¡2€|
+z
+§r §(¢
+%8boolean"	__compare*
+§‹ §(
+==*
+§r §(Š
+
+
+%6long*
+§Ž §(¢
+
+
+%7long*
+1*à
+4
+§; §(BÐÍ
+
+§; §(U
+
+%3long"Dcom.microsoft.gctoolkit.event.zgc.ZGCLiveSummary#getRelocateStart()J*Y
+
+__unknown_file (=
+;
+summary0com.microsoft.gctoolkit.event.zgc.ZGCLiveSummary2getRelocateStart()x
+v
+
+§Z §(m
+
+%4long"__calculate*
+
+§h §(i
+**%
+
+§Z §(g
+
+relocateStartlong*
+
+§i §(m2€v
+t
+
+§; §(n
+%5boolean"	__compare*
+
+§V §(X
+==*
+
+§; §(U
+
+
+%3long*
+
+§Y §(n
+
+
+%4long*
+
+1
+2*Ù
+5
+§ §(ÄÁ
+
+§ §(#
+
+%0long">com.microsoft.gctoolkit.event.zgc.ZGCLiveSummary#getMarkEnd()J*Y
+
+__unknown_file (=
+;
+summary0com.microsoft.gctoolkit.event.zgc.ZGCLiveSummary2getMarkEnd()r
+p
+
+§( §(6
+
+%1long"__calculate*
+
+§0 §(1
+**
+
+§( §(/
+
+markEndlong*
+
+§2 §(62€v
+t
+
+§ §(7
+%2boolean"	__compare*
+
+§$ §(&
+==*
+
+§ §(#
+
+
+%0long*
+
+§' §(7
+
+
+%1long*
+1
+2
+4*'
+1§ §(£"
+§ §(£
+"":I
+
+¦% ¦(<;
+summary0com.microsoft.gctoolkit.event.zgc.ZGCLiveSummary:
+
+¦= ¦(J
+markEndlong:#
+
+¦K ¦(^
+relocateStartlong:!
+
+¦_ ¦(o
+relocateEndlongB<:
+8com.microsoft.gctoolkit.parser.GenerationalZGCParserTestX

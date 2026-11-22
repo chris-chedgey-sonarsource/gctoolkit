@@ -1,0 +1,350 @@
+
+mcom.microsoft.gctoolkit.parser.PreUnifiedG1GCParser#ignoreFrequentlySeenButUnwantedLines(Ljava/lang/String;)ZY
+Mparser/src/main/java/com/microsoft/gctoolkit/parser/PreUnifiedG1GCParser.java… …(8"35*$
+24
+“; “(?"
+
+“4 “(@2*å
+25
+“ “(Á‰
+
+“ “(2
+%6boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*5
+
+__unknown_file (
+Desired survivor size2"contains(Ljava/lang/CharSequence;)*
+23
+24*$
+26
+—; —(?"
+
+—4 —(@2*å
+27
+— —(Á‰
+
+— —(2
+%5boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*5
+
+__unknown_file (
+Termination Attempts:2"contains(Ljava/lang/CharSequence;)*
+25
+26*$
+28
+œ œ("
+
+œ œ(2*Æ
+29
+Œ0 Œ(8ì
+ê
+
+Œ Œ(:X5
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser"
+concurrentPhaseStartTimeStamp"__id*"
+
+__unknown_file (
+""*
+28*ñ
+30
+Õ Õ((é
+ã
+
+Õ Õ((
+%3"__id*q
+
+__unknown_file (U*S5
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParser"
+corruptedApplicationTimea
+_
+
+Õ Õ(<
+%4"	__compare*
+
+Õ5 Õ(7
+!=*
+
+Õ Õ(4
+""*
+
+Õ8 Õ(<
+""*
+28
+29*â
+31
+Ã Ã(‰·
+
+Ã Ã(/
+%2boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*2
+
+__unknown_file (
+Application time: 2"contains(Ljava/lang/CharSequence;)*
+27
+30*$
+32
+À[ À(_"
+
+ÀT À(`2*$
+10
+Ÿ/ Ÿ(3"
+
+Ÿ( Ÿ(42*¨
+33
+À À(áÑ
+
+À À(R
+%1boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*U
+
+__unknown_file (97
+5Total time for which application threads were stopped2"contains(Ljava/lang/CharSequence;)*
+31
+32*ˆ
+11
+Ÿ Ÿ(“œ
+
+Ÿ Ÿ(&
+%13boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*'
+
+__unknown_file (	
+OpenJDK2startsWith(Ljava/lang/String;)*
+9
+10*$
+34
+ ,  (0"
+
+ %  (12*$
+12
+ÿB ÿ(F"
+
+ÿ; ÿ(G2*˝
+35
+   (ÿ’
+
+   (#
+%0boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*&
+
+__unknown_file (
+
+- age 2"contains(Ljava/lang/CharSequence;)*
+33
+34*ä
+13
+ÿ ÿ(Â‚
+
+ÿ ÿ(9
+%12boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*:
+
+__unknown_file (
+Heap after GC invocations=2startsWith(Ljava/lang/String;)*
+11
+12*$
+14
+◊D ◊(H"
+
+◊= ◊(I2*å
+15
+◊ ◊(Á‰
+
+◊ ◊(;
+%11boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*<
+
+__unknown_file ( 
+No shared spaces configured.2startsWith(Ljava/lang/String;)*
+13
+14*$
+16
+÷2 ÷(6"
+
+÷+ ÷(72*˙
+17
+÷ ÷(’“
+
+÷ ÷()
+%10boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String**
+
+__unknown_file (
+
+the space 2startsWith(Ljava/lang/String;)*
+15
+16*$
+18
+’C ’(G"
+
+’< ’(H2*ä
+19
+’ ’(Â‚
+
+’ ’(:
+%9boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*;
+
+__unknown_file (
+compacting perm gen  total 2startsWith(Ljava/lang/String;)*
+17
+18*û
+1
+ﬁ ﬁ(ÏÈ
+
+ﬁ ﬁ(9
+%18boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*9
+
+__unknown_file (
+Allocation failed. Thread2"contains(Ljava/lang/CharSequence;)"
+
+ﬁ ﬁ(:
+
+%18boolean*#
+2
+›0 ›(4"
+
+›) ›(52*ı
+3
+› ›(”–
+
+› ›('
+%17boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*(
+
+__unknown_file (
+
+Memory: 2startsWith(Ljava/lang/String;)*
+1
+2*#
+4
+‹3 ‹(7"
+
+‹, ‹(82*¯
+5
+‹ ‹(÷”
+
+‹ ‹(*
+%16boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*+
+
+__unknown_file (
+CommandLine2startsWith(Ljava/lang/String;)*
+3
+4*#
+6
+€8 €(<"
+
+€1 €(=2*˝
+7
+€ €(€ÿ
+
+€ €(/
+%15boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*0
+
+__unknown_file (
+Java HotSpot(TM)2startsWith(Ljava/lang/String;)*
+5
+6*#
+8
+⁄% ⁄()"
+
+⁄ ⁄(*2*Ê
+9
+⁄ ⁄(ƒ¡
+
+⁄ ⁄(
+%14boolean",java.lang.String#equals(Ljava/lang/Object;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*!
+
+__unknown_file (
+}2equals(Ljava/lang/Object;)*
+7
+8*$
+20
+‘4 ‘(8"
+
+‘- ‘(92*˚
+21
+‘ ‘(÷”
+
+‘ ‘(+
+%8boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*,
+
+__unknown_file (
+region size 2startsWith(Ljava/lang/String;)*
+19
+20*$
+22
+”C ”(G"
+
+”< ”(H2*ä
+23
+” ”(Â‚
+
+” ”(:
+%7boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*;
+
+__unknown_file (
+{Heap before GC invocations2startsWith(Ljava/lang/String;)*
+21
+22:&
+
+…9 …(D
+linejava.lang.StringB75
+3com.microsoft.gctoolkit.parser.PreUnifiedG1GCParserX

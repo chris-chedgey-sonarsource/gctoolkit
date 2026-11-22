@@ -1,0 +1,15 @@
+
+8com.microsoft.gctoolkit.io.GCLogFileSegment#isCurrent()ZL
+Bapi/src/main/java/com/microsoft/gctoolkit/io/GCLogFileSegment.java~ ~("1*§
+1 ({
+y
+ (
+%0boolean"__id*X
+
+__unknown_file (<*:-
++com.microsoft.gctoolkit.io.GCLogFileSegment"	
+current"
+ (
+
+%0booleanB/-
++com.microsoft.gctoolkit.io.GCLogFileSegmentHX

@@ -1,0 +1,23 @@
+
+Lcom.microsoft.gctoolkit.io.SingleGCLogFile#stream()Ljava/util/stream/Stream;K
+Aapi/src/main/java/com/microsoft/gctoolkit/io/SingleGCLogFile.java. .( "1*‚
+1/ /(€ý
+/ /(#0
+%0*com.microsoft.gctoolkit.io.LogFileMetadata"dcom.microsoft.gctoolkit.io.SingleGCLogFile#getMetaData()Lcom/microsoft/gctoolkit/io/LogFileMetadata;*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.io.SingleGCLogFile2getMetaData()Â
+¿
+/ /($
+%1java.util.stream.Stream"xcom.microsoft.gctoolkit.io.SingleGCLogFile#stream(Lcom/microsoft/gctoolkit/io/LogFileMetadata;)Ljava/util/stream/Stream;*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.io.SingleGCLogFile*N
+
+__unknown_file (2
+0
+%0*com.microsoft.gctoolkit.io.LogFileMetadata"+
+/ /(%
+
+%1java.util.stream.StreamB.,
+*com.microsoft.gctoolkit.io.SingleGCLogFileH

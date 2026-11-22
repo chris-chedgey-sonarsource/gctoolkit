@@ -1,0 +1,69 @@
+
+fcom.microsoft.gctoolkit.parser.UnifiedGenerationalParser#accepts(Lcom/microsoft/gctoolkit/jvm/Diary;)Z^
+Rparser/src/main/java/com/microsoft/gctoolkit/parser/UnifiedGenerationalParser.javaà à("startingBlock*Ã
+2
+â= â(B≥∞
+
+â= â(U
+%2boolean"5com.microsoft.gctoolkit.jvm.Diary#isUnifiedLogging()Z*H
+
+__unknown_file (,
+*
+diary!com.microsoft.gctoolkit.jvm.Diary2isUnifiedLogging()*
+1*≤
+startingBlock
+à à('ü
+ú
+
+á á(
+%3"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*H
+
+__unknown_file (,
+*
+diary!com.microsoft.gctoolkit.jvm.Diaryl
+j
+
+à! à(&*
+diary!com.microsoft.gctoolkit.jvm.Diary"__annotation*"
+
+__unknown_file (
+
+%3*
+5*ª
+4
+â* â(/ùö
+
+â* â(7
+%1boolean"*com.microsoft.gctoolkit.jvm.Diary#isCMS()Z*H
+
+__unknown_file (,
+*
+diary!com.microsoft.gctoolkit.jvm.Diary2isCMS()*
+
+1
+2*ÿ
+5
+â â(Ø¨
+
+â â(&
+%0boolean"3com.microsoft.gctoolkit.jvm.Diary#isGenerational()Z*H
+
+__unknown_file (,
+*
+diary!com.microsoft.gctoolkit.jvm.Diary2isGenerational()*
+1
+2
+4*%
+1
+â â(V"
+
+â â(V
+"":8
+
+à à(&*
+diary!com.microsoft.gctoolkit.jvm.DiaryB<:
+8com.microsoft.gctoolkit.parser.UnifiedGenerationalParserHX

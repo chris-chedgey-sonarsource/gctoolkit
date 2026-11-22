@@ -1,0 +1,15 @@
+
+com.microsoft.gctoolkit.event.ReferenceGCSummary#getJniWeakReferenceDateTimeStamp()Lcom/microsoft/gctoolkit/time/DateTimeStamp;Q
+Gapi/src/main/java/com/microsoft/gctoolkit/event/ReferenceGCSummary.javaY Y(9"1*Š
+1Z Z(,º
+·
+Z Z(,0
+%0*com.microsoft.gctoolkit.time.DateTimeStamp"__id*s
+
+__unknown_file (W*U2
+0com.microsoft.gctoolkit.event.ReferenceGCSummary"
+jniWeakReferenceDateTimeStamp">
+Z Z(-2
+0
+%0*com.microsoft.gctoolkit.time.DateTimeStampB42
+0com.microsoft.gctoolkit.event.ReferenceGCSummaryH

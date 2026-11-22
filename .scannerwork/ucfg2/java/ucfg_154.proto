@@ -1,0 +1,15 @@
+
+Rcom.microsoft.gctoolkit.event.generational.AbortablePreClean#isAbortedDueToTime()Z]
+Sapi/src/main/java/com/microsoft/gctoolkit/event/generational/AbortablePreClean.java! !(%"1*Ã
+1" "(–
+“
+" "($
+%0boolean"__id*r
+
+__unknown_file (V*T>
+<com.microsoft.gctoolkit.event.generational.AbortablePreClean"
+abortedDueToTime"
+" "(%
+
+%0booleanB@>
+<com.microsoft.gctoolkit.event.generational.AbortablePreCleanHX

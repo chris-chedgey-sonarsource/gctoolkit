@@ -1,0 +1,206 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217440*java2.B©
+T
+Oapi/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1ConcurrentUndoCycle.java2
+	
+type3
+	
+MAIN4
+
+package6
+'
+"com.microsoft.gctoolkit.event.g1gc7
+=
+8com.microsoft.gctoolkit.event.g1gc.G1ConcurrentUndoCycle9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(10:1)-(19:2)14
+
+simple-name15
+
+G1ConcurrentUndoCycle16
+1
++Recovered#typeBindingLG1GCConcurrentEvent;018
+
+unknown19
+
+extends20
+
+
+uses21
+X
+Rcom.microsoft.gctoolkit.event.g1gc.G1ConcurrentUndoCycle#<init>(LDateTimeStamp;D)V23
+
+method24
+
+(12:5)-(14:6)25
++
+%Recovered#typeBindingLDateTimeStamp;027
+
+	has param28
+
+calls29
+
+is type30
+:
+4com.microsoft.gctoolkit.event.GarbageCollectionTypes32
+R
+Lcom.microsoft.gctoolkit.event.GarbageCollectionTypes.G1GCConcurrentUndoCycle34
+
+
+references35
+a
+[com.microsoft.gctoolkit.event.g1gc.G1ConcurrentUndoCycle#<init>(LDateTimeStamp;LGCCause;D)V37
+
+(16:5)-(18:6)38
+%
+Recovered#typeBindingLGCCause;040
+P
+Jcom.microsoft.gctoolkit.event.GarbageCollectionTypes.G1GCConcurrentCleanup42J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jß
+
+17
+171819
+
+41
+414219
+
+31
+313219
+
+39
+394019
+M
+22G
+222324 *
+1 (!28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+16
+M
+36G
+363724 *
+1 (!28:5B$
+
+
+11
+12
+
+
+13
+38
+
+
+15
+16
+G
+8B
+8910 *
+1
+ 
+(#:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+33
+333419
+
+26
+262719rý
+
+81720*
+1
+, 
+(?
+
+81721*
+1
+, 
+(?
+
+222628*
+1" (/
+
+22829*
+1 (!
+
+222630*
+10 (9
+
+222621*
+1" (/
+
+223121*
+1 (0
+
+223121*
+11 (H
+
+223335*
+11 (H
+
+362628*
+1" (/
+
+363928*
+1; (B
+
+36829*
+1 (!
+
+362630*
+10 (9
+
+362621*
+1" (/
+
+363930*
+1C (H
+
+363921*
+1; (B
+
+363121*
+1 (0
+
+363121*
+11 (F
+
+364135*
+11 (F

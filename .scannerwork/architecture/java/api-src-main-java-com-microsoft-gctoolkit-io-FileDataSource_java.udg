@@ -1,0 +1,354 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218102*java2.B’
+E
+@api/src/main/java/com/microsoft/gctoolkit/io/FileDataSource.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.microsoft.gctoolkit.io7
+.
+)com.microsoft.gctoolkit.io.FileDataSource9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(14:1)-(56:2)14
+
+simple-name15
+
+FileDataSource16
+(
+"Recovered#typeBindingLDataSource;018
+
+unknown19
+
+
+implements20
+
+
+uses21
+4
+.com.microsoft.gctoolkit.io.FileDataSource.path23
+
+field24
+
+	protected25
+
+(16:5)-(16:31)26
+
+
+path27
+
+java.nio.file.Path29
+
+is type30
+M
+Gcom.microsoft.gctoolkit.io.FileDataSource#<init>(Ljava/nio/file/Path;)V32
+
+method33
+
+(22:5)-(24:6)34
+
+	has param35
+
+calls36
+
+
+references37
+Z
+Tcom.microsoft.gctoolkit.io.FileDataSource#diary()Lcom/microsoft/gctoolkit/jvm/Diary;39
+
+(31:5)-(31:54)40
+
+diary41
+'
+!com.microsoft.gctoolkit.jvm.Diary43
+
+returns44
+
+java.io.IOException46
+M
+Gcom.microsoft.gctoolkit.io.FileDataSource#getPath()Ljava/nio/file/Path;48
+
+(37:5)-(39:6)49
+
+getPath50
+N
+Hcom.microsoft.gctoolkit.io.FileDataSource#getMetaData()LLogFileMetadata;52
+
+(46:5)-(46:70)53
+
+getMetaData54
+
+LogFileMetadata56
+L
+Fcom.microsoft.gctoolkit.io.FileDataSource#toString()Ljava/lang/String;58
+
+(52:5)-(55:6)59
+
+toString60
+
+java.lang.Override61
+
+java.lang.String63
+
+annotated by65
+5
+/java.nio.file.Path#toString()Ljava/lang/String;67J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jË
+M
+22G
+222324 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+
+42
+424319
+
+64
+646119
+
+55
+555619
+
+45
+454619
+U
+57O
+575833 *
+15 5(28:5B$
+
+
+11
+12
+
+
+13
+59
+
+
+15
+60R
+
+61
+M
+38G
+383933 *
+1 ( 28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+41
+
+66
+666733
+
+17
+171819
+M
+51G
+515233 *
+1.% .(028:5B$
+
+
+11
+12
+
+
+13
+53
+
+
+15
+54
+
+62
+626319
+M
+47G
+474833 *
+1% %(28:5B$
+
+
+11
+12
+
+
+13
+49
+
+
+15
+50
+
+28
+282919
+G
+8B
+8910 *
+1 (%:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+31G
+313233 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+34
+
+
+15
+16rö
+
+81720*
+14 (A
+
+81721*
+14 (>
+
+222830*
+1 (
+
+222821*
+1 (
+
+222821*
+1 (
+
+312835*
+1 ("
+
+31836*
+1 (
+
+312830*
+1# ('
+
+312821*
+1 ("
+
+31821*
+1	 (
+
+31837*
+1	 (
+
+312821*
+1 (
+
+312237*
+1 (
+
+384244*
+1 (
+
+384221*
+1 (
+
+384521*
+1* (5
+
+472844*
+1% %(
+
+472821*
+1% %(
+
+472821*
+1& &(
+
+472237*
+1& &(
+
+515544*
+1. .($
+
+515521*
+1. .($
+
+514521*
+1.: .(E
+
+576244*
+15 5(
+
+576465*
+14 4(
+
+576421*
+14 4(
+
+576221*
+15 5(
+
+576244*
+16 6(
+
+572837*
+16 6(
+
+576636*
+16 6(
+
+572237*
+16 6(
+
+572821*
+16 6(
+
+572237*
+16 6(

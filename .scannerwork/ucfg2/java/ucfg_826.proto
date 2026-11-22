@@ -1,0 +1,57 @@
+
+bcom.microsoft.gctoolkit.parser.UnifiedJVMEventParser#accepts(Lcom/microsoft/gctoolkit/jvm/Diary;)ZX
+Nparser/src/main/java/com/microsoft/gctoolkit/parser/UnifiedJVMEventParser.javaS S("startingBlock*»
+2TY T(^±Æ
+TY T(q
+%2boolean"5com.microsoft.gctoolkit.jvm.Diary#isUnifiedLogging()Z*H
+
+__unknown_file (,
+*
+diary!com.microsoft.gctoolkit.jvm.Diary2isUnifiedLogging()*
+1*¨
+startingBlockS S('ù
+ö
+R R(
+%3"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*H
+
+__unknown_file (,
+*
+diary!com.microsoft.gctoolkit.jvm.Diaryj
+h
+S! S(&*
+diary!com.microsoft.gctoolkit.jvm.Diary"__annotation*"
+
+__unknown_file (
+
+%3*
+5*›
+4T4 T(9¡æ
+T4 T(T
+%1boolean"=com.microsoft.gctoolkit.jvm.Diary#isApplicationRunningTime()Z*H
+
+__unknown_file (,
+*
+diary!com.microsoft.gctoolkit.jvm.Diary2isApplicationRunningTime()*
+
+1
+2*Ë
+5T T(¡æ
+T T(0
+%0boolean"=com.microsoft.gctoolkit.jvm.Diary#isApplicationStoppedTime()Z*H
+
+__unknown_file (,
+*
+diary!com.microsoft.gctoolkit.jvm.Diary2isApplicationStoppedTime()*
+1
+2
+4*!
+1T T(r"
+T T(r
+"":6
+S S(&*
+diary!com.microsoft.gctoolkit.jvm.DiaryB86
+4com.microsoft.gctoolkit.parser.UnifiedJVMEventParserHX

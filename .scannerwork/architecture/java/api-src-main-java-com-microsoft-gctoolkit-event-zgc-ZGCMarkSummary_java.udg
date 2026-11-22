@@ -1,0 +1,377 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220543*java2.Bþ
+L
+Gapi/src/main/java/com/microsoft/gctoolkit/event/zgc/ZGCMarkSummary.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.zgc7
+5
+0com.microsoft.gctoolkit.event.zgc.ZGCMarkSummary9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(3:1)-(37:2)14
+
+simple-name15
+
+ZGCMarkSummary16
+>
+8com.microsoft.gctoolkit.event.zgc.ZGCMarkSummary.stripes18
+
+field19
+
+private20
+
+(4:5)-(4:31)21
+
+stripes22
+G
+Acom.microsoft.gctoolkit.event.zgc.ZGCMarkSummary.proactiveFlushes24
+
+(5:5)-(5:40)25
+
+proactiveFlushes26
+H
+Bcom.microsoft.gctoolkit.event.zgc.ZGCMarkSummary.terminatedFlushes28
+
+(6:5)-(6:41)29
+
+terminatedFlushes30
+B
+<com.microsoft.gctoolkit.event.zgc.ZGCMarkSummary.completions32
+
+(7:5)-(7:35)33
+
+completions34
+D
+>com.microsoft.gctoolkit.event.zgc.ZGCMarkSummary.continuations36
+
+(8:5)-(8:37)37
+
+continuations38
+E
+?com.microsoft.gctoolkit.event.zgc.ZGCMarkSummary#<init>(IIIII)V40
+
+method41
+
+(10:5)-(16:6)42
+
+calls43
+
+
+uses44
+
+
+references45
+J
+Dcom.microsoft.gctoolkit.event.zgc.ZGCMarkSummary#getContinuations()I47
+
+(18:5)-(20:6)48
+
+getContinuations49
+H
+Bcom.microsoft.gctoolkit.event.zgc.ZGCMarkSummary#getCompletions()I51
+
+(22:5)-(24:6)52
+
+getCompletions53
+N
+Hcom.microsoft.gctoolkit.event.zgc.ZGCMarkSummary#getTerminatedFlushes()I55
+
+(26:5)-(28:6)56
+
+getTerminatedFlushes57
+M
+Gcom.microsoft.gctoolkit.event.zgc.ZGCMarkSummary#getProactiveFlushes()I59
+
+(30:5)-(32:6)60
+
+getProactiveFlushes61
+D
+>com.microsoft.gctoolkit.event.zgc.ZGCMarkSummary#getStripes()I63
+
+(34:5)-(36:6)64
+
+
+getStripes65J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j®
+M
+17G
+171819 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+M
+39G
+394041 *
+1
+ 
+(28:5B$
+
+
+11
+12
+
+
+13
+42
+
+
+15
+16
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+23G
+232419 *
+1 ('28:5B$
+
+
+11
+20
+
+
+13
+25
+
+
+15
+26
+M
+27G
+272819 *
+1 ((28:5B$
+
+
+11
+20
+
+
+13
+29
+
+
+15
+30
+M
+54G
+545541 *
+1 ($28:5B$
+
+
+11
+12
+
+
+13
+56
+
+
+15
+57
+M
+58G
+585941 *
+1 (#28:5B$
+
+
+11
+12
+
+
+13
+60
+
+
+15
+61
+M
+62G
+626341 *
+1" "(28:5B$
+
+
+11
+12
+
+
+13
+64
+
+
+15
+65
+M
+46G
+464741 *
+1 ( 28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+49
+M
+31G
+313219 *
+1 ("28:5B$
+
+
+11
+20
+
+
+13
+33
+
+
+15
+34
+M
+35G
+353619 *
+1 ($28:5B$
+
+
+11
+20
+
+
+13
+37
+
+
+15
+38
+M
+50G
+505141 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+53r¬
+
+39843*
+1
+ 
+(
+
+39844*
+1	 (
+
+39845*
+1	 (
+
+391745*
+1 (
+
+39844*
+1	 (
+
+39845*
+1	 (
+
+392345*
+1 (
+
+39844*
+1	 (
+
+39845*
+1	 (
+
+392745*
+1 (
+
+39844*
+1	 (
+
+39845*
+1	 (
+
+393145*
+1 (
+
+39844*
+1	 (
+
+39845*
+1	 (
+
+393545*
+1 (
+
+463545*
+1 (
+
+503145*
+1 (
+
+542745*
+1 (!
+
+582345*
+1 ( 
+
+621745*
+1# #(

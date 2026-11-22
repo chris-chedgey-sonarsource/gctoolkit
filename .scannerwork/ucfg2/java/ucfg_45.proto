@@ -1,0 +1,59 @@
+
+ycom.microsoft.gctoolkit.event.g1gc.G1GCPauseEvent#getSurvivorRegionSummary()Lcom/microsoft/gctoolkit/event/RegionSummary;R
+Hapi/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1GCPauseEvent.javaX X(1"4*ﬁ
+2Y; Y(?≠
+™
+Y; Y(N1
+%4+com.microsoft.gctoolkit.event.RegionSummary"__id*e
+
+__unknown_file (I*G3
+1com.microsoft.gctoolkit.event.g1gc.G1GCPauseEvent"
+survivorRegionó
+î
+Y; Y(N1
+%2+com.microsoft.gctoolkit.event.RegionSummary"__id*O
+
+__unknown_file (3
+1
+%4+com.microsoft.gctoolkit.event.RegionSummary*
+1*ô
+3Y- Y(8i
+g
+Y- Y(81
+%3+com.microsoft.gctoolkit.event.RegionSummary"__id*"
+
+__unknown_file (
+""ó
+î
+Y- Y(81
+%2+com.microsoft.gctoolkit.event.RegionSummary"__id*O
+
+__unknown_file (3
+1
+%3+com.microsoft.gctoolkit.event.RegionSummary*
+1*‡
+4Y Y(≠
+™
+Y Y("1
+%0+com.microsoft.gctoolkit.event.RegionSummary"__id*e
+
+__unknown_file (I*G3
+1com.microsoft.gctoolkit.event.g1gc.G1GCPauseEvent"
+survivorRegionê
+ç
+Y Y(*
+%1boolean"	__compare*
+Y# Y(%
+==*?
+Y Y("3
+1
+%0+com.microsoft.gctoolkit.event.RegionSummary*
+Y& Y(*
+""*
+2
+3*N
+1Y Y(O"?
+Y Y(O3
+1
+%2+com.microsoft.gctoolkit.event.RegionSummaryB53
+1com.microsoft.gctoolkit.event.g1gc.G1GCPauseEventH

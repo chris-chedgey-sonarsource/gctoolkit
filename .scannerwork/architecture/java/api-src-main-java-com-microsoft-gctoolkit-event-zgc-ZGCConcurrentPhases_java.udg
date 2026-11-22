@@ -1,0 +1,381 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220017*java2.Bò
+Q
+Lapi/src/main/java/com/microsoft/gctoolkit/event/zgc/ZGCConcurrentPhases.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.zgc7
+:
+5com.microsoft.gctoolkit.event.zgc.ZGCConcurrentPhases9
+
+
+enum10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(27:2)14
+
+simple-name15
+
+ZGCConcurrentPhases16
+1
++Recovered#typeBindingLLabelledGCEventType;018
+
+unknown19
+
+
+implements20
+|
+vcom.microsoft.gctoolkit.event.zgc.ZGCConcurrentPhases#values()[Lcom/microsoft/gctoolkit/event/zgc/ZGCConcurrentPhases;22
+
+method23
+
+values24
+
+ˆcom.microsoft.gctoolkit.event.zgc.ZGCConcurrentPhases#valueOf(Ljava/lang/String;)Lcom/microsoft/gctoolkit/event/zgc/ZGCConcurrentPhases;26
+
+valueOf27
+
+
+uses28
+@
+:com.microsoft.gctoolkit.event.zgc.ZGCConcurrentPhases.MARK30
+
+field31
+
+(9:5)-(9:29)32
+
+
+MARK33
+
+calls34
+P
+Jcom.microsoft.gctoolkit.event.zgc.ZGCConcurrentPhases.REFERENCE_PROCESSING36
+
+(10:5)-(10:51)37
+
+REFERENCE_PROCESSING38
+T
+Ncom.microsoft.gctoolkit.event.zgc.ZGCConcurrentPhases.RELOCATION_SET_SELECTION40
+
+(11:5)-(11:59)41
+
+RELOCATION_SET_SELECTION42
+D
+>com.microsoft.gctoolkit.event.zgc.ZGCConcurrentPhases.RELOCATE44
+
+(12:5)-(12:27)45
+
+RELOCATE46
+A
+;com.microsoft.gctoolkit.event.zgc.ZGCConcurrentPhases.label48
+
+private49
+
+(14:5)-(14:32)50
+
+label51
+
+java.lang.String53
+
+is type54
+j
+dcom.microsoft.gctoolkit.event.zgc.ZGCConcurrentPhases#<init>(Ljava/lang/String;ILjava/lang/String;)V56
+
+(16:5)-(18:6)57
+
+	has param58
+
+
+references59
+‘
+Šcom.microsoft.gctoolkit.event.zgc.ZGCConcurrentPhases#fromLabel(Ljava/lang/String;)Lcom/microsoft/gctoolkit/event/zgc/ZGCConcurrentPhases;61
+
+(20:5)-(22:6)62
+
+	fromLabel63
+
+returns64
+X
+Rcom.microsoft.gctoolkit.event.zgc.ZGCConcurrentPhases#getLabel()Ljava/lang/String;66
+
+(24:5)-(26:6)67
+
+getLabel68J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¿
+M
+55G
+555623 *
+1 (28:5B$
+
+
+11
+49
+
+
+13
+57
+
+
+15
+16
+M
+47G
+474831 *
+1 (28:5B$
+
+
+11
+49
+
+
+13
+50
+
+
+15
+51
+M
+65G
+656623 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+67
+
+
+15
+68
+A
+25;
+252623 *
+1 ( 28:5B
+
+
+13
+14
+
+
+15
+27
+A
+35;
+353631 *
+1
+ 
+(28:5B
+
+
+13
+37
+
+
+15
+38
+A
+39;
+394031 *
+1 (28:5B
+
+
+13
+41
+
+
+15
+42
+M
+60G
+606123 *
+1' (028:5B$
+
+
+11
+12
+
+
+13
+62
+
+
+15
+63
+
+17
+171819
+A
+43;
+434431 *
+1 (28:5B
+
+
+13
+45
+
+
+15
+46
+A
+21;
+212223 *
+1 ( 28:5B
+
+
+13
+14
+
+
+15
+24
+A
+29;
+293031 *
+1	 	(	28:5B
+
+
+13
+32
+
+
+15
+33
+
+52
+525319
+G
+8B
+8910 *
+1 ( :5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16rµ
+
+81720*
+1, (?
+
+81728*
+1, (?
+
+29834*
+1	 	(	
+
+29834*
+1	 	(	
+
+35834*
+1
+ 
+(
+
+35834*
+1
+ 
+(
+
+39834*
+1 (
+
+39834*
+1 (
+
+43834*
+1 (
+
+43834*
+1 (
+
+475254*
+1 (
+
+475228*
+1 (
+
+475228*
+1 (
+
+555258*
+1 (
+
+55834*
+1 (
+
+555254*
+1  (%
+
+555228*
+1 (
+
+55828*
+1	 (
+
+55859*
+1	 (
+
+555228*
+1 (
+
+554759*
+1 (
+
+60864*
+1 (&
+
+605258*
+11 (7
+
+60828*
+1 (&
+
+605254*
+18 (=
+
+605228*
+11 (7
+
+60828*
+1. (A
+
+655264*
+1 (
+
+655228*
+1 (
+
+655228*
+1 (
+
+654759*
+1 (

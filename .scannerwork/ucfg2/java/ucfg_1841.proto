@@ -1,0 +1,30 @@
+
+Ncom.microsoft.gctoolkit.parser.jvm.Decorators#tagsContain(Ljava/lang/String;)ZS
+Gparser/src/main/java/com/microsoft/gctoolkit/parser/jvm/Decorators.javaß ß("1*é
+1
+à à(ÌÉ
+
+à à(
+%0java.lang.String"Icom.microsoft.gctoolkit.parser.jvm.Decorators#getTags()Ljava/lang/String;*M
+
+__unknown_file (1/
+-com.microsoft.gctoolkit.parser.jvm.Decorators2	getTags()éæ
+
+à à(*
+%1boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*4
+
+__unknown_file (
+
+%0java.lang.String*9
+
+__unknown_file (
+
+tagListjava.lang.String2"contains(Ljava/lang/CharSequence;)"
+
+à à(+
+
+%1boolean:)
+
+ß ß(-
+tagListjava.lang.StringB1/
+-com.microsoft.gctoolkit.parser.jvm.DecoratorsHX

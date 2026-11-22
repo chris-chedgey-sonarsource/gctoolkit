@@ -1,0 +1,21 @@
+
+[com.microsoft.gctoolkit.parser.GCLogTrace#gcCause(I)Lcom/microsoft/gctoolkit/event/GCCause;M
+Cparser/src/main/java/com/microsoft/gctoolkit/parser/GCLogTrace.java< <("1*Š
+1= =(¿¼
+= =(!+
+%0%com.microsoft.gctoolkit.event.GCCause"\com.microsoft.gctoolkit.parser.GCLogTrace#gcCause(II)Lcom/microsoft/gctoolkit/event/GCCause;*I
+
+__unknown_file (-+
+)com.microsoft.gctoolkit.parser.GCLogTrace* 
+
+__unknown_file (2*+
+
+__unknown_file (
+
+offsetint2gcCause(II)"9
+= =("-
++
+%0%com.microsoft.gctoolkit.event.GCCause:
+< <(%
+offsetintB-+
+)com.microsoft.gctoolkit.parser.GCLogTraceH

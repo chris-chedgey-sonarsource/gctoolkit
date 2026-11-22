@@ -1,0 +1,782 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220090*java2.Bî
+T
+OIT/src/test/java/com/microsoft/gctoolkit/integration/MissingAnnotationTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+(
+#com.microsoft.gctoolkit.integration7
+>
+9com.microsoft.gctoolkit.integration.MissingAnnotationTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(20:1)-(90:2)14
+
+simple-name15
+
+MissingAnnotationTest16
+	
+Tag18
+
+unknown19
+
+annotated by20
+!
+Recovered#typeBindingLTag;022
+
+
+uses23
+ç
+Ücom.microsoft.gctoolkit.integration.MissingAnnotationTest#workFlow(Lcom/microsoft/gctoolkit/aggregator/Aggregation;Ljava/lang/Class;)V25
+
+method26
+
+private27
+
+(23:5)-(35:6)28
+
+workFlow29
+ 
+java.lang.SuppressWarnings30
+
+	ARG_value31
+
+	unchecked32
+4
+.com.microsoft.gctoolkit.aggregator.Aggregation34
+
+	has param35
+
+java.lang.Class37
+
+is type39
+'
+!Recovered#typeBindingLGCToolKit;041
+4
+.com.microsoft.gctoolkit.jvm.JavaVirtualMachine43
+
+java.nio.file.Path45
+
+returns46
+
+java.io.File48
+
+
+references49
+/
+)java.io.File#toPath()Ljava/nio/file/Path;51
+
+calls52
+8
+2com.microsoft.gctoolkit.integration.io.TestLogFile54
+P
+Jcom.microsoft.gctoolkit.integration.io.TestLogFile#getFile()Ljava/io/File;56
+
+java.io.IOException58
+
+java.lang.String60
+
+java.lang.Throwable62
+8
+2java.lang.Throwable#getMessage()Ljava/lang/String;64
+
+java.util.Optional66
+#
+java.util.Optional#isEmpty()Z68
+j
+dcom.microsoft.gctoolkit.jvm.JavaVirtualMachine#getAggregation(Ljava/lang/Class;)Ljava/util/Optional;70
+^
+Xcom.microsoft.gctoolkit.integration.MissingAnnotationTest#testNoAggregationRegistered()V72
+
+	protected73
+
+(37:5)-(41:6)74
+!
+testNoAggregationRegistered75
+
+
+Test77
+"
+Recovered#typeBindingLTest;079
+\
+Vcom.microsoft.gctoolkit.integration.MissingAnnotationTest$MissingAnnotationAggregation81
+Z
+Tcom.microsoft.gctoolkit.integration.MissingAnnotationTest#testSuppliedAggregation()V83
+
+(43:5)-(47:6)84
+
+testSuppliedAggregation85
+R
+Lcom.microsoft.gctoolkit.integration.MissingAnnotationTest$MissingEventSource87
+
+(50:5)-(61:6)88
+"
+MissingAnnotationAggregation89
+
+extends90
+j
+dcom.microsoft.gctoolkit.integration.MissingAnnotationTest$MissingAnnotationAggregation#hasWarning()Z92
+
+(52:9)-(55:10)93
+
+
+hasWarning94
+
+java.lang.Override95
+g
+acom.microsoft.gctoolkit.integration.MissingAnnotationTest$MissingAnnotationAggregation#isEmpty()Z98
+
+(57:9)-(60:10)99
+
+isEmpty100
+O
+Hcom.microsoft.gctoolkit.integration.MissingAnnotationTest$TestAggregator102
+
+(63:5)-(69:6)103
+
+TestAggregator104
+
+unused105
+)
+"Recovered#typeBindingLAggregator;0107
+
+
+Aggregates109
+)
+"Recovered#typeBindingLAggregates;0111
+≤
+™com.microsoft.gctoolkit.integration.MissingAnnotationTest$TestAggregator#<init>(Lcom/microsoft/gctoolkit/integration/MissingAnnotationTest$MissingAnnotationAggregation;)V113
+
+(66:9)-(68:10)114
+
+(72:5)-(83:6)115
+
+MissingEventSource116
+
+Collates118
+'
+ Recovered#typeBindingLCollates;0120
+\
+Ucom.microsoft.gctoolkit.integration.MissingAnnotationTest$MissingAnnotationAggregator122
+a
+Zcom.microsoft.gctoolkit.integration.MissingAnnotationTest$MissingEventSource#hasWarning()Z124
+
+(74:9)-(77:10)125
+^
+Wcom.microsoft.gctoolkit.integration.MissingAnnotationTest$MissingEventSource#isEmpty()Z127
+
+(79:9)-(82:10)128
+
+(85:5)-(89:6)129
+"
+MissingAnnotationAggregator130
+µ
+≠com.microsoft.gctoolkit.integration.MissingAnnotationTest$MissingAnnotationAggregator#<init>(Lcom/microsoft/gctoolkit/integration/MissingAnnotationTest$MissingEventSource;)V132
+
+(86:9)-(88:10)133J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÏ
+
+61
+616219
+
+117
+11711819
+c
+24]
+242526 *
+1 (28:5B$
+
+
+11
+27
+
+
+13
+28
+
+
+15
+29R
+
+30
+
+
+31
+32
+
+42
+424319
+
+55
+555626
+
+96
+969519
+
+53
+535419
+
+67
+676826
+
+69
+697026
+
+63
+636426
+
+110
+11011119
+T
+131M
+13113226 *
+1V V(.2121:5B&
+
+
+11
+73
+
+13
+133
+
+15
+130
+
+21
+212219
+
+76
+767719
+M
+80G
+808110 *
+12 2(528:5B$
+
+
+11
+12
+
+
+13
+88
+
+
+15
+89
+V
+91P
+919226 *
+15 5("280:5B$
+
+
+11
+12
+
+
+13
+93
+
+
+15
+94R
+
+95
+
+59
+596019
+
+44
+444519
+
+38
+383019
+[
+126T
+12612726 *
+1P P(286:5B&
+
+
+11
+12
+
+13
+128
+
+15
+100R
+
+95
+Z
+123S
+12312426 *
+1K K("286:5B%
+
+
+11
+12
+
+13
+125
+
+
+15
+94R
+
+95
+
+57
+575819
+
+40
+404119
+
+47
+474819
+O
+86I
+868710 *
+1I I(+28:5B&
+
+
+11
+12
+
+13
+115
+
+15
+116
+W
+97Q
+979826 *
+1: :(280:5B%
+
+
+11
+12
+
+
+13
+99
+
+15
+100R
+
+95
+
+50
+505126
+i
+101b
+10110210 *
+1A A('28:5B&
+
+
+11
+12
+
+13
+103
+
+15
+104R
+
+30
+
+31
+105
+T
+112M
+11211326 *
+1B B(!2101:5B&
+
+
+11
+73
+
+13
+114
+
+15
+104
+M
+82G
+828326 *
+1-
+ -(!28:5B$
+
+
+11
+73
+
+
+13
+84
+
+
+15
+85
+
+106
+10610719
+
+108
+10810919
+
+33
+333419
+
+65
+656619
+
+78
+787919
+
+119
+11912019
+
+36
+363719
+
+17
+171819
+R
+121K
+12112210 *
+1U U(428:5B&
+
+
+11
+12
+
+13
+129
+
+15
+130
+M
+71G
+717226 *
+1'
+ '(%28:5B$
+
+
+11
+73
+
+
+13
+74
+
+
+15
+75
+G
+8B
+8910 *
+1 (#:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16rË
+
+81720*
+1 (
+
+82123*
+1 (
+
+243335*
+1 (&
+
+243635*
+14 (9
+
+243820*
+1 (#
+
+243823*
+1 (
+
+243339*
+1' (2
+
+243323*
+1 (&
+
+243639*
+1: (?
+
+244039*
+1 (
+
+244023*
+1	 (
+
+244239*
+1 (#
+
+244223*
+1	 (
+
+244446*
+1= (~
+
+244749*
+1= (~
+
+245052*
+1x (~
+
+244746*
+1= (u
+
+245349*
+1= (u
+
+245552*
+1n (u
+
+245352*
+1A (L
+
+245739*
+1 (
+
+245723*
+1 (
+
+245946*
+1   (
+
+246149*
+1   (
+
+246352*
+1   (
+
+246549*
+1" "(D
+
+246752*
+1"= "(D
+
+246546*
+1" "(5
+
+244249*
+1" "(5
+
+246952*
+1"' "(5
+
+711720*
+1% %(
+
+712123*
+1% %(	
+
+717620*
+1& &(
+
+
+717823*
+1& &(
+
+
+71849*
+1(	 ((
+
+712452*
+1(	 ((
+
+718052*
+1( ((2
+
+71823*
+1(6 ((K
+
+718023*
+1(L ((h
+
+718049*
+1(L ((h
+
+821720*
+1+ +(
+
+822123*
+1+ +(	
+
+827620*
+1, ,(
+
+
+827823*
+1, ,(
+
+
+82849*
+1.	 .(
+
+822452*
+1.	 .(
+
+828652*
+1. .((
+
+82823*
+1., .(A
+
+828623*
+1.B .(T
+
+828649*
+1.B .(T
+
+803390*
+12> 2(I
+
+803323*
+12> 2(I
+
+919620*
+14	 4(
+
+919623*
+14
+ 4(
+
+979620*
+19	 9(
+
+979623*
+19
+ 9(
+
+10110690*
+1A0 A(X
+
+1013820*
+1? ?( 
+
+1013823*
+1? ?(
+
+10110820*
+1@ @("
+
+10111023*
+1@ @(
+
+10110623*
+1A0 A(:
+
+1018023*
+1A; A(W
+
+1018049*
+1A; A(W
+
+1128035*
+1B" B(>
+
+11210152*
+1B B(!
+
+1128039*
+1B? B(J
+
+1128023*
+1B" B(>
+
+1128049*
+1B" B(>
+
+863390*
+1I4 I(?
+
+8611720*
+1H H(1
+
+8611923*
+1H H(
+
+8612123*
+1H H(*
+
+8612149*
+1H H(*
+
+863323*
+1I4 I(?
+
+1239620*
+1J	 J(
+
+1239623*
+1J
+ J(
+
+1269620*
+1O	 O(
+
+1269623*
+1O
+ O(
+
+12110690*
+1U= U([
+
+12110623*
+1U= U(G
+
+1218623*
+1UH U(Z
+
+1218649*
+1UH U(Z
+
+1318635*
+1V/ V(A
+
+13112152*
+1V V(.
+
+1318639*
+1VB V(M
+
+1318623*
+1V/ V(A
+
+1318649*
+1V/ V(A

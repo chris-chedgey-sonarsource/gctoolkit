@@ -1,0 +1,398 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220498*java2.B½
+L
+Gapi/src/main/java/com/microsoft/gctoolkit/event/StatisticalSummary.java2
+	
+type3
+	
+MAIN4
+
+package6
+"
+com.microsoft.gctoolkit.event7
+5
+0com.microsoft.gctoolkit.event.StatisticalSummary9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(42:2)14
+
+simple-name15
+
+StatisticalSummary16
+@
+:com.microsoft.gctoolkit.event.StatisticalSummary.UNDEFINED18
+
+field19
+
+(7:5)-(7:50)20
+
+	UNDEFINED21
+:
+4com.microsoft.gctoolkit.event.StatisticalSummary.min23
+
+private24
+
+(9:5)-(9:30)25
+	
+min26
+>
+8com.microsoft.gctoolkit.event.StatisticalSummary.average28
+
+(10:5)-(10:34)29
+
+average30
+:
+4com.microsoft.gctoolkit.event.StatisticalSummary.max32
+
+(11:5)-(11:30)33
+	
+max34
+;
+5com.microsoft.gctoolkit.event.StatisticalSummary.diff36
+
+(12:5)-(12:31)37
+
+
+diff38
+:
+4com.microsoft.gctoolkit.event.StatisticalSummary.sum40
+
+(13:5)-(13:30)41
+	
+sum42
+E
+?com.microsoft.gctoolkit.event.StatisticalSummary#<init>(DDDDD)V44
+
+method45
+
+(15:5)-(21:6)46
+
+calls47
+
+
+uses48
+
+
+references49
+@
+:com.microsoft.gctoolkit.event.StatisticalSummary#getMin()D51
+
+(23:5)-(25:6)52
+
+getMin53
+D
+>com.microsoft.gctoolkit.event.StatisticalSummary#getAverage()D55
+
+(27:5)-(29:6)56
+
+
+getAverage57
+@
+:com.microsoft.gctoolkit.event.StatisticalSummary#getMax()D59
+
+(31:5)-(33:6)60
+
+getMax61
+A
+;com.microsoft.gctoolkit.event.StatisticalSummary#getDiff()D63
+
+(35:5)-(37:6)64
+
+getDiff65
+@
+:com.microsoft.gctoolkit.event.StatisticalSummary#getSum()D67
+
+(39:5)-(41:6)68
+
+getSum69J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jý
+M
+62G
+626345 *
+1# #(28:5B$
+
+
+11
+12
+
+
+13
+64
+
+
+15
+65
+M
+17G
+171819 *
+1  ()28:5B$
+
+
+11
+12
+
+
+13
+20
+
+
+15
+21
+M
+22G
+222319 *
+1	 	(28:5B$
+
+
+11
+24
+
+
+13
+25
+
+
+15
+26
+G
+8B
+8910 *
+1 ( :5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+43G
+434445 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+46
+
+
+15
+16
+M
+58G
+585945 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+60
+
+
+15
+61
+M
+39G
+394019 *
+1 (28:5B$
+
+
+11
+24
+
+
+13
+41
+
+
+15
+42
+M
+27G
+272819 *
+1
+ 
+(!28:5B$
+
+
+11
+24
+
+
+13
+29
+
+
+15
+30
+M
+54G
+545545 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+56
+
+
+15
+57
+M
+66G
+666745 *
+1' '(28:5B$
+
+
+11
+12
+
+
+13
+68
+
+
+15
+69
+M
+50G
+505145 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+53
+M
+31G
+313219 *
+1 (28:5B$
+
+
+11
+24
+
+
+13
+33
+
+
+15
+34
+M
+35G
+353619 *
+1 (28:5B$
+
+
+11
+24
+
+
+13
+37
+
+
+15
+38r¬
+
+43847*
+1 (
+
+43848*
+1	 (
+
+43849*
+1	 (
+
+432249*
+1 (
+
+43848*
+1	 (
+
+43849*
+1	 (
+
+432749*
+1 (
+
+43848*
+1	 (
+
+43849*
+1	 (
+
+433149*
+1 (
+
+43848*
+1	 (
+
+43849*
+1	 (
+
+433549*
+1 (
+
+43848*
+1	 (
+
+43849*
+1	 (
+
+433949*
+1 (
+
+502249*
+1 (
+
+542749*
+1 (
+
+583149*
+1   (
+
+623549*
+1$ $(
+
+663949*
+1( ((

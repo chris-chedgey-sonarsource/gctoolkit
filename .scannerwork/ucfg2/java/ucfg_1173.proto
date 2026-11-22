@@ -1,0 +1,15 @@
+
+Åcom.microsoft.gctoolkit.parser.GenerationalForwardReference#getNonClassspace()Lcom/microsoft/gctoolkit/event/jvm/MetaspaceRecord;_
+Uparser/src/main/java/com/microsoft/gctoolkit/parser/GenerationalForwardReference.java (+"1*ì
+1 (º
+π
+ (7
+%01com.microsoft.gctoolkit.event.jvm.MetaspaceRecord"__id*n
+
+__unknown_file (R*P=
+;com.microsoft.gctoolkit.parser.GenerationalForwardReference"
+nonClassspace"E
+ (9
+7
+%01com.microsoft.gctoolkit.event.jvm.MetaspaceRecordB?=
+;com.microsoft.gctoolkit.parser.GenerationalForwardReferenceH

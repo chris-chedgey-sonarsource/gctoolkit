@@ -1,0 +1,104 @@
+
+ƒcom.microsoft.gctoolkit.integration.collections.XYDataSet#scaleSeries(D)Lcom/microsoft/gctoolkit/integration/collections/XYDataSet;Y
+OIT/src/main/java/com/microsoft/gctoolkit/integration/collections/XYDataSet.java*E *(P"5*Û
+2, ,(Q
+}
+, ,(QG
+item?com.microsoft.gctoolkit.integration.collections.XYDataSet$Point"__id*"
+
+__unknown_file (
+""º
+·
+, ,(QG
+item?com.microsoft.gctoolkit.integration.collections.XYDataSet$Point"
+__arrayGet*2
+
+__unknown_file (
+
+%2java.util.List*"
+
+__unknown_file (
+""*
+1
+3*è
+3- -(îë
+- -("
+%3java.lang.Number"Xcom.microsoft.gctoolkit.integration.collections.XYDataSet$Point#getX()Ljava/lang/Number;*e
+
+__unknown_file (I
+G
+item?com.microsoft.gctoolkit.integration.collections.XYDataSet$Point2getX()îë
+-$ -(/
+%4java.lang.Number"Xcom.microsoft.gctoolkit.integration.collections.XYDataSet$Point#getY()Ljava/lang/Number;*e
+
+__unknown_file (I
+G
+item?com.microsoft.gctoolkit.integration.collections.XYDataSet$Point2getY()€~
+-$ -(=
+%5double"java.lang.Number#doubleValue()D*4
+
+__unknown_file (
+
+%4java.lang.Number2doubleValue(){
+y
+-$ -(K
+%6double"__calculate*
+-> -(?
+**
+-$ -(=
+
+%5double*#
+-@ -(K
+
+scaleFactordoubleïì
+- -(L
+
+%7void"dcom.microsoft.gctoolkit.integration.collections.XYDataSet#add(Ljava/lang/Number;Ljava/lang/Number;)V*a
+
+__unknown_file (E
+C
+scaled9com.microsoft.gctoolkit.integration.collections.XYDataSet*4
+
+__unknown_file (
+
+%3java.lang.Number**
+
+__unknown_file (
+
+%6double2)add(Ljava/lang/Number;Ljava/lang/Number;)*
+2*«
+4,T ,(^”
+‘
+,T ,(^
+%2java.util.List"__id*i
+
+__unknown_file (M*K;
+9com.microsoft.gctoolkit.integration.collections.XYDataSet"
+
+dataSeries*
+2*˜
+5	+K +(ŠŠ‡
+	+O +(ˆ?
+%09com.microsoft.gctoolkit.integration.collections.XYDataSet"9com.microsoft.gctoolkit.integration.collections.XYDataSet¸
+µ
+	+K +(Š
+%1"Ccom.microsoft.gctoolkit.integration.collections.XYDataSet#<init>()V*]
+
+__unknown_file (A
+?
+%09com.microsoft.gctoolkit.integration.collections.XYDataSet¸
+µ
+	+ +(‹C
+scaled9com.microsoft.gctoolkit.integration.collections.XYDataSet"__id*]
+
+__unknown_file (A
+?
+%09com.microsoft.gctoolkit.integration.collections.XYDataSet*
+4*`
+1/ /("Q
+/ /(E
+C
+scaled9com.microsoft.gctoolkit.integration.collections.XYDataSet:!
+*Q *(c
+scaleFactordoubleB=;
+9com.microsoft.gctoolkit.integration.collections.XYDataSetH

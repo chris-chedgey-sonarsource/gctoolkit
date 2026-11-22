@@ -1,0 +1,339 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571216536*java2.B√
+E
+@api/src/main/java/com/microsoft/gctoolkit/io/LogFileSegment.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.microsoft.gctoolkit.io7
+.
+)com.microsoft.gctoolkit.io.LogFileSegment9
+
+	interface10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(17:2)14
+
+simple-name15
+
+LogFileSegment16
+C
+=com.microsoft.gctoolkit.io.LogFileSegment.ROTATING_LOG_SUFFIX18
+
+field19
+
+(9:5)-(9:62)20
+
+ROTATING_LOG_SUFFIX21
+
+java.lang.String23
+
+unknown24
+
+is type25
+
+
+uses26
+D
+>com.microsoft.gctoolkit.io.LogFileSegment.ROTATING_LOG_PATTERN28
+
+(10:5)-(10:73)29
+
+ROTATING_LOG_PATTERN30
+
+java.util.regex.Pattern32
+
+returns33
+
+
+references34
+R
+Ljava.util.regex.Pattern#compile(Ljava/lang/String;)Ljava/util/regex/Pattern;36
+
+method37
+
+calls38
+
+ARG_039
+
+.*\.(\d+)(\.current)?$40
+M
+Gcom.microsoft.gctoolkit.io.LogFileSegment#getPath()Ljava/nio/file/Path;42
+
+(12:5)-(12:20)43
+
+getPath44
+
+java.nio.file.Path46
+R
+Lcom.microsoft.gctoolkit.io.LogFileSegment#getSegmentName()Ljava/lang/String;48
+
+(13:5)-(13:29)49
+
+getSegmentName50
+?
+9com.microsoft.gctoolkit.io.LogFileSegment#getStartTime()D52
+
+(14:5)-(14:27)53
+
+getStartTime54
+=
+7com.microsoft.gctoolkit.io.LogFileSegment#getEndTime()D56
+
+(15:5)-(15:25)57
+
+
+getEndTime58
+Q
+Kcom.microsoft.gctoolkit.io.LogFileSegment#stream()Ljava/util/stream/Stream;60
+
+(16:5)-(16:29)61
+
+stream62
+
+java.util.stream.Stream64J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j÷
+M
+59G
+596037 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+61
+
+
+15
+62
+M
+41G
+414237 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+43
+
+
+15
+44
+M
+47G
+474837 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+49
+
+
+15
+50
+
+35
+353637
+M
+27G
+272819 *
+1
+ 
+(!28:5B$
+
+
+11
+12
+
+
+13
+29
+
+
+15
+30
+G
+8B
+8910 *
+1 ( :5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+63
+636424
+M
+51G
+515237 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+53
+
+
+15
+54
+
+22
+222324
+
+31
+313224
+M
+55G
+555637 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+57
+
+
+15
+58
+M
+17G
+171819 *
+1	 	(28:5B$
+
+
+11
+12
+
+
+13
+20
+
+
+15
+21
+
+45
+454624rè
+
+172225*
+1	 	(
+
+172226*
+1	 	(
+
+172226*
+1	 	(
+
+273125*
+1
+ 
+(
+
+273126*
+1
+ 
+(
+
+273126*
+1
+ 
+(!
+
+273133*
+1
+$ 
+(3
+
+273134*
+1
+$ 
+(3
+'
+273538*
+1
+, 
+(32
+
+
+39
+40
+
+273126*
+1
+$ 
+(+
+
+272226*
+1
+4 
+(G
+
+271734*
+1
+4 
+(G
+
+414533*
+1 (	
+
+414526*
+1 (	
+
+472233*
+1 (
+
+472226*
+1 (
+
+596333*
+1 (
+
+596326*
+1 (
+
+592226*
+1 (

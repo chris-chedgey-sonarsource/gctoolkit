@@ -1,0 +1,53 @@
+
+ecom.microsoft.gctoolkit.parser.SurvivorMemoryPoolParser#accepts(Lcom/microsoft/gctoolkit/jvm/Diary;)Z[
+Qparser/src/main/java/com/microsoft/gctoolkit/parser/SurvivorMemoryPoolParser.java9 9("startingBlock*ô
+2:3 :(8±Æ
+:3 :(K
+%1boolean"5com.microsoft.gctoolkit.jvm.Diary#isUnifiedLogging()Z*H
+
+__unknown_file (,
+*
+diary!com.microsoft.gctoolkit.jvm.Diary2isUnifiedLogging()O
+M
+:1 :(K
+%2boolean"__not*+
+
+__unknown_file (
+
+%1boolean*
+1*›
+3: :(Ω∫
+: :(-
+%0boolean";com.microsoft.gctoolkit.jvm.Diary#isTenuringDistribution()Z*H
+
+__unknown_file (,
+*
+diary!com.microsoft.gctoolkit.jvm.Diary2isTenuringDistribution()*
+1
+2*¨
+startingBlock9 9('ù
+ö
+8 8(
+%3"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*H
+
+__unknown_file (,
+*
+diary!com.microsoft.gctoolkit.jvm.Diaryj
+h
+9! 9(&*
+diary!com.microsoft.gctoolkit.jvm.Diary"__annotation*"
+
+__unknown_file (
+
+%3*
+3*!
+1: :(L"
+: :(L
+"":6
+9 9(&*
+diary!com.microsoft.gctoolkit.jvm.DiaryB;9
+7com.microsoft.gctoolkit.parser.SurvivorMemoryPoolParserHX

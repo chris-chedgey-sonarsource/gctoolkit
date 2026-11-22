@@ -1,0 +1,30 @@
+
+acom.microsoft.gctoolkit.time.DateTimeStamp#baseDate()Lcom/microsoft/gctoolkit/time/DateTimeStamp;K
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.javaj  j(("1*§
+1k! k(%U
+S
+k! k(%
+%0java.time.ZonedDateTime"__id*"
+
+__unknown_file (
+""jh
+k k( 0
+%1*com.microsoft.gctoolkit.time.DateTimeStamp"*com.microsoft.gctoolkit.time.DateTimeStamp”
+‘
+k k(,
+%2"Ncom.microsoft.gctoolkit.time.DateTimeStamp#<init>(Ljava/time/ZonedDateTime;D)V*N
+
+__unknown_file (2
+0
+%1*com.microsoft.gctoolkit.time.DateTimeStamp*;
+
+__unknown_file (
+
+%0java.time.ZonedDateTime*"
+
+__unknown_file (
+""">
+k k(-2
+0
+%1*com.microsoft.gctoolkit.time.DateTimeStampB.",
+*com.microsoft.gctoolkit.time.DateTimeStampH

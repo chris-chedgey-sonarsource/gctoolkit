@@ -1,0 +1,183 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218294*java2.B•
+I
+Dapi/src/main/java/com/microsoft/gctoolkit/aggregator/Aggregates.java2
+	
+type3
+	
+MAIN4
+
+package6
+'
+"com.microsoft.gctoolkit.aggregator7
+2
+-com.microsoft.gctoolkit.aggregator.Aggregates9
+
+
+annotation10
+
+access11
+
+public12
+
+
+full-range13
+
+(15:1)-(27:2)14
+
+simple-name15
+
+
+Aggregates16
+$
+java.lang.annotation.Retention17
+
+	ARG_value18
+
+RUNTIME19
+!
+java.lang.annotation.Target20
+
+
+TYPE21
+
+unknown23
+
+annotated by24
+
+
+uses25
+*
+$java.lang.annotation.RetentionPolicy27
+2
+,java.lang.annotation.RetentionPolicy.RUNTIME29
+
+
+references30
+&
+ java.lang.annotation.ElementType33
++
+%java.lang.annotation.ElementType.TYPE35
+l
+fcom.microsoft.gctoolkit.aggregator.Aggregates#value()[Lcom/microsoft/gctoolkit/aggregator/EventSource;37
+
+method38
+
+(26:5)-(26:27)39
+
+value40
+4
+.com.microsoft.gctoolkit.aggregator.EventSource42
+
+returns43J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÎ
+q
+8l
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16R(
+
+17
+
+
+18
+19
+
+20
+
+
+18
+21
+
+31
+312023
+
+32
+323323
+
+28
+282923
+
+22
+221723
+
+26
+262723
+
+34
+343523
+M
+36G
+363738 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+39
+
+
+15
+40
+
+41
+414223rº
+
+82224*
+1 ($
+
+82225*
+1 (
+
+82625*
+1 (
+
+82625*
+1 (#
+
+82830*
+1 (#
+
+83124*
+1 (
+
+83125*
+1 (
+
+83225*
+1	 (
+
+83225*
+1 (
+
+83430*
+1 (
+
+364143*
+1 (
+
+364125*
+1 (

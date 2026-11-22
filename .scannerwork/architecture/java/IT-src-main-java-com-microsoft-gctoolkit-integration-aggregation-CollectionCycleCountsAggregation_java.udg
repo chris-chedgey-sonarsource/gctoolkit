@@ -1,0 +1,150 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219959*java2.B“
+k
+fIT/src/main/java/com/microsoft/gctoolkit/integration/aggregation/CollectionCycleCountsAggregation.java2
+	
+type3
+	
+MAIN4
+
+package6
+4
+/com.microsoft.gctoolkit.integration.aggregation7
+U
+Pcom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsAggregation9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(12:2)14
+
+simple-name15
+&
+ CollectionCycleCountsAggregation16
+4
+.com.microsoft.gctoolkit.aggregator.Aggregation18
+
+unknown19
+
+extends20
+
+Collates22
+
+annotated by23
+&
+ Recovered#typeBindingLCollates;025
+
+
+uses26
+=
+7Recovered#typeBindingLCollectionCycleCountsAggregator;028
+w
+qcom.microsoft.gctoolkit.integration.aggregation.CollectionCycleCountsAggregation#count(LGarbageCollectionTypes;)V30
+
+method31
+
+(10:5)-(10:63)32
+
+count33
+4
+.Recovered#typeBindingLGarbageCollectionTypes;035
+
+	has param36
+
+is type37J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jü
+
+21
+212219
+G
+8B
+8910 *
+1 (7:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+34
+343519
+
+17
+171819
+
+24
+242519
+
+27
+272819
+M
+29G
+293031 *
+1
+ 
+(28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+33rÓ
+
+81720*
+1@ (K
+
+82123*
+1 (1
+
+82426*
+1 (
+
+
+82726*
+1 (*
+
+81726*
+1@ (K
+
+293436*
+1
+  
+(6
+
+293437*
+1
+7 
+(=
+
+293426*
+1
+  
+(6

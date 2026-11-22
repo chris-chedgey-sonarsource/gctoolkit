@@ -1,0 +1,261 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218865*java2.BŸ
+
+P
+Kapi/src/main/java/com/microsoft/gctoolkit/event/zgc/ZGCYoungCollection.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.zgc7
+9
+4com.microsoft.gctoolkit.event.zgc.ZGCYoungCollection9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(23:2)14
+
+simple-name15
+
+ZGCYoungCollection16
++
+%Recovered#typeBindingLZGCCollection;018
+
+unknown19
+
+extends20
+
+
+uses21
+±
+ªcom.microsoft.gctoolkit.event.zgc.ZGCYoungCollection#<init>(Lcom/microsoft/gctoolkit/time/DateTimeStamp;LGarbageCollectionTypes;Lcom/microsoft/gctoolkit/event/GCCause;D)V23
+
+method24
+
+(8:5)-(10:6)25
+0
+*com.microsoft.gctoolkit.time.DateTimeStamp27
+
+	has param28
+4
+.Recovered#typeBindingLGarbageCollectionTypes;030
++
+%com.microsoft.gctoolkit.event.GCCause32
+
+calls33
+
+is type34
+q
+kcom.microsoft.gctoolkit.event.zgc.ZGCYoungCollection#<init>(Lcom/microsoft/gctoolkit/time/DateTimeStamp;D)V36
+
+(12:5)-(14:6)37
+™
+’com.microsoft.gctoolkit.event.zgc.ZGCYoungCollection#<init>(Lcom/microsoft/gctoolkit/time/DateTimeStamp;Lcom/microsoft/gctoolkit/event/GCCause;D)V39
+
+(16:5)-(18:6)40
+Š
+ƒcom.microsoft.gctoolkit.event.zgc.ZGCYoungCollection#<init>(Lcom/microsoft/gctoolkit/time/DateTimeStamp;LGarbageCollectionTypes;D)V42
+
+(20:5)-(22:6)43J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÕ
+G
+8B
+8910 *
+1 ( :5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+22G
+222324 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+16
+
+29
+293019
+M
+38G
+383924 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+16
+M
+35G
+353624 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+37
+
+
+15
+16
+
+26
+262719
+
+17
+171819
+M
+41G
+414224 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+43
+
+
+15
+16
+
+31
+313219r¤
+
+81720*
+1) (6
+
+81721*
+1) (6
+
+222628*
+1 (,
+
+222928*
+18 (N
+
+223128*
+1W (^
+
+22833*
+1 (
+
+222634*
+1- (6
+
+222621*
+1 (,
+
+222934*
+1O (U
+
+222921*
+18 (N
+
+223134*
+1_ (d
+
+223121*
+1W (^
+
+352628*
+1 (,
+
+35833*
+1 (
+
+352634*
+1- (6
+
+352621*
+1 (,
+
+382628*
+1 (,
+
+383128*
+18 (?
+
+38833*
+1 (
+
+382634*
+1- (6
+
+382621*
+1 (,
+
+383134*
+1@ (E
+
+383121*
+18 (?
+
+412628*
+1 (,
+
+412928*
+18 (N
+
+41833*
+1 (
+
+412634*
+1- (6
+
+412621*
+1 (,
+
+412934*
+1O (U
+
+412921*
+18 (N

@@ -1,0 +1,746 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220032*java2.B®
+]
+Xparser/src/main/java/com/microsoft/gctoolkit/parser/UnifiedSurvivorMemoryPoolParser.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.microsoft.gctoolkit.parser7
+C
+>com.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(19:1)-(89:2)14
+
+simple-name15
+%
+UnifiedSurvivorMemoryPoolParser16
+0
+*Recovered#typeBindingLUnifiedGCLogParser;018
+
+unknown19
+
+extends20
+-
+'Recovered#typeBindingLTenuredPatterns;022
+
+
+implements23
+
+
+uses24
+Z
+Tcom.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser.DESIRED_SURVIVOR_SIZE26
+
+field27
+
+private28
+
+(28:5)-(28:204)29
+
+DESIRED_SURVIVOR_SIZE30
+
+GCParseRule32
+
+is type33
+U
+Ocom.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser.AGE_TABLE_HEADER35
+
+(29:5)-(29:160)36
+
+AGE_TABLE_HEADER37
+O
+Icom.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser.AGE_RECORD39
+
+(30:5)-(30:148)40
+
+
+AGE_RECORD41
+U
+Ocom.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser.forwardReference43
+
+(32:5)-(32:52)44
+
+forwardReference45
+
+SurvivorRecord47
+U
+Ocom.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser.ageDataCollected49
+
+(33:5)-(33:46)50
+
+ageDataCollected51
+N
+Hcom.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser#<init>()V53
+
+method54
+
+(35:5)-(35:48)55
+
+calls56
+d
+^com.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser#eventsProduced()Ljava/util/Set;58
+
+(37:5)-(40:6)59
+
+eventsProduced60
+
+java.lang.Override61
+
+java.util.Set63
+
+returns64
+
+annotated by66
+)
+#Recovered#typeBindingLEventSource;068
+
+
+references69
+9
+3java.util.Set#of(Ljava/lang/Object;)Ljava/util/Set;71
+`
+Zcom.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser#getName()Ljava/lang/String;73
+
+(42:5)-(44:6)74
+
+getName75
+
+java.lang.String77
+a
+[com.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser#process(Ljava/lang/String;)V79
+
+	protected80
+
+(46:5)-(74:6)81
+
+process82
+
+	has param83
+(
+"Recovered#typeBindingLGCLogTrace;085
+2
+,java.lang.String#equals(Ljava/lang/Object;)Z87
+Y
+Scom.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser#publish(LJVMEvent;)V89
+V
+Pcom.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser#accepts(LDiary;)Z91
+
+(76:5)-(79:6)92
+
+accepts93
+#
+Recovered#typeBindingLDiary;095
+b
+\com.microsoft.gctoolkit.parser.UnifiedSurvivorMemoryPoolParser#publishTo(LJVMEventChannel;)V97
+
+(81:5)-(84:6)98
+
+	publishTo99
+.
+'Recovered#typeBindingLJVMEventChannel;0101
+
+UnifiedGCLogParser103
+
+(86:5)-(88:6)104
+
+publish105
+'
+ Recovered#typeBindingLJVMEvent;0107
+2
++com.microsoft.gctoolkit.message.ChannelName109
+U
+Ncom.microsoft.gctoolkit.message.ChannelName.SURVIVOR_MEMORY_POOL_PARSER_OUTBOX111J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j‚
+G
+8B
+8910 *
+1 (-:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+65
+656119
+U
+96O
+969754 *
+1R R(28:5B$
+
+
+11
+12
+
+
+13
+98
+
+
+15
+99R
+
+61
+U
+57O
+575854 *
+1& &(+28:5B$
+
+
+11
+12
+
+
+13
+59
+
+
+15
+60R
+
+61
+
+31
+313219
+
+46
+464719
+O
+88I
+888954 *
+1V V(28:5B&
+
+
+11
+28
+
+13
+104
+
+15
+105
+M
+25G
+252627 *
+1 (.28:5B$
+
+
+11
+28
+
+
+13
+29
+
+
+15
+30
+M
+52G
+525354 *
+1# #(+28:5B$
+
+
+11
+12
+
+
+13
+55
+
+
+15
+16
+M
+34G
+343527 *
+1 ()28:5B$
+
+
+11
+28
+
+
+13
+36
+
+
+15
+37
+
+102
+10210319
+
+106
+10610719
+M
+42G
+424327 *
+1   (,28:5B$
+
+
+11
+28
+
+
+13
+44
+
+
+15
+45
+M
+48G
+484927 *
+1! !(%28:5B$
+
+
+11
+28
+
+
+13
+50
+
+
+15
+51
+
+76
+767719
+
+21
+212219
+
+67
+676819
+
+108
+10810919
+U
+78O
+787954 *
+1/ /(28:5B$
+
+
+11
+80
+
+
+13
+81
+
+
+15
+82R
+
+61
+
+62
+626319
+M
+72G
+727354 *
+1* *(28:5B$
+
+
+11
+12
+
+
+13
+74
+
+
+15
+75
+
+94
+949519
+
+84
+848519
+
+17
+171819
+M
+38G
+383927 *
+1 (#28:5B$
+
+
+11
+28
+
+
+13
+40
+
+
+15
+41
+
+70
+707154
+
+86
+868754
+U
+90O
+909154 *
+1M M(28:5B$
+
+
+11
+12
+
+
+13
+92
+
+
+15
+93R
+
+61
+
+100
+10010119
+
+110
+11011119rÀ
+
+81720*
+16 (H
+
+82123*
+1T (c
+
+81724*
+16 (H
+
+82124*
+1T (c
+
+253133*
+1 (
+
+253124*
+1 (
+
+253124*
+1 (.
+
+343133*
+1 (
+
+343124*
+1 (
+
+343124*
+1 ()
+
+383133*
+1 (
+
+383124*
+1 (
+
+383124*
+1 (#
+
+424633*
+1   (
+
+424624*
+1   (
+
+424624*
+1   (,
+
+52856*
+1# #(+
+
+576264*
+1& &(
+
+576566*
+1% %(
+
+576524*
+1% %(
+
+576224*
+1& &(
+
+576724*
+1& &(
+
+576264*
+1' '(
+
+576269*
+1' '(
+
+577056*
+1' '(
+
+727664*
+1* *(
+
+727624*
+1* *(
+
+787683*
+1/ /("
+
+786566*
+1. .(
+
+786524*
+1. .(
+
+787633*
+1/# /((
+
+787624*
+1/ /("
+
+788433*
+10 0(
+
+788424*
+10	 0(
+
+782569*
+12 2(+
+
+783124*
+12 2(+
+
+782569*
+12 2(+
+
+784624*
+13 3(
+
+784269*
+13 3(
+
+783469*
+14 4(-
+
+783124*
+14 4(-
+
+783469*
+14 4(-
+
+783869*
+16 6('
+
+783124*
+16 6('
+
+783869*
+16 6('
+
+784624*
+17 7(!
+
+784269*
+17 7(!
+
+784269*
+18 8(!
+
+784624*
+18 8(!
+
+784269*
+18 8(!
+
+784869*
+19 9(!
+
+787669*
+1; ;( 
+
+788656*
+1; ;( 
+
+784624*
+1< <(!
+
+784269*
+1< <(!
+
+78869*
+1= =(
+
+788856*
+1= =(
+
+784624*
+1= =()
+
+784269*
+1= =()
+
+78869*
+1> >(
+
+788856*
+1> >(
+
+784624*
+1? ?($
+
+784269*
+1? ?($
+
+784869*
+1?0 ?(@
+
+78869*
+1@ @(
+
+788856*
+1@ @(
+
+784624*
+1@ @(%
+
+784269*
+1@ @(%
+
+784624*
+1A A(
+
+784269*
+1A A(
+
+784869*
+1B B(
+
+784624*
+1D D(!
+
+784269*
+1D D(!
+
+78869*
+1E E(
+
+788856*
+1E E(
+
+784624*
+1E E()
+
+784269*
+1E E()
+
+784624*
+1F F(!
+
+784269*
+1F F(!
+
+784869*
+1G G(!
+
+909483*
+1M M(!
+
+906566*
+1L L(
+
+906524*
+1L L(
+
+909433*
+1M" M('
+
+909424*
+1M M(!
+
+9610083*
+1R R(*
+
+966566*
+1Q Q(
+
+966524*
+1Q Q(
+
+9610033*
+1R+ R(.
+
+9610024*
+1R R(*
+
+96869*
+1S	 S(
+
+9610224*
+1S	 S(
+
+96869*
+1S	 S(
+
+8810683*
+1V V("
+
+8810633*
+1V# V((
+
+8810624*
+1V V("
+
+88869*
+1W	 W(
+
+8810224*
+1W	 W(
+
+88869*
+1W	 W(
+
+8810824*
+1W W("
+
+8810824*
+1W# W(E
+
+8811069*
+1W# W(E

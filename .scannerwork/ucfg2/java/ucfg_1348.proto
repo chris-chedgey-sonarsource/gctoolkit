@@ -1,0 +1,212 @@
+
+Ucom.microsoft.gctoolkit.io.RotatingGCLogFile#streamZipFile()Ljava/util/stream/Stream;M
+Capi/src/main/java/com/microsoft/gctoolkit/io/RotatingGCLogFile.javaX X(("8*Â
+4h h()¥
+¢
+h h()"
+%19java.util.function.Consumer"__declareFunction*_
+
+__unknown_file (CA
+?__sonar_lambda_102$com.microsoft.gctoolkit.io.RotatingGCLogFileƒ€
+^ h(*
+%20void"?java.util.stream.Stream#forEach(Ljava/util/function/Consumer;)V*<
+
+__unknown_file ( 
+
+%18java.util.stream.Stream*@
+
+__unknown_file ($
+"
+%19java.util.function.Consumer2&forEach(Ljava/util/function/Consumer;)*
+1*ï
+5g g(,¦
+£
+g g(,#
+%17java.util.function.Predicate"__declareFunction*_
+
+__unknown_file (CA
+?__sonar_lambda_101$com.microsoft.gctoolkit.io.RotatingGCLogFile¯¬
+^ g(-
+%18java.util.stream.Stream"Wjava.util.stream.Stream#filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;*<
+
+__unknown_file ( 
+
+%16java.util.stream.Stream*A
+
+__unknown_file (%
+#
+%17java.util.function.Predicate2&filter(Ljava/util/function/Predicate;)*
+4*å
+6` f(¥
+¢
+` f("
+%12java.util.function.Function"__declareFunction*_
+
+__unknown_file (CA
+?__sonar_lambda_100$com.microsoft.gctoolkit.io.RotatingGCLogFile¦£
+^ f(
+%16java.util.stream.Stream"Sjava.util.stream.Stream#map(Ljava/util/function/Function;)Ljava/util/stream/Stream;*<
+
+__unknown_file ( 
+
+%11java.util.stream.Stream*@
+
+__unknown_file ($
+"
+%12java.util.function.Function2"map(Ljava/util/function/Function;)*
+5*¿
+7^ ^(¨¥
+^ _(
+%11java.util.stream.Stream"6java.util.Collection#stream()Ljava/util/stream/Stream;*7
+
+__unknown_file (
+
+entriesjava.util.List2stream()*
+6*¬
+8Y& Y(*@>
+Y Y(%
+%0java.util.zip.ZipFile"java.util.zip.ZipFile¥
+¢
+Y Y(4
+%1"1java.util.zip.ZipFile#<init>(Ljava/lang/String;)V*9
+
+__unknown_file (
+
+%0java.util.zip.ZipFile*"
+
+__unknown_file (
+""o
+m
+Y Y(5 
+zipFilejava.util.zip.ZipFile"__id*9
+
+__unknown_file (
+
+%0java.util.zip.ZipFile¯¬
+Z! Z(1
+%2java.util.stream.Stream"7java.util.zip.ZipFile#stream()Ljava/util/stream/Stream;*>
+
+__unknown_file ("
+ 
+zipFilejava.util.zip.ZipFile2stream()¤
+¡
+Z9 Z(V"
+%3java.util.function.Predicate"__declareFunction*^
+
+__unknown_file (B@
+>__sonar_lambda_99$com.microsoft.gctoolkit.io.RotatingGCLogFile¬©
+Z! Z(W
+%6java.util.stream.Stream"Wjava.util.stream.Stream#filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;*;
+
+__unknown_file (
+
+%2java.util.stream.Stream*@
+
+__unknown_file ($
+"
+%3java.util.function.Predicate2&filter(Ljava/util/function/Predicate;)®
+«
+Z` Z(s 
+%7java.util.stream.Collector"@java.util.stream.Collectors#toList()Ljava/util/stream/Collector;*;
+
+__unknown_file ("
+java.util.stream.Collectors˜•
+Z! Z(t
+%8java.util.List"Ojava.util.stream.Stream#collect(Ljava/util/stream/Collector;)Ljava/lang/Object;*;
+
+__unknown_file (
+
+%6java.util.stream.Stream*>
+
+__unknown_file ("
+ 
+%7java.util.stream.Collector2%collect(Ljava/util/stream/Collector;)a
+_
+Z Z(u
+entriesjava.util.List"__id*2
+
+__unknown_file (
+
+%8java.util.List64
+[* [(2
+%9java.util.Vector"java.util.Vectore
+c
+[& [(4
+%10"java.util.Vector#<init>()V*4
+
+__unknown_file (
+
+%9java.util.Vectore
+c
+[ [(5
+streamsjava.util.Vector"__id*4
+
+__unknown_file (
+
+%9java.util.Vector*
+7*ú
+
+1mJ m(Q¦£
+mJ m(\
+%22java.util.Enumeration"2java.util.Vector#elements()Ljava/util/Enumeration;*9
+
+__unknown_file (
+
+streamsjava.util.Vector2
+elements()MK
+m6 m(I"
+%23java.io.SequenceInputStream"java.io.SequenceInputStreamÐ
+Í
+m2 m(]
+%24"<java.io.SequenceInputStream#<init>(Ljava/util/Enumeration;)V*@
+
+__unknown_file ($
+"
+%23java.io.SequenceInputStream*:
+
+__unknown_file (
+
+%22java.util.Enumeration‰
+†
+m m(^2
+sequenceInputStreamjava.io.SequenceInputStream"__id*@
+
+__unknown_file ($
+"
+%23java.io.SequenceInputStreamIG
+o& o(7 
+%25java.io.InputStreamReader"java.io.InputStreamReaderà
+Ý
+o" o(L
+%26"8java.io.InputStreamReader#<init>(Ljava/io/InputStream;)V*>
+
+__unknown_file ("
+ 
+%25java.io.InputStreamReader*P
+
+__unknown_file (4
+2
+sequenceInputStreamjava.io.SequenceInputStreamCA
+o o(!
+%27java.io.BufferedReader"java.io.BufferedReaderÃ
+À
+o o(M
+%28"0java.io.BufferedReader#<init>(Ljava/io/Reader;)V*;
+
+__unknown_file (
+
+%27java.io.BufferedReader*>
+
+__unknown_file ("
+ 
+%25java.io.InputStreamReader¬©
+o o(U
+%29java.util.stream.Stream"7java.io.BufferedReader#lines()Ljava/util/stream/Stream;*;
+
+__unknown_file (
+
+%27java.io.BufferedReader2lines()",
+o o(V 
+
+%29java.util.stream.StreamB0.
+,com.microsoft.gctoolkit.io.RotatingGCLogFileh

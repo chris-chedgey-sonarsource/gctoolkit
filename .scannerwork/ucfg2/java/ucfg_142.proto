@@ -1,0 +1,27 @@
+
+Mcom.microsoft.gctoolkit.io.GCLogFileSegment#stream()Ljava/util/stream/Stream;L
+Bapi/src/main/java/com/microsoft/gctoolkit/io/GCLogFileSegment.javaq q( "4*:
+3s s(%"+
+s s(%
+
+%1java.util.stream.Stream*Å
+4s s(Ñ
+Å
+s s(#
+%0java.nio.file.Path"__id*U
+
+__unknown_file (9*7-
++com.microsoft.gctoolkit.io.GCLogFileSegment"
+path„
+‡
+s s($
+%1java.util.stream.Stream"Hjava.nio.file.Files#lines(Ljava/nio/file/Path;)Ljava/util/stream/Stream;*3
+
+__unknown_file ("
+java.nio.file.Files*6
+
+__unknown_file (
+
+%0java.nio.file.Path*
+3B/-
++com.microsoft.gctoolkit.io.GCLogFileSegmentH

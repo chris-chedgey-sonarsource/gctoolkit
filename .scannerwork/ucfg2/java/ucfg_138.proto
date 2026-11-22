@@ -1,0 +1,25 @@
+
+Ncom.microsoft.gctoolkit.io.GCLogFileSegment#getSegmentName()Ljava/lang/String;L
+Bapi/src/main/java/com/microsoft/gctoolkit/io/GCLogFileSegment.java: :( "1* 
+1; ;(ÊÇ
+; ;(
+%0java.nio.file.Path"Icom.microsoft.gctoolkit.io.GCLogFileSegment#getPath()Ljava/nio/file/Path;*K
+
+__unknown_file (/-
++com.microsoft.gctoolkit.io.GCLogFileSegment2	getPath()Ž‹
+; ;(!
+%1java.io.File")java.nio.file.Path#toFile()Ljava/io/File;*6
+
+__unknown_file (
+
+%0java.nio.file.Path2toFile()Œ‰
+; ;(+
+%2java.lang.String"(java.io.File#getName()Ljava/lang/String;*0
+
+__unknown_file (
+
+%1java.io.File2	getName()"$
+; ;(,
+
+%2java.lang.StringB/-
++com.microsoft.gctoolkit.io.GCLogFileSegmentH

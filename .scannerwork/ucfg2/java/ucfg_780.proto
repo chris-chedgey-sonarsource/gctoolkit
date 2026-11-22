@@ -1,0 +1,29 @@
+
+^com.microsoft.gctoolkit.parser.collection.RuleSet#remove(Ljava/lang/Object;)Ljava/lang/Object;U
+Kparser/src/main/java/com/microsoft/gctoolkit/parser/collection/RuleSet.javaS S("startingBlock*†
+startingBlockS S(Š
+‡
+R R(
+%0"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*5
+
+__unknown_file (
+
+keyjava.lang.ObjectW
+U
+S S(
+keyjava.lang.Object"__annotation*"
+
+__unknown_file (
+
+%0*
+1*!
+1T T("
+T T(
+"":#
+S S(
+keyjava.lang.ObjectB53
+1com.microsoft.gctoolkit.parser.collection.RuleSetH

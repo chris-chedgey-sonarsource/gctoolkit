@@ -1,0 +1,462 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218885*java2.Bº
+Y
+Tparser/src/main/java/com/microsoft/gctoolkit/parser/unified/UnifiedLoggingLevel.java2
+	
+type3
+	
+MAIN4
+
+package6
++
+&com.microsoft.gctoolkit.parser.unified7
+?
+:com.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel9
+
+
+enum10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(40:2)14
+
+simple-name15
+
+UnifiedLoggingLevel16
+á
+Äcom.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel#values()[Lcom/microsoft/gctoolkit/parser/unified/UnifiedLoggingLevel;18
+
+method19
+
+values20
+ô
+ícom.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel#valueOf(Ljava/lang/String;)Lcom/microsoft/gctoolkit/parser/unified/UnifiedLoggingLevel;22
+
+valueOf23
+F
+@com.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel.trace25
+
+field26
+
+(7:5)-(7:20)27
+
+trace28
+
+calls29
+F
+@com.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel.debug31
+
+(8:5)-(8:20)32
+
+debug33
+E
+?com.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel.info35
+
+(9:5)-(9:18)36
+
+
+info37
+H
+Bcom.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel.warning39
+
+(10:5)-(10:24)40
+
+warning41
+F
+@com.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel.error43
+
+(11:5)-(11:20)44
+
+error45
+F
+@com.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel.label47
+
+private48
+
+(13:5)-(13:32)49
+
+label50
+
+java.lang.String52
+
+unknown53
+
+is type54
+
+
+uses55
+o
+icom.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel#<init>(Ljava/lang/String;ILjava/lang/String;)V57
+
+(15:5)-(17:6)58
+
+	has param59
+
+
+references60
+]
+Wcom.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel#getLabel()Ljava/lang/String;62
+
+(19:5)-(21:6)63
+
+getLabel64
+
+returns65
+î
+çcom.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel#isLessThanOrEqualTo(Lcom/microsoft/gctoolkit/parser/unified/UnifiedLoggingLevel;)Z67
+
+(27:5)-(29:6)68
+
+isLessThanOrEqualTo69
+
+java.lang.Enum71
+1
++java.lang.Enum#compareTo(Ljava/lang/Enum;)I73
+ó
+êcom.microsoft.gctoolkit.parser.unified.UnifiedLoggingLevel#isGreaterThanOrEqualTo(Lcom/microsoft/gctoolkit/parser/unified/UnifiedLoggingLevel;)Z75
+
+(36:5)-(38:6)76
+
+isGreaterThanOrEqualTo77J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÂ
+A
+30;
+303126 *
+1 (
+28:5B
+
+
+13
+32
+
+
+15
+33
+A
+38;
+383926 *
+1
+ 
+(28:5B
+
+
+13
+40
+
+
+15
+41
+M
+61G
+616219 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+63
+
+
+15
+64
+M
+56G
+565719 *
+1 (28:5B$
+
+
+11
+48
+
+
+13
+58
+
+
+15
+16
+A
+17;
+171819 *
+1 ( 28:5B
+
+
+13
+14
+
+
+15
+20
+A
+24;
+242526 *
+1 (
+28:5B
+
+
+13
+27
+
+
+15
+28
+A
+34;
+343526 *
+1	 	(	28:5B
+
+
+13
+36
+
+
+15
+37
+
+70
+707153
+M
+46G
+464726 *
+1 (28:5B$
+
+
+11
+48
+
+
+13
+49
+
+
+15
+50
+G
+8B
+8910 *
+1 ( :5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+66G
+666719 *
+1 ('28:5B$
+
+
+11
+12
+
+
+13
+68
+
+
+15
+69
+A
+21;
+212219 *
+1 ( 28:5B
+
+
+13
+14
+
+
+15
+23
+
+72
+727319
+A
+42;
+424326 *
+1 (
+28:5B
+
+
+13
+44
+
+
+15
+45
+
+51
+515253
+M
+74G
+747519 *
+1$ $(*28:5B$
+
+
+11
+12
+
+
+13
+76
+
+
+15
+77r∫
+
+24829*
+1 (
+
+
+24829*
+1 (
+
+
+30829*
+1 (
+
+
+30829*
+1 (
+
+
+34829*
+1	 	(	
+
+34829*
+1	 	(	
+
+38829*
+1
+ 
+(
+
+38829*
+1
+ 
+(
+
+42829*
+1 (
+
+
+42829*
+1 (
+
+
+465154*
+1 (
+
+465155*
+1 (
+
+465155*
+1 (
+
+565159*
+1 (
+
+56829*
+1 (
+
+565154*
+1  (%
+
+565155*
+1 (
+
+56855*
+1	 (
+
+56860*
+1	 (
+
+565155*
+1 (
+
+564660*
+1 (
+
+615165*
+1 (
+
+615155*
+1 (
+
+615155*
+1 (
+
+614660*
+1 (
+
+66859*
+1( (;
+
+66854*
+1< (A
+
+66855*
+1( (;
+
+667060*
+1 (
+
+667229*
+1 (
+
+66860*
+1 (
+
+66855*
+1 (
+
+66860*
+1 (
+
+74859*
+1$+ $(>
+
+74854*
+1$? $(D
+
+74855*
+1$+ $(>
+
+747060*
+1% %(
+
+747229*
+1% %(
+
+74860*
+1% %(
+
+74855*
+1% %(
+
+74860*
+1% %(

@@ -1,0 +1,282 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217718*java2.BÀ
+Y
+Tapi/src/main/java/com/microsoft/gctoolkit/event/generational/CMSConcurrentEvent.java2
+	
+type3
+	
+MAIN4
+
+package6
+/
+*com.microsoft.gctoolkit.event.generational7
+B
+=com.microsoft.gctoolkit.event.generational.CMSConcurrentEvent9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(9:1)-(28:2)14
+
+simple-name15
+
+CMSConcurrentEvent16
+1
++Recovered#typeBindingLGenerationalGCEvent;018
+
+unknown19
+
+extends20
+9
+3com.microsoft.gctoolkit.event.generational.CMSPhase22
+
+
+implements23
+
+
+uses24
+K
+Ecom.microsoft.gctoolkit.event.generational.CMSConcurrentEvent.cpuTime26
+
+field27
+
+private28
+
+(11:5)-(11:28)29
+
+cpuTime30
+Q
+Kcom.microsoft.gctoolkit.event.generational.CMSConcurrentEvent.wallClockTime32
+
+(12:5)-(12:34)33
+
+wallClockTime34
+ü
+òcom.microsoft.gctoolkit.event.generational.CMSConcurrentEvent#<init>(LDateTimeStamp;Lcom/microsoft/gctoolkit/event/GarbageCollectionTypes;LGCCause;DDD)V36
+
+method37
+
+	protected38
+
+(14:5)-(18:6)39
++
+%Recovered#typeBindingLDateTimeStamp;041
+
+	has param42
+:
+4com.microsoft.gctoolkit.event.GarbageCollectionTypes44
+%
+Recovered#typeBindingLGCCause;046
+
+calls47
+
+is type48
+
+
+references49
+Q
+Kcom.microsoft.gctoolkit.event.generational.CMSConcurrentEvent#getCpuTime()D51
+
+(20:5)-(22:6)52
+
+
+getCpuTime53
+W
+Qcom.microsoft.gctoolkit.event.generational.CMSConcurrentEvent#getWallClockTime()D55
+
+(24:5)-(26:6)56
+
+getWallClockTime57J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j∏
+M
+25G
+252627 *
+1 (28:5B$
+
+
+11
+28
+
+
+13
+29
+
+
+15
+30
+M
+54G
+545537 *
+1 (#28:5B$
+
+
+11
+12
+
+
+13
+56
+
+
+15
+57
+
+43
+434419
+
+45
+454619
+G
+8B
+8910 *
+1	 	():5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+17
+171819
+M
+50G
+505137 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+53
+M
+31G
+313227 *
+1 (!28:5B$
+
+
+11
+28
+
+
+13
+33
+
+
+15
+34
+
+21
+212219
+M
+35G
+353637 *
+1 (!28:5B$
+
+
+11
+38
+
+
+13
+39
+
+
+15
+16
+
+40
+404119r…
+
+81720*
+1	2 	(E
+
+82123*
+1	Q 	(Y
+
+81724*
+1	2 	(E
+
+82124*
+1	Q 	(Y
+
+354042*
+1" (/
+
+354342*
+1; (Q
+
+354542*
+1X (_
+
+35847*
+1 (!
+
+354048*
+10 (9
+
+354024*
+1" (/
+
+354348*
+1R (V
+
+354324*
+1; (Q
+
+354548*
+1` (e
+
+354524*
+1X (_
+
+35824*
+1	 (
+
+35849*
+1	 (
+
+352549*
+1 (
+
+35824*
+1	 (
+
+35849*
+1	 (
+
+353149*
+1 (
+
+502549*
+1 (
+
+543149*
+1 (

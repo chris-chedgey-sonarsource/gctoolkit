@@ -1,0 +1,266 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219733*java2.B∞	
+W
+Rparser/src/main/java/com/microsoft/gctoolkit/parser/unified/UnifiedGCLogTrace.java2
+	
+type3
+	
+MAIN4
+
+package6
++
+&com.microsoft.gctoolkit.parser.unified7
+=
+8com.microsoft.gctoolkit.parser.unified.UnifiedGCLogTrace9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(8:1)-(27:2)14
+
+simple-name15
+
+UnifiedGCLogTrace16
+F
+@com.microsoft.gctoolkit.parser.unified.UnifiedGCLogTrace.matcher18
+
+field19
+
+private20
+
+(10:5)-(10:35)21
+
+matcher22
+
+java.util.regex.Matcher24
+
+unknown25
+
+is type26
+
+
+uses27
+a
+[com.microsoft.gctoolkit.parser.unified.UnifiedGCLogTrace#<init>(Ljava/util/regex/Matcher;)V29
+
+method30
+
+(12:5)-(14:6)31
+
+	has param32
+
+calls33
+
+
+references34
+W
+Qcom.microsoft.gctoolkit.parser.unified.UnifiedGCLogTrace#get(I)Ljava/lang/String;36
+
+(16:5)-(18:6)37
+	
+get38
+
+java.lang.String40
+
+returns41
+8
+2java.util.regex.Matcher#group(I)Ljava/lang/String;43
+M
+Gcom.microsoft.gctoolkit.parser.unified.UnifiedGCLogTrace#getInteger(I)I45
+
+(20:5)-(22:6)46
+
+
+getInteger47
+L
+Fcom.microsoft.gctoolkit.parser.unified.UnifiedGCLogTrace#getDouble(I)D49
+
+(24:5)-(26:6)50
+
+	getDouble51J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jê
+
+23
+232425
+M
+44G
+444530 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+46
+
+
+15
+47
+M
+48G
+484930 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+50
+
+
+15
+51
+M
+17G
+171819 *
+1
+ 
+("28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+M
+35G
+353630 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+37
+
+
+15
+38
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+39
+394025
+
+42
+424330
+M
+28G
+282930 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+31
+
+
+15
+16r˛
+
+172326*
+1
+ 
+(
+
+172327*
+1
+ 
+(
+
+172327*
+1
+ 
+("
+
+282332*
+1 (%
+
+28833*
+1 (
+
+282326*
+1& (-
+
+282327*
+1 (%
+
+28827*
+1	 (
+
+28834*
+1	 (
+
+282327*
+1 (
+
+281734*
+1 (
+
+353941*
+1 (
+
+353927*
+1 (
+
+353941*
+1 (
+
+352334*
+1 (
+
+354233*
+1 (
+
+351734*
+1 (
+
+352327*
+1 (
+
+351734*
+1 (

@@ -1,0 +1,55 @@
+
+Mcom.microsoft.gctoolkit.time.DateTimeStamp#ageFromString(Ljava/lang/String;)DK
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.java7 7('"3*o
+28* 8(;D
+B
+8* 8(;
+%1double"__id*"
+
+__unknown_file (
+"""
+8# 8(<
+
+%1double*
+38 8(~
+|
+8 8(!
+%0boolean"	__compare*
+8 8(
+==*.
+8 8("
+ 
+doubleFormatjava.lang.String*
+8 8(!
+""*
+1
+2*©
+19 9(ÄÁ
+9" 9(?
+%2java.lang.String"\java.lang.String#replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;*>
+
+__unknown_file ("
+ 
+doubleFormatjava.lang.String*!
+
+__unknown_file (
+,*!
+
+__unknown_file (
+.29replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)¶
+³
+9 9(@
+%3double"1java.lang.Double#parseDouble(Ljava/lang/String;)D*0
+
+__unknown_file ("
+java.lang.Double*4
+
+__unknown_file (
+
+%2java.lang.String"
+9 9(A
+
+%3double:,
+7( 7(; 
+doubleFormatjava.lang.StringB.",
+*com.microsoft.gctoolkit.time.DateTimeStampX

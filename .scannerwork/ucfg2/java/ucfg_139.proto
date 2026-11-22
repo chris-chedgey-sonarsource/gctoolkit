@@ -1,0 +1,24 @@
+
+;com.microsoft.gctoolkit.io.GCLogFileSegment#getStartTime()DL
+Bapi/src/main/java/com/microsoft/gctoolkit/io/GCLogFileSegment.javaH H("4*!
+2K K(,"
+K K(,
+""*Š
+3K K(t
+r
+K K(
+%1"__id*Z
+
+__unknown_file (>*<-
++com.microsoft.gctoolkit.io.GCLogFileSegment"
+	startTime*
+2*È
+4J J(±
+®
+J J( 
+%0"Ocom.microsoft.gctoolkit.io.GCLogFileSegment#ageOfJVMAtLogStart()LDateTimeStamp;*K
+
+__unknown_file (/-
++com.microsoft.gctoolkit.io.GCLogFileSegment*
+3B/-
++com.microsoft.gctoolkit.io.GCLogFileSegmentHX

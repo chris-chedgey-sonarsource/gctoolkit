@@ -1,0 +1,15 @@
+
+Ncom.microsoft.gctoolkit.event.jvm.Safepoint#getVmOperation()Ljava/lang/String;L
+Bapi/src/main/java/com/microsoft/gctoolkit/event/jvm/Safepoint.java1 1( "1*¿
+12 2(‰
+†
+2 2(
+%0java.lang.String"__id*\
+
+__unknown_file (@*>-
++com.microsoft.gctoolkit.event.jvm.Safepoint"
+vmOperation"$
+2 2(
+
+%0java.lang.StringB/-
++com.microsoft.gctoolkit.event.jvm.SafepointH

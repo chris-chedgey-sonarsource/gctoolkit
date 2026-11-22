@@ -1,0 +1,27 @@
+
+zcom.microsoft.gctoolkit.event.g1gc.G1Trap#getGarbageCollectionType()Lcom/microsoft/gctoolkit/event/GarbageCollectionTypes;J
+@api/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1Trap.javaC" C(:"1*³
+1D D(<:
+D D(
+%0java.lang.Exception"java.lang.Exceptionj
+h
+D D(
+%1"java.lang.Exception#<init>()V*7
+
+__unknown_file (
+
+%0java.lang.Exceptionå
+â
+D D(
+
+%2void"Fcom.microsoft.gctoolkit.event.g1gc.G1Trap#trap(Ljava/lang/Exception;)V*I
+
+__unknown_file (-+
+)com.microsoft.gctoolkit.event.g1gc.G1Trap*7
+
+__unknown_file (
+
+%0java.lang.Exception"
+E E(0
+""B-+
+)com.microsoft.gctoolkit.event.g1gc.G1TrapH

@@ -1,0 +1,97 @@
+
+ncom.microsoft.gctoolkit.parser.collection.MRUQueue#put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;V
+Lparser/src/main/java/com/microsoft/gctoolkit/parser/collection/MRUQueue.java7 7("startingBlock*°
+startingBlock7 7( z
+x
+6 6(
+%4"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*&
+
+__unknown_file (
+
+
+keyKH
+F
+7 7(
+keyK"__annotation*"
+
+__unknown_file (
+
+%4|
+z
+6 6(
+%5"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*(
+
+__unknown_file (
+
+
+valueVJ
+H
+7 7(
+
+valueV"__annotation*"
+
+__unknown_file (
+
+%5*
+1*À
+18 8(
+Š
+8 8(
+%0java.util.HashMap"__id*_
+
+__unknown_file (C*A4
+2com.microsoft.gctoolkit.parser.collection.MRUQueue"	
+entries©
+¦
+8 8(
+%1V"__mapSet*5
+
+__unknown_file (
+
+%0java.util.HashMap*&
+
+__unknown_file (
+
+
+keyK*(
+
+__unknown_file (
+
+
+valueV
+Š
+9 9(
+%2java.util.LinkedList"__id*\
+
+__unknown_file (@*>4
+2com.microsoft.gctoolkit.parser.collection.MRUQueue"
+keysÊÇ
+9 9(
+%3boolean"/java.util.LinkedList#offer(Ljava/lang/Object;)Z*8
+
+__unknown_file (
+
+%2java.util.LinkedList*&
+
+__unknown_file (
+
+
+keyK2offer(Ljava/lang/Object;)"
+: :(
+
+
+valueV:
+7 7(
+keyK:
+7 7(
+
+valueVB64
+2com.microsoft.gctoolkit.parser.collection.MRUQueueH

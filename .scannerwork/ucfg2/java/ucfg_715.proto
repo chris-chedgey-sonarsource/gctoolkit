@@ -1,0 +1,22 @@
+
+Fcom.microsoft.gctoolkit.io.FileDataSource#toString()Ljava/lang/String;J
+@api/src/main/java/com/microsoft/gctoolkit/io/FileDataSource.java5 5("1*‘
+16 6(Å
+
+6 6(
+%0java.nio.file.Path"__id*S
+
+__unknown_file (7*5+
+)com.microsoft.gctoolkit.io.FileDataSource"
+pathöó
+6 6(
+%1java.lang.String"/java.nio.file.Path#toString()Ljava/lang/String;*6
+
+__unknown_file (
+
+%0java.nio.file.Path2
+toString()"$
+6 6(
+
+%1java.lang.StringB-+
+)com.microsoft.gctoolkit.io.FileDataSourceH

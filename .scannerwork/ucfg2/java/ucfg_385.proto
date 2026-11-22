@@ -1,0 +1,39 @@
+
+9com.microsoft.gctoolkit.io.LogFileMetadata#isPlainText()ZK
+Aapi/src/main/java/com/microsoft/gctoolkit/io/LogFileMetadata.javaW W("1*—
+1X X(¬
+©
+X X(;
+%05com.microsoft.gctoolkit.io.LogFileMetadata$FileFormat"__id*Z
+
+__unknown_file (>*<,
+*com.microsoft.gctoolkit.io.LogFileMetadata"
+
+fileFormats
+q
+X X(';
+%15com.microsoft.gctoolkit.io.LogFileMetadata$FileFormat"__id*"
+
+__unknown_file (
+""s
+q
+X X(1;
+%25com.microsoft.gctoolkit.io.LogFileMetadata$FileFormat"__id*"
+
+__unknown_file (
+""Ñ
+Î
+X X(1
+%3boolean"	__compare*
+X X(
+==*I
+X X(=
+;
+%05com.microsoft.gctoolkit.io.LogFileMetadata$FileFormat*I
+X X(1=
+;
+%25com.microsoft.gctoolkit.io.LogFileMetadata$FileFormat"
+X X(2
+
+%3booleanB.,
+*com.microsoft.gctoolkit.io.LogFileMetadataHX

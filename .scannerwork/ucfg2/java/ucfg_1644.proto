@@ -1,0 +1,23 @@
+
+E__sonar_lambda_124$com.microsoft.gctoolkit.io.RotatingLogFileMetadataS
+Iapi/src/main/java/com/microsoft/gctoolkit/io/RotatingLogFileMetadata.java2 2(?"1*…
+12) 2(1‡„
+2) 2(?
+%4boolean"%java.util.zip.ZipEntry#isDirectory()Z*3
+
+__unknown_file (
+
+zipEntry	!capture!2isDirectory()O
+M
+2( 2(?
+%5boolean"__not*+
+
+__unknown_file (
+
+%4boolean"
+2( 2(?
+
+%5boolean:!
+2 2($
+zipEntry	!capture!B64
+2com.microsoft.gctoolkit.io.RotatingLogFileMetadata

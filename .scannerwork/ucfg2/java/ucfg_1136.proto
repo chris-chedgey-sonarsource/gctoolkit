@@ -1,0 +1,15 @@
+
+Qcom.microsoft.gctoolkit.event.jvm.Safepoint#getTotalNumberOfApplicationThreads()IL
+Bapi/src/main/java/com/microsoft/gctoolkit/event/jvm/Safepoint.java5 5(1"1*π
+16 6(.ê
+ç
+6 6(.	
+%0int"__id*p
+
+__unknown_file (T*R-
++com.microsoft.gctoolkit.event.jvm.Safepoint"!
+totalNumberOfApplicationThreads"
+6 6(/
+	
+%0intB/-
++com.microsoft.gctoolkit.event.jvm.SafepointHX

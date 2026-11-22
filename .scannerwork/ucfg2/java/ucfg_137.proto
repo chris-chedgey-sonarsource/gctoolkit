@@ -1,0 +1,15 @@
+
+Icom.microsoft.gctoolkit.io.GCLogFileSegment#getPath()Ljava/nio/file/Path;L
+Bapi/src/main/java/com/microsoft/gctoolkit/io/GCLogFileSegment.java6 6("1*º
+17 7(Ñ
+Å
+7 7(
+%0java.nio.file.Path"__id*U
+
+__unknown_file (9*7-
++com.microsoft.gctoolkit.io.GCLogFileSegment"
+path"&
+7 7(
+
+%0java.nio.file.PathB/-
++com.microsoft.gctoolkit.io.GCLogFileSegmentH

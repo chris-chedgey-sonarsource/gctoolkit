@@ -1,0 +1,52 @@
+
+5com.microsoft.gctoolkit.jvm.Diary#isCollectorKnown()ZD
+8api/src/main/java/com/microsoft/gctoolkit/jvm/Diary.javaÄ Ä(#"7*«
+2
+ÅI Å(ZÆ´
+
+ÅI Å(\
+%3boolean"6com.microsoft.gctoolkit.jvm.Diary#isShenandoahKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isShenandoahKnown()*
+1*æ
+4
+Å9 Å(C†ù
+
+Å9 Å(E
+%2boolean"/com.microsoft.gctoolkit.jvm.Diary#isZGCKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isZGCKnown()*
+
+1
+2*≈
+6
+Å( Å(3¢ü
+
+Å( Å(5
+%1boolean"0com.microsoft.gctoolkit.jvm.Diary#isG1GCKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isG1GCKnown()*
+1
+2
+4*‚
+7
+Å Å("≤Ø
+
+Å Å($
+%0boolean"8com.microsoft.gctoolkit.jvm.Diary#isGenerationalKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isGenerationalKnown()*
+1
+2
+4
+6*%
+1
+Å Å(]"
+
+Å Å(]
+""B%#
+!com.microsoft.gctoolkit.jvm.DiaryHX

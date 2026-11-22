@@ -1,0 +1,31 @@
+
+__sonar_lambda_123$K
+Aapi/src/main/java/com/microsoft/gctoolkit/event/zgc/ZGCPhase.java (H"1*ü
+1! ((ÍÊ
+0 (@
+%3java.lang.String"Gcom.microsoft.gctoolkit.event.zgc.ZGCPhase#getPhase()Ljava/lang/String;*Q
+
+__unknown_file (5
+3
+phase*com.microsoft.gctoolkit.event.zgc.ZGCPhase2
+getPhase()ÿ
+ü
+! (H
+%4boolean"?java.util.Objects#equals(Ljava/lang/Object;Ljava/lang/Object;)Z*1
+
+__unknown_file ("
+java.util.Objects*4
+
+__unknown_file (
+
+%3java.lang.String*7
+
+__unknown_file (
+
+labeljava.lang.String"
+! (H
+
+%4boolean:?
+ (3
+phase*com.microsoft.gctoolkit.event.zgc.ZGCPhaseB.",
+*com.microsoft.gctoolkit.event.zgc.ZGCPhase

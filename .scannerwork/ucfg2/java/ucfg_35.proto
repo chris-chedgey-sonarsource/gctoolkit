@@ -1,0 +1,15 @@
+
+‰com.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getSurvivorRecord()Lcom/microsoft/gctoolkit/event/jvm/SurvivorRecord;d
+Zapi/src/main/java/com/microsoft/gctoolkit/event/generational/GenerationalGCPauseEvent.java{ {(+"1*š
+1| |(Ä
+Á
+| |(6
+%00com.microsoft.gctoolkit.event.jvm.SurvivorRecord"__id*w
+
+__unknown_file ([*YE
+Ccom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent"
+survivorRecord"D
+| |(8
+6
+%00com.microsoft.gctoolkit.event.jvm.SurvivorRecordBGE
+Ccom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEventH

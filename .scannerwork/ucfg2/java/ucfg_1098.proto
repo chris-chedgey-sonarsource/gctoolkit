@@ -1,0 +1,47 @@
+
+D__sonar_lambda_89$com.microsoft.gctoolkit.integration.io.TestLogFileR
+HIT/src/test/java/com/microsoft/gctoolkit/integration/io/TestLogFile.java (G"1*ã
+1& (*O
+M
+- (;
+%19java.lang.String"__id*"
+
+__unknown_file (
+""~
+|
+& (;
+%20java.lang.String"__concat*&
+& (*
+
+pathjava.lang.String*%
+- (;
+
+%19java.lang.Stringƒ
+€
+& (F
+%21java.lang.String"__concat*%
+& (;
+
+%20java.lang.String**
+> (F
+
+fileNamejava.lang.String/-
+! (%
+%22java.io.File"java.io.File¨
+¥
+ (G
+%23"(java.io.File#<init>(Ljava/lang/String;)V*1
+
+__unknown_file (
+
+%22java.io.File*5
+
+__unknown_file (
+
+%21java.lang.String"!
+ (G
+
+%22java.io.File:$
+ (
+pathjava.lang.StringB64
+2com.microsoft.gctoolkit.integration.io.TestLogFile

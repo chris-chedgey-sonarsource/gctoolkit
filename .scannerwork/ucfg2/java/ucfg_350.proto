@@ -1,0 +1,15 @@
+
+hcom.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummary#get()Ljava/util/Map;s
+iIT/src/main/java/com/microsoft/gctoolkit/integration/aggregation/HeapOccupancyAfterCollectionSummary.java2 (5"1*ã
+1 (°
+­
+ (
+%0java.util.Map"__id*…
+
+__unknown_file (i*gU
+Scom.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummary"
+aggregations"!
+ (
+
+%0java.util.MapBWU
+Scom.microsoft.gctoolkit.integration.aggregation.HeapOccupancyAfterCollectionSummaryH

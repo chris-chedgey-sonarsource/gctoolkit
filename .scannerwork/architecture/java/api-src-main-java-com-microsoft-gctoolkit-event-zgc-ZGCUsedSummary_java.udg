@@ -1,0 +1,393 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571220057*java2.B‹
+L
+Gapi/src/main/java/com/microsoft/gctoolkit/event/zgc/ZGCUsedSummary.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.zgc7
+5
+0com.microsoft.gctoolkit.event.zgc.ZGCUsedSummary9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(40:2)14
+
+simple-name15
+
+ZGCUsedSummary16
+@
+:com.microsoft.gctoolkit.event.zgc.ZGCUsedSummary.markStart18
+
+field19
+
+private20
+
+(6:5)-(6:34)21
+
+	markStart22
+>
+8com.microsoft.gctoolkit.event.zgc.ZGCUsedSummary.markEnd24
+
+(7:5)-(7:32)25
+
+markEnd26
+D
+>com.microsoft.gctoolkit.event.zgc.ZGCUsedSummary.relocateStart28
+
+(8:5)-(8:38)29
+
+relocateStart30
+B
+<com.microsoft.gctoolkit.event.zgc.ZGCUsedSummary.relocateEnd32
+
+(9:5)-(9:36)33
+
+relocateEnd34
+D
+>com.microsoft.gctoolkit.event.zgc.ZGCUsedSummary#<init>(JJJJ)V36
+
+method37
+
+(11:5)-(16:6)38
+
+calls39
+
+
+uses40
+
+
+references41
+D
+>com.microsoft.gctoolkit.event.zgc.ZGCUsedSummary#getMarkEnd()J43
+
+(18:5)-(20:6)44
+
+
+getMarkEnd45
+J
+Dcom.microsoft.gctoolkit.event.zgc.ZGCUsedSummary#getRelocateStart()J47
+
+(22:5)-(24:6)48
+
+getRelocateStart49
+H
+Bcom.microsoft.gctoolkit.event.zgc.ZGCUsedSummary#getRelocateEnd()J51
+
+(26:5)-(28:6)52
+
+getRelocateEnd53
+F
+@com.microsoft.gctoolkit.event.zgc.ZGCUsedSummary#getMarkStart()J55
+
+(30:5)-(32:6)56
+
+getMarkStart57
+°
+öcom.microsoft.gctoolkit.event.zgc.ZGCUsedSummary#sum(Lcom/microsoft/gctoolkit/event/zgc/ZGCUsedSummary;)Lcom/microsoft/gctoolkit/event/zgc/ZGCUsedSummary;59
+
+(34:5)-(39:6)60
+	
+sum61
+
+returns62
+
+	has param63
+
+is type64J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jﬂ
+M
+23G
+232419 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+25
+
+
+15
+26
+M
+50G
+505137 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+53
+M
+27G
+272819 *
+1 (%28:5B$
+
+
+11
+20
+
+
+13
+29
+
+
+15
+30
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+46G
+464737 *
+1 (!28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+49
+M
+31G
+313219 *
+1	 	(#28:5B$
+
+
+11
+20
+
+
+13
+33
+
+
+15
+34
+M
+54G
+545537 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+56
+
+
+15
+57
+M
+42G
+424337 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+45
+M
+17G
+171819 *
+1 (!28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+M
+35G
+353637 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+38
+
+
+15
+16
+M
+58G
+585937 *
+1" "(28:5B$
+
+
+11
+12
+
+
+13
+60
+
+
+15
+61rÌ
+
+35839*
+1 (
+
+35840*
+1	 (
+
+35841*
+1	 (
+
+351741*
+1 (
+
+35840*
+1	 (
+
+35841*
+1	 (
+
+352341*
+1 (
+
+35840*
+1	 (
+
+35841*
+1	 (
+
+352741*
+1 (
+
+35840*
+1	 (
+
+35841*
+1	 (
+
+353141*
+1 (
+
+422341*
+1 (
+
+462741*
+1 (
+
+503141*
+1 (
+
+541741*
+1 (
+
+58862*
+1" "(
+
+58863*
+1" "(-
+
+58840*
+1" "(
+
+58864*
+1". "(3
+
+58840*
+1" "(-
+
+58840*
+1$ $(
+
+58841*
+1$ $(
+
+58839*
+1& &("
+
+581741*
+1&# &(,
+
+581741*
+1&5 &(>
+
+582341*
+1&@ &(G
+
+582341*
+1&P &(W
+
+582741*
+1&Y &(f
+
+582741*
+1&o &(|
+
+583141*
+1&~ &(â
+
+583141*
+1&í &(ù

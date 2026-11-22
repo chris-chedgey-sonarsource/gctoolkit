@@ -1,0 +1,46 @@
+
+1com.microsoft.gctoolkit.io.GCLogFile#isUnified()ZE
+;api/src/main/java/com/microsoft/gctoolkit/io/GCLogFile.javaB B("3*ß
+2D D(*ù
+ö
+D D(,
+%2"Bcom.microsoft.gctoolkit.io.GCLogFile#discoverFormat()LTripleState;*D
+
+__unknown_file ((&
+$com.microsoft.gctoolkit.io.GCLogFileq
+o
+D D(,9&
+$com.microsoft.gctoolkit.io.GCLogFile"
+unifiedFormat"__id*"
+
+__unknown_file (
+
+%2*
+1*œ
+3C C(q
+o
+C C(
+%0"__id*W
+
+__unknown_file (;*9&
+$com.microsoft.gctoolkit.io.GCLogFile"
+unifiedFormat=
+;
+C C(&
+%1"__not*"
+
+__unknown_file (
+""*
+1
+2*î
+1E E(q
+o
+E E(
+%3"__id*W
+
+__unknown_file (;*9&
+$com.microsoft.gctoolkit.io.GCLogFile"
+unifiedFormat"
+E E(&
+""B(&
+$com.microsoft.gctoolkit.io.GCLogFileHX

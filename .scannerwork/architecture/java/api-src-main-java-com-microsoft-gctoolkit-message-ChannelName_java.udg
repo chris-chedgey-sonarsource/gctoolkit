@@ -1,0 +1,484 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219919*java2.BŽ
+G
+Bapi/src/main/java/com/microsoft/gctoolkit/message/ChannelName.java2
+	
+type3
+	
+MAIN4
+
+package6
+$
+com.microsoft.gctoolkit.message7
+0
++com.microsoft.gctoolkit.message.ChannelName9
+
+
+enum10
+
+access11
+
+public12
+
+
+full-range13
+
+(6:1)-(31:2)14
+
+simple-name15
+
+ChannelName16
+h
+bcom.microsoft.gctoolkit.message.ChannelName#values()[Lcom/microsoft/gctoolkit/message/ChannelName;18
+
+method19
+
+values20
+z
+tcom.microsoft.gctoolkit.message.ChannelName#valueOf(Ljava/lang/String;)Lcom/microsoft/gctoolkit/message/ChannelName;22
+
+valueOf23
+=
+7com.microsoft.gctoolkit.message.ChannelName.DATA_SOURCE25
+
+field26
+
+(8:5)-(8:31)27
+
+DATA_SOURCE28
+
+calls29
+>
+8com.microsoft.gctoolkit.message.ChannelName.PARSER_INBOX31
+
+(9:5)-(9:28)32
+
+PARSER_INBOX33
+I
+Ccom.microsoft.gctoolkit.message.ChannelName.JVM_EVENT_PARSER_OUTBOX35
+
+(10:5)-(10:47)36
+
+JVM_EVENT_PARSER_OUTBOX37
+T
+Ncom.microsoft.gctoolkit.message.ChannelName.SURVIVOR_MEMORY_POOL_PARSER_OUTBOX39
+
+(11:5)-(11:68)40
+(
+"SURVIVOR_MEMORY_POOL_PARSER_OUTBOX41
+Q
+Kcom.microsoft.gctoolkit.message.ChannelName.GENERATIONAL_HEAP_PARSER_OUTBOX43
+
+(12:5)-(12:63)44
+%
+GENERATIONAL_HEAP_PARSER_OUTBOX45
+P
+Jcom.microsoft.gctoolkit.message.ChannelName.CMS_TENURED_POOL_PARSER_OUTBOX47
+
+(13:5)-(13:60)48
+$
+CMS_TENURED_POOL_PARSER_OUTBOX49
+D
+>com.microsoft.gctoolkit.message.ChannelName.G1GC_PARSER_OUTBOX51
+
+(14:5)-(14:38)52
+
+G1GC_PARSER_OUTBOX53
+C
+=com.microsoft.gctoolkit.message.ChannelName.ZGC_PARSER_OUTBOX55
+
+(15:5)-(15:36)56
+
+ZGC_PARSER_OUTBOX57
+J
+Dcom.microsoft.gctoolkit.message.ChannelName.SHENANDOAH_PARSER_OUTBOX59
+
+(16:5)-(16:50)60
+
+SHENANDOAH_PARSER_OUTBOX61
+6
+0com.microsoft.gctoolkit.message.ChannelName.name63
+
+private64
+
+(18:5)-(18:31)65
+
+
+name66
+
+java.lang.String68
+
+unknown69
+
+is type70
+
+
+uses71
+`
+Zcom.microsoft.gctoolkit.message.ChannelName#<init>(Ljava/lang/String;ILjava/lang/String;)V73
+
+(20:5)-(22:6)74
+
+	has param75
+
+
+references76
+M
+Gcom.microsoft.gctoolkit.message.ChannelName#getName()Ljava/lang/String;78
+
+(24:5)-(26:6)79
+
+getName80
+
+returns81
+N
+Hcom.microsoft.gctoolkit.message.ChannelName#toString()Ljava/lang/String;83
+
+(28:5)-(30:6)84
+
+toString85J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jú
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+A
+50;
+505126 *
+1 (28:5B
+
+
+13
+52
+
+
+15
+53
+A
+24;
+242526 *
+1 (28:5B
+
+
+13
+27
+
+
+15
+28
+M
+82G
+828319 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+84
+
+
+15
+85
+A
+34;
+343526 *
+1
+ 
+(28:5B
+
+
+13
+36
+
+
+15
+37
+M
+77G
+777819 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+79
+
+
+15
+80
+A
+17;
+171819 *
+1 (28:5B
+
+
+13
+14
+
+
+15
+20
+A
+21;
+212219 *
+1 (28:5B
+
+
+13
+14
+
+
+15
+23
+A
+30;
+303126 *
+1	 	(28:5B
+
+
+13
+32
+
+
+15
+33
+A
+42;
+424326 *
+1 ($28:5B
+
+
+13
+44
+
+
+15
+45
+A
+46;
+464726 *
+1 (#28:5B
+
+
+13
+48
+
+
+15
+49
+M
+62G
+626326 *
+1 (28:5B$
+
+
+11
+64
+
+
+13
+65
+
+
+15
+66
+M
+72G
+727319 *
+1 (28:5B$
+
+
+11
+64
+
+
+13
+74
+
+
+15
+16
+
+67
+676869
+A
+54;
+545526 *
+1 (28:5B
+
+
+13
+56
+
+
+15
+57
+A
+58;
+585926 *
+1 (28:5B
+
+
+13
+60
+
+
+15
+61
+A
+38;
+383926 *
+1 ('28:5B
+
+
+13
+40
+
+
+15
+41rì
+
+24829*
+1 (
+
+24829*
+1 (
+
+30829*
+1	 	(
+
+30829*
+1	 	(
+
+34829*
+1
+ 
+(
+
+34829*
+1
+ 
+(
+
+38829*
+1 ('
+
+38829*
+1 ('
+
+42829*
+1 ($
+
+42829*
+1 ($
+
+46829*
+1 (#
+
+46829*
+1 (#
+
+50829*
+1 (
+
+50829*
+1 (
+
+54829*
+1 (
+
+54829*
+1 (
+
+58829*
+1 (
+
+58829*
+1 (
+
+626770*
+1 (
+
+626771*
+1 (
+
+626771*
+1 (
+
+726775*
+1 (
+
+72829*
+1 (
+
+726770*
+1 (#
+
+726771*
+1 (
+
+72871*
+1	 (
+
+72876*
+1	 (
+
+726771*
+1 (
+
+726276*
+1 (
+
+776781*
+1 (
+
+776771*
+1 (
+
+776771*
+1 (
+
+776276*
+1 (
+
+826781*
+1 (
+
+826771*
+1 (
+
+826781*
+1 (
+
+82876*
+1 (
+
+827729*
+1 (

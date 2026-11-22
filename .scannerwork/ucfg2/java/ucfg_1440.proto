@@ -1,0 +1,32 @@
+
+7__sonar_lambda_115$com.microsoft.gctoolkit.io.GCLogFileE
+;api/src/main/java/com/microsoft/gctoolkit/io/GCLogFile.javaN N(="1*í
+1N! N("¥¢
+N! N(.
+%7boolean"1com.microsoft.gctoolkit.jvm.Diarizer#isUnified()Z*G
+
+__unknown_file (+
+)
+p$com.microsoft.gctoolkit.jvm.Diarizer2isUnified()¢Ÿ
+N2 N(=
+%8boolean"1com.microsoft.gctoolkit.io.GCLogFile#isUnified()Z*D
+
+__unknown_file ((&
+$com.microsoft.gctoolkit.io.GCLogFile2isUnified()t
+r
+N! N(=
+%9boolean"	__compare*
+N/ N(1
+==*
+N! N(.
+
+%7boolean*
+N2 N(=
+
+%8boolean"
+N! N(=
+
+%9boolean:5
+N N()
+p$com.microsoft.gctoolkit.jvm.DiarizerB(&
+$com.microsoft.gctoolkit.io.GCLogFile

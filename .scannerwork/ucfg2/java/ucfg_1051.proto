@@ -1,0 +1,37 @@
+
+6com.microsoft.gctoolkit.time.DateTimeStamp#hashCode()IM
+Aapi/src/main/java/com/microsoft/gctoolkit/time/DateTimeStamp.javaÚ Ú("1*¨
+1
+Û Û(ÜÙ
+
+Û Û()
+%0java.time.ZonedDateTime"Qcom.microsoft.gctoolkit.time.DateTimeStamp#getDateTime()Ljava/time/ZonedDateTime;*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2getDateTime()µ²
+
+Û+ Û(9
+%1double":com.microsoft.gctoolkit.time.DateTimeStamp#getTimeStamp()D*J
+
+__unknown_file (.,
+*com.microsoft.gctoolkit.time.DateTimeStamp2getTimeStamp()ä
+á
+
+Û Û(:	
+%2int",java.util.Objects#hash([Ljava/lang/Object;)I*1
+
+__unknown_file ("
+java.util.Objects*;
+
+__unknown_file (
+
+%0java.time.ZonedDateTime**
+
+__unknown_file (
+
+%1double"
+
+Û Û(;
+	
+%2intB.,
+*com.microsoft.gctoolkit.time.DateTimeStampHX

@@ -1,0 +1,26 @@
+
+:com.microsoft.gctoolkit.event.MemoryPoolSummary#isValid()ZP
+Fapi/src/main/java/com/microsoft/gctoolkit/event/MemoryPoolSummary.javaC C("1*ž
+1D D("‰
+†
+D D("
+
+%0long"__id*h
+
+__unknown_file (L*J1
+/com.microsoft.gctoolkit.event.MemoryPoolSummary"
+sizeAfterCollectionf
+d
+D D((
+%1boolean"	__compare*
+D# D(%
+!=*
+D D("
+
+
+%0long*
+D& D((2"
+D D()
+
+%1booleanB31
+/com.microsoft.gctoolkit.event.MemoryPoolSummaryHX

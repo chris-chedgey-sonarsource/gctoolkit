@@ -1,0 +1,46 @@
+
+Pcom.microsoft.gctoolkit.parser.JHiccupTrace#convertToDouble(Ljava/lang/String;)DO
+Eparser/src/main/java/com/microsoft/gctoolkit/parser/JHiccupTrace.java1 1(""1*Ô
+12 2(M
+K
+23 2(L
+%0java.lang.String"__id*!
+
+__unknown_file (
+,M
+K
+2N 2(a
+%1java.lang.String"__id*!
+
+__unknown_file (
+.ÑÎ
+2" 2(b
+%2java.lang.String"Sjava.lang.String#replaceAll(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;*7
+
+__unknown_file (
+
+valuejava.lang.String*4
+
+__unknown_file (
+
+%0java.lang.String*4
+
+__unknown_file (
+
+%1java.lang.String20replaceAll(Ljava/lang/String;Ljava/lang/String;)¶
+³
+2 2(c
+%3double"1java.lang.Double#parseDouble(Ljava/lang/String;)D*0
+
+__unknown_file ("
+java.lang.Double*4
+
+__unknown_file (
+
+%2java.lang.String"
+2 2(d
+
+%3double:%
+1# 1(/
+valuejava.lang.StringB/-
++com.microsoft.gctoolkit.parser.JHiccupTraceX

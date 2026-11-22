@@ -1,0 +1,665 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218204*java2.Bý
+q
+lIT/src/test/java/com/microsoft/gctoolkit/integration/core/PreunifiedJavaVirtualMachineConfigurationTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+-
+(com.microsoft.gctoolkit.integration.core7
+[
+Vcom.microsoft.gctoolkit.integration.core.PreunifiedJavaVirtualMachineConfigurationTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(21:1)-(92:2)14
+
+simple-name15
+3
+-PreunifiedJavaVirtualMachineConfigurationTest16
+d
+^com.microsoft.gctoolkit.integration.core.PreunifiedJavaVirtualMachineConfigurationTest.logFile18
+
+field19
+
+private20
+
+(23:5)-(23:78)21
+
+logFile22
+
+java.lang.String24
+
+unknown25
+
+is type26
+
+
+uses27
+b
+\com.microsoft.gctoolkit.integration.core.PreunifiedJavaVirtualMachineConfigurationTest.times29
+
+(24:5)-(24:54)30
+
+times31
+j
+dcom.microsoft.gctoolkit.integration.core.PreunifiedJavaVirtualMachineConfigurationTest#testSingle()V33
+
+method34
+
+(26:5)-(31:6)35
+
+
+testSingle36
+	
+Tag38
+
+annotated by39
+!
+Recovered#typeBindingLTag;041
+
+
+Test43
+"
+Recovered#typeBindingLTest;045
+)
+#Recovered#typeBindingLTestLogFile;047
+
+
+references48
+v
+pcom.microsoft.gctoolkit.integration.core.PreunifiedJavaVirtualMachineConfigurationTest#smokeTest(LGCLogFile;[I)V50
+
+calls51
+
+(33:5)-(59:6)52
+
+	smokeTest53
+'
+!Recovered#typeBindingLGCLogFile;055
+
+	has param56
+'
+!com.microsoft.gctoolkit.GCToolKit58
+L
+Fcom.microsoft.gctoolkit.GCToolKit#loadAggregationsFromServiceLoader()V60
+p
+jcom.microsoft.gctoolkit.integration.core.PreunifiedJavaVirtualMachineConfigurationTest$TestTimeAggregation62
+G
+Acom.microsoft.gctoolkit.GCToolKit#loadAggregation(LAggregation;)V64
+0
+*Recovered#typeBindingLJavaVirtualMachine;066
+
+JavaVirtualMachine68
+
+returns69
+Q
+Kcom.microsoft.gctoolkit.GCToolKit#analyze(LDataSource;)LJavaVirtualMachine;71
+
+java.io.IOException73
+
+java.lang.Throwable75
+8
+2java.lang.Throwable#getMessage()Ljava/lang/String;77
+o
+icom.microsoft.gctoolkit.integration.core.PreunifiedJavaVirtualMachineConfigurationTest$TestTimeAggregator79
+
+(61:5)-(74:6)80
+
+TestTimeAggregator81
+3
+-com.microsoft.gctoolkit.aggregator.Aggregates82
+(
+"Recovered#typeBindingLAggregator;084
+
+extends85
+4
+.com.microsoft.gctoolkit.aggregator.EventSource88
+9
+3com.microsoft.gctoolkit.aggregator.EventSource.G1GC90
+A
+;com.microsoft.gctoolkit.aggregator.EventSource.GENERATIONAL92
+8
+2com.microsoft.gctoolkit.aggregator.EventSource.ZGC94
+?
+9com.microsoft.gctoolkit.aggregator.EventSource.SHENANDOAH96
+æ
+ßcom.microsoft.gctoolkit.integration.core.PreunifiedJavaVirtualMachineConfigurationTest$TestTimeAggregator#<init>(Lcom/microsoft/gctoolkit/integration/core/PreunifiedJavaVirtualMachineConfigurationTest$TestTimeAggregation;)V98
+
+(71:9)-(73:10)99
+
+(76:5)-(91:6)100
+
+TestTimeAggregation101
+2
++com.microsoft.gctoolkit.aggregator.Collates102
+*
+#Recovered#typeBindingLAggregation;0104
+{
+tcom.microsoft.gctoolkit.integration.core.PreunifiedJavaVirtualMachineConfigurationTest$TestTimeAggregation#<init>()V107
+
+(79:9)-(79:40)108
+
+xcom.microsoft.gctoolkit.integration.core.PreunifiedJavaVirtualMachineConfigurationTest$TestTimeAggregation#hasWarning()Z110
+
+(81:9)-(84:10)111
+
+
+hasWarning112
+
+java.lang.Override113
+|
+ucom.microsoft.gctoolkit.integration.core.PreunifiedJavaVirtualMachineConfigurationTest$TestTimeAggregation#isEmpty()Z116
+
+(86:9)-(89:10)117
+
+isEmpty118J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¨
+
+74
+747525
+
+91
+919225
+
+114
+11411325
+
+105
+10510225
+M
+32G
+323334 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+35
+
+
+15
+36
+
+59
+596034
+
+70
+707134
+
+76
+767734
+G
+8B
+8910 *
+1 (;:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+65
+656625
+S
+106L
+10610734 *
+1O O(#261:5B&
+
+
+11
+12
+
+13
+108
+
+15
+101
+\
+109U
+10911034 *
+1R R("261:5B&
+
+
+11
+12
+
+13
+111
+
+15
+112R
+
+113
+N
+97H
+979834 *
+1G G("278:5B$
+
+
+11
+12
+
+
+13
+99
+
+
+15
+81
+
+40
+404125
+
+42
+424325
+
+67
+676825
+
+23
+232425
+
+57
+575825
+U
+78O
+787910 *
+1> >(+28:5B$
+
+
+11
+12
+
+
+13
+80
+
+
+15
+81R
+
+82
+M
+17G
+171819 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+
+93
+939425
+
+87
+878825
+
+103
+10310425
+\
+115U
+11511634 *
+1W W(261:5B&
+
+
+11
+12
+
+13
+117
+
+15
+118R
+
+113
+
+72
+727325
+
+54
+545525
+M
+49G
+495034 *
+1! !(28:5B$
+
+
+11
+20
+
+
+13
+52
+
+
+15
+53
+
+46
+464725
+
+89
+899025
+
+83
+838425
+
+95
+959625
+
+86
+868225
+
+44
+444525
+
+63
+636434
+
+37
+373825
+X
+61R
+616210 *
+1M M(,28:5B&
+
+
+11
+12
+
+13
+100
+
+15
+101R
+
+102
+M
+28G
+282919 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+30
+
+
+15
+31rª
+
+172326*
+1 (
+
+172327*
+1 (
+
+172327*
+1 (
+
+323739*
+1 (
+
+324027*
+1 (	
+
+324239*
+1 (
+
+
+324427*
+1 (
+
+
+324626*
+1 (
+
+324627*
+1	 (
+
+322327*
+1+ (2
+
+321748*
+1+ (2
+
+32848*
+1	 (
+
+324951*
+1	 (
+
+322848*
+1@ (E
+
+495456*
+1! !(%
+
+495426*
+1!& !()
+
+495427*
+1! !(%
+
+495726*
+1" "(
+
+495727*
+1"	 "(
+
+495751*
+1"# "(,
+
+495748*
+1#	 #(4
+
+495951*
+1# #(4
+
+496126*
+1$ $((
+
+496127*
+1$	 $(
+
+496148*
+1$	 $(
+
+496151*
+1$/ $(B
+
+495748*
+1%	 %("
+
+496351*
+1% %("
+
+496526*
+1& &(#
+
+496527*
+1&	 &(
+
+496769*
+1( (((
+
+495748*
+1( (((
+
+497051*
+1(! (((
+
+49827*
+1)2 )(_
+
+496127*
+1)` )(s
+
+496148*
+1)` )(s
+
+497226*
+1* *(
+
+497227*
+1* *(
+
+492369*
+1+ +(
+
+497448*
+1+ +(
+
+497651*
+1+ +(
+
+497426*
+13 3(
+
+497427*
+13 3(
+
+788385*
+1>4 >(S
+
+788639*
+1= =(d
+
+788627*
+1= =(
+
+788727*
+1= =(
+
+788727*
+1= =("
+
+788948*
+1= =("
+
+788727*
+1=# =(.
+
+788727*
+1=/ =(;
+
+789148*
+1=/ =(;
+
+788727*
+1=< =(G
+
+788727*
+1=H =(K
+
+789348*
+1=H =(K
+
+788727*
+1=L =(W
+
+788727*
+1=X =(b
+
+789548*
+1=X =(b
+
+788327*
+1>4 >(>
+
+786127*
+1>? >(R
+
+786148*
+1>? >(R
+
+976156*
+1G# G(6
+
+977851*
+1G G("
+
+976126*
+1G7 G(B
+
+976127*
+1G# G(6
+
+976148*
+1G# G(6
+
+6110385*
+1M5 M(@
+
+6110539*
+1L L((
+
+6110527*
+1L L(
+
+617827*
+1L L(!
+
+617848*
+1L L(!
+
+6110327*
+1M5 M(@
+
+1066151*
+1O O(#
+
+10911439*
+1Q	 Q(
+
+10911427*
+1Q
+ Q(
+
+11511439*
+1V	 V(
+
+11511427*
+1V
+ V(

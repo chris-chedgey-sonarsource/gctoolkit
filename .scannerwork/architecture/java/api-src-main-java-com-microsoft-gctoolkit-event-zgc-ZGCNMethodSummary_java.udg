@@ -1,0 +1,205 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217470*java2.BÎ
+O
+Japi/src/main/java/com/microsoft/gctoolkit/event/zgc/ZGCNMethodSummary.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.microsoft.gctoolkit.event.zgc7
+8
+3com.microsoft.gctoolkit.event.zgc.ZGCNMethodSummary9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(3:1)-(19:2)14
+
+simple-name15
+
+ZGCNMethodSummary16
+D
+>com.microsoft.gctoolkit.event.zgc.ZGCNMethodSummary.registered18
+
+field19
+
+private20
+
+(4:5)-(4:35)21
+
+
+registered22
+F
+@com.microsoft.gctoolkit.event.zgc.ZGCNMethodSummary.unregistered24
+
+(5:5)-(5:37)25
+
+unregistered26
+E
+?com.microsoft.gctoolkit.event.zgc.ZGCNMethodSummary#<init>(JJ)V28
+
+method29
+
+(7:5)-(10:6)30
+
+calls31
+
+
+uses32
+
+
+references33
+L
+Fcom.microsoft.gctoolkit.event.zgc.ZGCNMethodSummary#getUnregistered()J35
+
+(12:5)-(14:6)36
+
+getUnregistered37
+J
+Dcom.microsoft.gctoolkit.event.zgc.ZGCNMethodSummary#getRegistered()J39
+
+(16:5)-(18:6)40
+
+getRegistered41J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÔ
+M
+17G
+171819 *
+1 ("28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+M
+34G
+343529 *
+1 ( 28:5B$
+
+
+11
+12
+
+
+13
+36
+
+
+15
+37
+M
+38G
+383929 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+41
+M
+27G
+272829 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+30
+
+
+15
+16
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+23G
+232419 *
+1 ($28:5B$
+
+
+11
+20
+
+
+13
+25
+
+
+15
+26rî
+
+27831*
+1 (
+
+27832*
+1	 (
+
+27833*
+1	 (
+
+271733*
+1 (
+
+27832*
+1		 	(
+
+27833*
+1		 	(
+
+272333*
+1	 	(
+
+342333*
+1 (
+
+381733*
+1 (

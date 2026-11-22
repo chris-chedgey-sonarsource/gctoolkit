@@ -1,0 +1,18 @@
+
+9__sonar_lambda_134$com.microsoft.gctoolkit.io.TestLogFile
+__unknown_file ("1*ù
+1G
+=api/src/test/java/com/microsoft/gctoolkit/io/TestLogFile.java! !($×Ô
+G
+=api/src/test/java/com/microsoft/gctoolkit/io/TestLogFile.java! !($
+%0"java.io.File#exists()Z*a
+ (U
+S
+C__receiver__sonar_lambda_134$com.microsoft.gctoolkit.io.TestLogFilejava.io.File2exists()"Q
+G
+=api/src/test/java/com/microsoft/gctoolkit/io/TestLogFile.java! !($
+
+%0:_
+ (S
+C__receiver__sonar_lambda_134$com.microsoft.gctoolkit.io.TestLogFilejava.io.FileB*(
+&com.microsoft.gctoolkit.io.TestLogFile

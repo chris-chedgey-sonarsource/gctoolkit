@@ -1,0 +1,564 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571216972*java2.B‹
+]
+Xparser/src/test/java/com/microsoft/gctoolkit/parser/GenerationalHeapParserRulesTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.microsoft.gctoolkit.parser7
+C
+>com.microsoft.gctoolkit.parser.GenerationalHeapParserRulesTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(12:1)-(604:2)14
+
+simple-name15
+%
+GenerationalHeapParserRulesTest16
+,
+&Recovered#typeBindingLSimplePatterns;018
+
+unknown19
+
+
+implements20
+3
+-com.microsoft.gctoolkit.parser.SerialPatterns22
+.
+(Recovered#typeBindingLParallelPatterns;024
+)
+#Recovered#typeBindingLCMSPatterns;026
+*
+$Recovered#typeBindingLICMSPatterns;028
+-
+'Recovered#typeBindingLTenuredPatterns;030
+
+
+uses31
+K
+Ecom.microsoft.gctoolkit.parser.GenerationalHeapParserRulesTest.LOGGER33
+
+field34
+
+private35
+
+(14:5)-(14:108)36
+
+LOGGER37
+
+java.util.logging.Logger39
+
+is type40
+
+returns41
+
+
+references42
+V
+Pjava.util.logging.Logger#getLogger(Ljava/lang/String;)Ljava/util/logging/Logger;44
+
+method45
+
+calls46
+
+java.lang.String48
+
+java.lang.Class50
+1
++java.lang.Class#getName()Ljava/lang/String;52
+]
+Wcom.microsoft.gctoolkit.parser.GenerationalHeapParserRulesTest#testGenerationalRules()V54
+
+(16:5)-(29:6)55
+
+testGenerationalRules56
+
+
+Test58
+
+annotated by59
+"
+Recovered#typeBindingLTest;061
+
+GCParseRule63
+J
+Dcom.microsoft.gctoolkit.parser.GenerationalHeapParserRulesTest.rules65
+J
+Dcom.microsoft.gctoolkit.parser.GenerationalHeapParserRulesTest.lines67
+5
+/com.microsoft.gctoolkit.parser.CommonTestHelper69
+d
+^com.microsoft.gctoolkit.parser.CommonTestHelper#captureTest(LGCParseRule;[Ljava/lang/String;)I71
+b
+\com.microsoft.gctoolkit.parser.GenerationalHeapParserRulesTest#testDebugGenerationalRules()V73
+
+(34:5)-(39:6)74
+ 
+testDebugGenerationalRules75
+)
+#Recovered#typeBindingLGCParseRule;077
+p
+jcom.microsoft.gctoolkit.parser.GenerationalHeapParserRulesTest#evaluate(LGCParseRule;Ljava/lang/String;Z)V79
+
+ARG_280
+
+
+true81
+
+(42:5)-(53:6)82
+
+evaluate83
+
+	has param84
+(
+"Recovered#typeBindingLGCLogTrace;086
+U
+Ocom.microsoft.gctoolkit.parser.GenerationalHeapParserRulesTest.specialCaseRules88
+
+(55:5)-(58:7)89
+
+specialCaseRules90
+
+(61:5)-(256:7)91
+
+rules92
+:
+4com.microsoft.gctoolkit.parser.SerialPatterns.DEFNEW94
+C
+=com.microsoft.gctoolkit.parser.SerialPatterns.DEFNEW_TENURING96
+
+(258:5)-(603:7)97
+
+lines98J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j„
+
+43
+434445
+
+23
+232419
+
+70
+707145
+
+62
+626319
+
+68
+686919
+M
+53G
+535445 *
+1 (&28:5B$
+
+
+11
+12
+
+
+13
+55
+
+
+15
+56
+
+51
+515245
+
+57
+575819
+M
+78G
+787945 *
+1* *(28:5B$
+
+
+11
+35
+
+
+13
+82
+
+
+15
+83
+G
+8B
+8910 *
+1 (-:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+47
+474819
+
+29
+293019
+M
+72G
+727345 *
+1" "(+28:5B$
+
+
+11
+12
+
+
+13
+74
+
+
+15
+75
+
+93
+939419
+
+17
+171819
+
+25
+252619
+
+21
+212219
+M
+87G
+878834 *
+17 7(+28:5B$
+
+
+11
+35
+
+
+13
+89
+
+
+15
+90
+
+38
+383919
+
+85
+858619
+M
+64G
+646534 *
+1= =( 28:5B$
+
+
+11
+35
+
+
+13
+91
+
+
+15
+92
+M
+32G
+323334 *
+1! ('28:5B$
+
+
+11
+35
+
+
+13
+36
+
+
+15
+37
+O
+66I
+666734 *
+1‚ ‚(28:5B$
+
+
+11
+35
+
+
+13
+97
+
+
+15
+98
+
+76
+767719
+
+60
+606119
+
+27
+272819
+
+49
+495019
+
+95
+959619r¤
+
+81720*
+19 (G
+
+82120*
+1I (W
+
+82320*
+1Y (i
+
+82520*
+1k (v
+
+82720*
+1x („
+
+82920*
+1† (•
+
+81731*
+19 (G
+
+82131*
+1I (W
+
+82331*
+1Y (i
+
+82531*
+1k (v
+
+82731*
+1x („
+
+82931*
+1† (•
+
+323840*
+1 ( 
+
+323831*
+1 ( 
+
+323831*
+1! ('
+
+323841*
+1* (:
+
+323842*
+1* (:
+
+324346*
+11 (:
+
+323831*
+1* (0
+
+324741*
+1; (h
+
+324942*
+1; (h
+
+325146*
+1a (h
+
+32831*
+1; (Z
+
+535759*
+1 (
+
+
+536031*
+1 (
+
+
+536231*
+1 (
+
+536442*
+1 (
+
+534731*
+1# ((
+
+536642*
+1# ((
+
+536231*
+1 ("
+
+536442*
+1 ("
+
+534731*
+1! (&
+
+536642*
+1! (&
+
+534731*
+1 (!
+
+536642*
+1 (!
+
+536842*
+1  (+
+
+537046*
+1  (+
+
+536231*
+1, (1
+
+536442*
+1, (1
+
+534731*
+16 (;
+
+536642*
+16 (;
+
+534731*
+1, (1
+
+536642*
+1, (1
+
+727640*
+1$ $(
+
+727631*
+1$	 $(
+
+726231*
+1$ $(!
+
+726442*
+1$ $(!
+
+72842*
+1&	 &(
+'
+727846*
+1&	 &(2
+
+
+80
+81
+
+724731*
+1& &(
+
+726642*
+1& &(
+
+787684*
+1* *(&
+
+784784*
+1*- *(3
+
+787640*
+1*' *(+
+
+787631*
+1* *(&
+
+784740*
+1*4 *(:
+
+784731*
+1*- *(3
+
+788540*
+1, ,(
+
+788531*
+1,	 ,(
+
+876240*
+17 7(
+
+876231*
+17 7(
+
+876231*
+17 7(+
+
+646240*
+1= =(
+
+646231*
+1= =(
+
+646231*
+1= =( 
+
+646231*
+1K K(
+
+649342*
+1K K(
+
+646231*
+1L L(
+
+649542*
+1L L(
+
+664740*
+1‚ ‚(
+
+664731*
+1‚ ‚(
+
+664731*
+1‚ ‚(

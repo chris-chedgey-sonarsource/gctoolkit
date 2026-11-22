@@ -1,0 +1,423 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217488*java2.Bó
+^
+Yapi/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1ConcurrentStringDeduplication.java2
+	
+type3
+	
+MAIN4
+
+package6
+'
+"com.microsoft.gctoolkit.event.g1gc7
+G
+Bcom.microsoft.gctoolkit.event.g1gc.G1ConcurrentStringDeduplication9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(49:2)14
+
+simple-name15
+%
+G1ConcurrentStringDeduplication16
+1
++Recovered#typeBindingLG1GCConcurrentEvent;018
+
+unknown19
+
+extends20
+
+
+uses21
+]
+Wcom.microsoft.gctoolkit.event.g1gc.G1ConcurrentStringDeduplication.startingStringVolume23
+
+field24
+
+private25
+
+(15:5)-(15:41)26
+
+startingStringVolume27
+[
+Ucom.microsoft.gctoolkit.event.g1gc.G1ConcurrentStringDeduplication.endingStringVolume29
+
+(16:5)-(16:39)30
+
+endingStringVolume31
+R
+Lcom.microsoft.gctoolkit.event.g1gc.G1ConcurrentStringDeduplication.reduction33
+
+(17:5)-(17:30)34
+
+	reduction35
+Y
+Scom.microsoft.gctoolkit.event.g1gc.G1ConcurrentStringDeduplication.percentReduction37
+
+(18:5)-(18:37)38
+
+percentReduction39
+f
+`com.microsoft.gctoolkit.event.g1gc.G1ConcurrentStringDeduplication#<init>(LDateTimeStamp;DDDDD)V41
+
+method42
+
+(20:5)-(22:6)43
++
+%Recovered#typeBindingLDateTimeStamp;045
+
+	has param46
+
+calls47
+
+is type48
+
+
+references49
+o
+icom.microsoft.gctoolkit.event.g1gc.G1ConcurrentStringDeduplication#<init>(LDateTimeStamp;LGCCause;DDDDD)V51
+
+(24:5)-(30:6)52
+%
+Recovered#typeBindingLGCCause;054
+:
+4com.microsoft.gctoolkit.event.GarbageCollectionTypes56
+X
+Rcom.microsoft.gctoolkit.event.GarbageCollectionTypes.ConcurrentStringDeduplication58
+c
+]com.microsoft.gctoolkit.event.g1gc.G1ConcurrentStringDeduplication#getStartingStringVolume()D60
+
+(32:5)-(34:6)61
+
+getStartingStringVolume62
+a
+[com.microsoft.gctoolkit.event.g1gc.G1ConcurrentStringDeduplication#getEndingStringVolume()D64
+
+(36:5)-(38:6)65
+
+getEndingStringVolume66
+X
+Rcom.microsoft.gctoolkit.event.g1gc.G1ConcurrentStringDeduplication#getReduction()D68
+
+(40:5)-(42:6)69
+
+getReduction70
+_
+Ycom.microsoft.gctoolkit.event.g1gc.G1ConcurrentStringDeduplication#getPercentReduction()D72
+
+(44:5)-(46:6)73
+
+getPercentReduction74J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j√
+M
+50G
+505142 *
+1 (+28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+16
+
+53
+535419
+M
+63G
+636442 *
+1$ $((28:5B$
+
+
+11
+12
+
+
+13
+65
+
+
+15
+66
+M
+22G
+222324 *
+1 ((28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+M
+40G
+404142 *
+1 (+28:5B$
+
+
+11
+12
+
+
+13
+43
+
+
+15
+16
+G
+8B
+8910 *
+1 (-:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+17
+171819
+
+55
+555619
+M
+59G
+596042 *
+1   (*28:5B$
+
+
+11
+12
+
+
+13
+61
+
+
+15
+62
+M
+28G
+282924 *
+1 (&28:5B$
+
+
+11
+25
+
+
+13
+30
+
+
+15
+31
+M
+32G
+323324 *
+1 (28:5B$
+
+
+11
+25
+
+
+13
+34
+
+
+15
+35
+M
+36G
+363724 *
+1 ($28:5B$
+
+
+11
+25
+
+
+13
+38
+
+
+15
+39
+M
+67G
+676842 *
+1( ((28:5B$
+
+
+11
+12
+
+
+13
+69
+
+
+15
+70
+
+57
+575819
+M
+71G
+717242 *
+1, ,(&28:5B$
+
+
+11
+12
+
+
+13
+73
+
+
+15
+74
+
+44
+444519r¢
+
+81720*
+16 (I
+
+81721*
+16 (I
+
+404446*
+1, (9
+
+40847*
+1 (+
+
+404448*
+1: (C
+
+404421*
+1, (9
+
+40849*
+1	 (
+
+40847*
+1	 (
+
+40847*
+1	 (
+
+504446*
+1, (9
+
+505346*
+1E (L
+
+50847*
+1 (+
+
+504448*
+1: (C
+
+504421*
+1, (9
+
+505348*
+1M (R
+
+505321*
+1E (L
+
+505521*
+1 (0
+
+505521*
+11 (N
+
+505749*
+11 (N
+
+50821*
+1	 (
+
+50849*
+1	 (
+
+502249*
+1 ("
+
+50821*
+1	 (
+
+50849*
+1	 (
+
+502849*
+1 ( 
+
+50821*
+1	 (
+
+50849*
+1	 (
+
+503249*
+1 (
+
+50821*
+1	 (
+
+50849*
+1	 (
+
+503649*
+1 (
+
+592249*
+1! !($
+
+632849*
+1% %("
+
+673249*
+1) )(
+
+713649*
+1- -( 

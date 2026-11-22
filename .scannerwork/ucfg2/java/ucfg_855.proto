@@ -1,0 +1,15 @@
+
+Tcom.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag#getLabel()Ljava/lang/String;[
+Qparser/src/main/java/com/microsoft/gctoolkit/parser/jvm/GarbageCollectorFlag.java" "("1*≈
+1# #(è
+å
+# #(
+%0java.lang.String"__id*b
+
+__unknown_file (F*D9
+7com.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlag"
+label"$
+# #(
+
+%0java.lang.StringB;9
+7com.microsoft.gctoolkit.parser.jvm.GarbageCollectorFlagH

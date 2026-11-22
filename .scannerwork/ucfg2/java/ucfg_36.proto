@@ -1,0 +1,18 @@
+
+fcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getClassUnloadingProcessingTime()Dd
+Zapi/src/main/java/com/microsoft/gctoolkit/event/generational/GenerationalGCPauseEvent.java (1"1*Û
+1
+€ €(«
+¨
+
+€ €(0
+%0double"__id*…
+
+__unknown_file (i*gE
+Ccom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent"
+classUnloadingProcessingTime"
+
+€ €(1
+
+%0doubleBGE
+Ccom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEventHX

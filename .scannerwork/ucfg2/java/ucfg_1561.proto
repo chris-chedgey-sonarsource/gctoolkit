@@ -1,0 +1,105 @@
+
+Lcom.microsoft.gctoolkit.event.MemoryPoolSummary#toString()Ljava/lang/String;P
+Fapi/src/main/java/com/microsoft/gctoolkit/event/MemoryPoolSummary.javaG G("1*Á
+
+1H H((è
+å
+H H((
+
+%0long"__id*n
+
+__unknown_file (R*P1
+/com.microsoft.gctoolkit.event.MemoryPoolSummary"
+occupancyBeforeCollection\
+Z
+H H(/
+%1java.lang.String"__concat*
+H H((
+
+
+%0long*
+H+ H(/
+K(ä
+á
+H2 H(F
+
+%2long"__id*i
+
+__unknown_file (M*K1
+/com.microsoft.gctoolkit.event.MemoryPoolSummary"
+sizeBeforeCollectionn
+l
+H H(F
+%3java.lang.String"__concat*$
+H H(/
+
+%1java.lang.String*
+H2 H(F
+
+
+%2longj
+h
+H H(O
+%4java.lang.String"__concat*$
+H H(F
+
+%3java.lang.String*
+HI H(O
+K)->é
+ã
+HR H(j
+
+%5long"__id*m
+
+__unknown_file (Q*O1
+/com.microsoft.gctoolkit.event.MemoryPoolSummary"
+occupancyAfterCollectionn
+l
+H H(j
+%6java.lang.String"__concat*$
+H H(O
+
+%4java.lang.String*
+HR H(j
+
+
+%5longh
+f
+H H(q
+%7java.lang.String"__concat*$
+H H(j
+
+%6java.lang.String*
+Hm H(q
+K(ä
+á
+	Ht H(á
+
+%8long"__id*h
+
+__unknown_file (L*J1
+/com.microsoft.gctoolkit.event.MemoryPoolSummary"
+sizeAfterCollectionp
+n
+	H H(á
+%9java.lang.String"__concat*$
+H H(q
+
+%7java.lang.String*
+	Ht H(á
+
+
+%8longm
+k
+	H H(é
+%10java.lang.String"__concat*%
+	H H(á
+
+%9java.lang.String*
+
+Hä H(é
+K)"&
+	H H(è
+
+%10java.lang.StringB31
+/com.microsoft.gctoolkit.event.MemoryPoolSummaryH

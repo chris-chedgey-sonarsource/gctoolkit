@@ -1,0 +1,310 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571216527*java2.Bâ
+Y
+TIT/src/test/java/com/microsoft/gctoolkit/integration/query/MissingTimeStampTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+.
+)com.microsoft.gctoolkit.integration.query7
+C
+>com.microsoft.gctoolkit.integration.query.MissingTimeStampTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(18:1)-(70:2)14
+
+simple-name15
+
+MissingTimeStampTest16
+	
+Tag18
+
+unknown19
+
+annotated by20
+!
+Recovered#typeBindingLTag;022
+
+
+uses23
+P
+Jcom.microsoft.gctoolkit.integration.query.MissingTimeStampTest#testMain()V25
+
+method26
+
+(20:5)-(24:6)27
+
+testMain28
+
+
+Test30
+"
+Recovered#typeBindingLTest;032
+
+java.nio.file.Path34
+
+is type35
+
+
+references36
+a
+[com.microsoft.gctoolkit.integration.query.MissingTimeStampTest#analyze(Ljava/lang/String;)V38
+
+calls39
+
+java.lang.String41
+
+returns42
+5
+/java.nio.file.Path#toString()Ljava/lang/String;44
+
+(26:5)-(69:6)45
+
+analyze46
+
+	has param47
+'
+!Recovered#typeBindingLGCLogFile;049
+0
+*com.microsoft.gctoolkit.io.SingleGCLogFile51
+V
+Pjava.nio.file.Path#of(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;53
+'
+!Recovered#typeBindingLGCToolKit;055
+0
+*Recovered#typeBindingLJavaVirtualMachine;057
+
+java.io.IOException59
+
+java.lang.Throwable61
+8
+2java.lang.Throwable#getMessage()Ljava/lang/String;63
+F
+@com.microsoft.gctoolkit.integration.aggregation.PauseTimeSummary65J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jß
+M
+37G
+373826 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+45
+
+
+15
+46
+
+60
+606119
+
+52
+525326
+G
+8B
+8910 *
+1 (":5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+24G
+242526 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+27
+
+
+15
+28
+
+58
+585919
+
+64
+646519
+
+62
+626326
+
+48
+484919
+
+50
+505119
+
+54
+545519
+
+56
+565719
+
+43
+434426
+
+21
+212219
+
+29
+293019
+
+31
+313219
+
+17
+171819
+
+40
+404119
+
+33
+333419r…
+
+81720*
+1 (
+
+82123*
+1 (
+
+242920*
+1 (
+
+
+243123*
+1 (
+
+
+243335*
+1 (
+
+243323*
+1	 (
+
+24836*
+1	 (
+
+243739*
+1	 (
+
+244042*
+1 (
+
+243336*
+1 (
+
+244339*
+1 (
+
+374047*
+1 (
+
+374035*
+1  ()
+
+374023*
+1 (
+
+374835*
+1   (
+
+374823*
+1 	  (
+
+375039*
+1 !  (0
+
+373342*
+1 1  (8
+
+373336*
+1 1  (8
+
+375239*
+1 6  (8
+
+373323*
+1 1  (5
+
+375435*
+1! !(
+
+375423*
+1!	 !(
+
+375635*
+1- -(#
+
+375623*
+1-	 -(
+
+375835*
+10 0(
+
+375823*
+10 0(
+
+374042*
+11 1(
+
+376036*
+11 1(
+
+376239*
+11 1(
+
+376423*
+173 7(C
+
+376035*
+18 8(
+
+376023*
+18 8(
+
+376423*
+1?: ?(J
+
+376035*
+1@ @(
+
+376023*
+1@ @(

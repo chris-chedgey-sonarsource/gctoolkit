@@ -1,0 +1,63 @@
+
+lcom.microsoft.gctoolkit.parser.G1GCForwardReference#buildMixed()Lcom/microsoft/gctoolkit/event/g1gc/G1Mixed;Y
+Mparser/src/main/java/com/microsoft/gctoolkit/parser/G1GCForwardReference.javaú ú("1*°
+
+1
+ù ù(#…∆
+
+ù0 ù(>
+%0"Mcom.microsoft.gctoolkit.parser.ForwardReference#getStartTime()LDateTimeStamp;*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.G1GCForwardReference2getStartTime()øº
+
+ù@ ù(L
+%1"Ecom.microsoft.gctoolkit.parser.ForwardReference#getGCCause()LGCCause;*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.G1GCForwardReference2getGCCause()¡æ
+
+ùN ù([
+%2double">com.microsoft.gctoolkit.parser.ForwardReference#getDuration()D*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.G1GCForwardReference2getDuration()lj
+
+ù( ù(/0
+%3*com.microsoft.gctoolkit.event.g1gc.G1Mixed"*com.microsoft.gctoolkit.event.g1gc.G1Mixed®
+•
+
+ù$ ù(\
+%4"Mcom.microsoft.gctoolkit.event.g1gc.G1Mixed#<init>(LDateTimeStamp;LGCCause;D)V*N
+
+__unknown_file (2
+0
+%3*com.microsoft.gctoolkit.event.g1gc.G1Mixed*"
+
+__unknown_file (
+
+%0*"
+
+__unknown_file (
+
+%1**
+
+__unknown_file (
+
+%2doubleé
+ã
+
+ù ù(]
+%5"Rcom.microsoft.gctoolkit.parser.G1GCForwardReference#buildYoung(LG1Young;)LG1Young;*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.G1GCForwardReference*N
+
+__unknown_file (2
+0
+%3*com.microsoft.gctoolkit.event.g1gc.G1Mixed"
+
+ù ù(^
+
+%5B75
+3com.microsoft.gctoolkit.parser.G1GCForwardReference

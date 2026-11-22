@@ -1,0 +1,312 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571219942*java2.B²
+@
+;api/src/main/java/com/microsoft/gctoolkit/jvm/Diarizer.java2
+	
+type3
+	
+MAIN4
+
+package6
+ 
+com.microsoft.gctoolkit.jvm7
+)
+$com.microsoft.gctoolkit.jvm.Diarizer9
+
+	interface10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(27:2)14
+
+simple-name15
+
+Diarizer16
+C
+=com.microsoft.gctoolkit.jvm.Diarizer.MAXIMUM_LINES_TO_EXAMINE18
+
+field19
+
+(9:5)-(9:43)20
+
+MAXIMUM_LINES_TO_EXAMINE21
+M
+Gcom.microsoft.gctoolkit.jvm.Diarizer#getCommandLine()Ljava/lang/String;23
+
+method24
+
+(11:5)-(11:29)25
+
+getCommandLine26
+
+java.lang.String28
+
+unknown29
+
+returns30
+
+
+uses31
+O
+Icom.microsoft.gctoolkit.jvm.Diarizer#getTimeOfFirstEvent()LDateTimeStamp;33
+
+(13:5)-(13:41)34
+
+getTimeOfFirstEvent35
+
+DateTimeStamp37
+E
+?com.microsoft.gctoolkit.jvm.Diarizer#getMaxTenuringThreshold()I39
+
+(15:5)-(15:35)40
+
+getMaxTenuringThreshold41
+7
+1com.microsoft.gctoolkit.jvm.Diarizer#isUnified()Z43
+
+(17:5)-(17:25)44
+
+	isUnified45
+<
+6com.microsoft.gctoolkit.jvm.Diarizer#getDiary()LDiary;47
+
+(19:5)-(19:22)48
+
+getDiary49
+
+Diary51
+:
+4com.microsoft.gctoolkit.jvm.Diarizer#hasJVMEvents()Z53
+
+(21:5)-(21:28)54
+
+hasJVMEvents55
+7
+1com.microsoft.gctoolkit.jvm.Diarizer#completed()Z57
+
+(23:5)-(23:25)58
+
+	completed59
+G
+Acom.microsoft.gctoolkit.jvm.Diarizer#diarize(Ljava/lang/String;)Z61
+
+(25:5)-(25:34)62
+
+diarize63
+
+	has param64
+
+is type65J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÌ
+M
+52G
+525324 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+54
+
+
+15
+55
+M
+60G
+606124 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+62
+
+
+15
+63
+M
+17G
+171819 *
+1		 	(!28:5B$
+
+
+11
+12
+
+
+13
+20
+
+
+15
+21
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+32G
+323324 *
+1 (&28:5B$
+
+
+11
+12
+
+
+13
+34
+
+
+15
+35
+M
+22G
+222324 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+26
+M
+42G
+424324 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+45
+M
+38G
+383924 *
+1	 ( 28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+41
+
+50
+505129
+M
+46G
+464724 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+49
+M
+56G
+565724 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+58
+
+
+15
+59
+
+36
+363729
+
+27
+272829ró
+
+222730*
+1 (
+
+222731*
+1 (
+
+323630*
+1 (
+
+323631*
+1 (
+
+465030*
+1 (
+
+
+465031*
+1 (
+
+
+602764*
+1 (
+
+602765*
+1 ( 
+
+602731*
+1 (

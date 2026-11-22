@@ -1,0 +1,130 @@
+
+gcom.microsoft.gctoolkit.io.SingleGCLogFile#streamZipFile(Ljava/nio/file/Path;)Ljava/util/stream/Stream;K
+Aapi/src/main/java/com/microsoft/gctoolkit/io/SingleGCLogFile.javaF" F(/"5*±
+2K" K('ëé
+K" K(5
+%5boolean"%java.util.zip.ZipEntry#isDirectory()Z*=
+
+__unknown_file (!
+
+entryjava.util.zip.ZipEntry2isDirectory()*
+1
+4*ú
+3K K(}
+{
+K K(
+%4boolean"	__compare*
+K K(
+!=*-
+K K(!
+
+entryjava.util.zip.ZipEntry*
+K K(
+""*
+1
+2*—
+4J J(…∆
+J J(,
+%3java.util.zip.ZipEntry"Cjava.util.zip.ZipInputStream#getNextEntry()Ljava/util/zip/ZipEntry;*G
+
+__unknown_file (+
+)
+	zipStreamjava.util.zip.ZipInputStream2getNextEntry()o
+m
+J J(,
+entryjava.util.zip.ZipEntry"__id*:
+
+__unknown_file (
+
+%3java.util.zip.ZipEntry*
+3*ê
+5G6 G(;Å
+˛
+G6 G(P
+%0java.io.InputStream"hjava.nio.file.Files#newInputStream(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/io/InputStream;*3
+
+__unknown_file ("
+java.nio.file.Files*8
+
+__unknown_file (
+
+pathjava.nio.file.PathNL
+G' G(5"
+%1java.util.zip.ZipInputStream"java.util.zip.ZipInputStreamÀ
+»
+G# G(Q
+%2";java.util.zip.ZipInputStream#<init>(Ljava/io/InputStream;)V*@
+
+__unknown_file ($
+"
+%1java.util.zip.ZipInputStream*7
+
+__unknown_file (
+
+%0java.io.InputStream
+}
+G G(R)
+	zipStreamjava.util.zip.ZipInputStream"__id*@
+
+__unknown_file ($
+"
+%1java.util.zip.ZipInputStreamW
+U
+H H(
+entryjava.util.zip.ZipEntry"__id*"
+
+__unknown_file (
+""*
+4*∏
+1LP L(YLJ
+L< L(O!
+%6java.io.BufferedInputStream"java.io.BufferedInputStreamŸ
+÷
+L8 L(Z
+%7":java.io.BufferedInputStream#<init>(Ljava/io/InputStream;)V*?
+
+__unknown_file (#
+!
+%6java.io.BufferedInputStream*G
+
+__unknown_file (+
+)
+	zipStreamjava.util.zip.ZipInputStreamHF
+L& L(7
+%8java.io.InputStreamReader"java.io.InputStreamReaderÕ
+ 
+L" L([
+%9"8java.io.InputStreamReader#<init>(Ljava/io/InputStream;)V*=
+
+__unknown_file (!
+
+%8java.io.InputStreamReader*?
+
+__unknown_file (#
+!
+%6java.io.BufferedInputStreamCA
+L L(!
+%10java.io.BufferedReader"java.io.BufferedReader¬
+ø
+L L(\
+%11"0java.io.BufferedReader#<init>(Ljava/io/Reader;)V*;
+
+__unknown_file (
+
+%10java.io.BufferedReader*=
+
+__unknown_file (!
+
+%8java.io.InputStreamReader¨©
+L L(d
+%12java.util.stream.Stream"7java.io.BufferedReader#lines()Ljava/util/stream/Stream;*;
+
+__unknown_file (
+
+%10java.io.BufferedReader2lines()",
+L L(e 
+
+%12java.util.stream.Stream:&
+F0 F(9
+pathjava.nio.file.PathB.",
+*com.microsoft.gctoolkit.io.SingleGCLogFile

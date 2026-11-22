@@ -1,0 +1,439 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571215758*java2.B¹
+M
+Hapi/src/main/java/com/microsoft/gctoolkit/event/UnifiedCountSummary.java2
+	
+type3
+	
+MAIN4
+
+package6
+"
+com.microsoft.gctoolkit.event7
+6
+1com.microsoft.gctoolkit.event.UnifiedCountSummary9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(49:2)14
+
+simple-name15
+
+UnifiedCountSummary16
+;
+5com.microsoft.gctoolkit.event.UnifiedCountSummary.min18
+
+field19
+
+private20
+
+(9:5)-(9:27)21
+	
+min22
+?
+9com.microsoft.gctoolkit.event.UnifiedCountSummary.average24
+
+(10:5)-(10:34)25
+
+average26
+;
+5com.microsoft.gctoolkit.event.UnifiedCountSummary.max28
+
+(11:5)-(11:27)29
+	
+max30
+<
+6com.microsoft.gctoolkit.event.UnifiedCountSummary.diff32
+
+(12:5)-(12:28)33
+
+
+diff34
+;
+5com.microsoft.gctoolkit.event.UnifiedCountSummary.sum36
+
+(13:5)-(13:27)37
+	
+sum38
+?
+9com.microsoft.gctoolkit.event.UnifiedCountSummary.threads40
+
+(14:5)-(14:31)41
+
+threads42
+G
+Acom.microsoft.gctoolkit.event.UnifiedCountSummary#<init>(IDIIII)V44
+
+method45
+
+(16:5)-(23:6)46
+
+calls47
+
+
+uses48
+
+
+references49
+A
+;com.microsoft.gctoolkit.event.UnifiedCountSummary#getMin()I51
+
+(25:5)-(27:6)52
+
+getMin53
+E
+?com.microsoft.gctoolkit.event.UnifiedCountSummary#getAverage()D55
+
+(29:5)-(31:6)56
+
+
+getAverage57
+A
+;com.microsoft.gctoolkit.event.UnifiedCountSummary#getMax()I59
+
+(33:5)-(35:6)60
+
+getMax61
+B
+<com.microsoft.gctoolkit.event.UnifiedCountSummary#getDiff()I63
+
+(37:5)-(39:6)64
+
+getDiff65
+A
+;com.microsoft.gctoolkit.event.UnifiedCountSummary#getSum()I67
+
+(41:5)-(43:6)68
+
+getSum69
+E
+?com.microsoft.gctoolkit.event.UnifiedCountSummary#getThreads()I71
+
+(45:5)-(47:6)72
+
+
+getThreads73J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÌ
+M
+54G
+545545 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+56
+
+
+15
+57
+M
+23G
+232419 *
+1
+ 
+(!28:5B$
+
+
+11
+20
+
+
+13
+25
+
+
+15
+26
+M
+17G
+171819 *
+1	 	(28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+M
+70G
+707145 *
+1- -(28:5B$
+
+
+11
+12
+
+
+13
+72
+
+
+15
+73
+M
+50G
+505145 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+53
+M
+58G
+585945 *
+1! !(28:5B$
+
+
+11
+12
+
+
+13
+60
+
+
+15
+61
+M
+31G
+313219 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+33
+
+
+15
+34
+M
+27G
+272819 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+29
+
+
+15
+30
+G
+8B
+8910 *
+1 (!:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+43G
+434445 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+46
+
+
+15
+16
+M
+39G
+394019 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+41
+
+
+15
+42
+M
+35G
+353619 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+37
+
+
+15
+38
+M
+62G
+626345 *
+1% %(28:5B$
+
+
+11
+12
+
+
+13
+64
+
+
+15
+65
+M
+66G
+666745 *
+1) )(28:5B$
+
+
+11
+12
+
+
+13
+68
+
+
+15
+69rÊ
+
+43847*
+1 (
+
+43848*
+1	 (
+
+43849*
+1	 (
+
+431749*
+1 (
+
+43848*
+1	 (
+
+43849*
+1	 (
+
+432349*
+1 (
+
+43848*
+1	 (
+
+43849*
+1	 (
+
+432749*
+1 (
+
+43848*
+1	 (
+
+43849*
+1	 (
+
+433149*
+1 (
+
+43848*
+1	 (
+
+43849*
+1	 (
+
+433549*
+1 (
+
+43848*
+1	 (
+
+43849*
+1	 (
+
+433949*
+1 (
+
+501749*
+1 (
+
+542349*
+1 (
+
+582749*
+1" "(
+
+623149*
+1& &(
+
+663549*
+1* *(
+
+70848*
+1. .(
+
+70849*
+1. .(
+
+703949*
+1. .(

@@ -1,0 +1,110 @@
+
+3com.microsoft.gctoolkit.jvm.Diary#isDetailsKnown()ZD
+8api/src/main/java/com/microsoft/gctoolkit/jvm/Diary.java‰ ‰(!"15*Í
+2
+Œ/ Œ(C´±
+
+Œ/ Œ(E
+%7boolean"9com.microsoft.gctoolkit.jvm.Diary#isPrintHeapAtGCKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isPrintHeapAtGCKnown()*
+1*ô
+14
+Š2 Š(Iº·
+
+Š2 Š(K
+%1boolean"<com.microsoft.gctoolkit.jvm.Diary#isPrintReferenceGCKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isPrintReferenceGCKnown()*%
+1
+2
+4
+6
+8
+10
+12*–
+15
+Š Š(,ÆÃ
+
+Š Š(.
+%0boolean"Bcom.microsoft.gctoolkit.jvm.Diary#isApplicationStoppedTimeKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isApplicationStoppedTimeKnown()*;
+1
+2
+4
+6
+8
+10
+12
+14*Ü
+4
+Œ Œ()¾»
+
+Œ Œ(+
+%6boolean">com.microsoft.gctoolkit.jvm.Diary#isPrintFLSStatisticsKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isPrintFLSStatisticsKnown()*
+
+1
+2*ç
+6
+‹@ ‹(\ÄÁ
+
+‹@ ‹(^
+%5boolean"Acom.microsoft.gctoolkit.jvm.Diary#isPrintPromotionFailureKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isPrintPromotionFailureKnown()*
+1
+2
+4*Ò
+8
+‹+ ‹(:ª§
+
+‹+ ‹(<
+%4boolean"4com.microsoft.gctoolkit.jvm.Diary#isTLABDataKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isTLABDataKnown()*
+1
+2
+4
+6*ä
+10
+‹ ‹(%¶³
+
+‹ ‹('
+%3boolean":com.microsoft.gctoolkit.jvm.Diary#isAdaptiveSizingKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isAdaptiveSizingKnown()*
+1
+2
+4
+6
+8*ê
+12
+ŠO Š(d¶³
+
+ŠO Š(f
+%2boolean":com.microsoft.gctoolkit.jvm.Diary#isPrintGCDetailsKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isPrintGCDetailsKnown()*
+1
+2
+4
+6
+8
+10*%
+1
+Š Œ(F"
+
+Š Œ(F
+""B%#
+!com.microsoft.gctoolkit.jvm.DiaryHX

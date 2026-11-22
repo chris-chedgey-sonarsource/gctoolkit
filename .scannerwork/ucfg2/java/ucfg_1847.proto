@@ -1,0 +1,80 @@
+
+Ecom.microsoft.gctoolkit.event.CPUSummary#toString()Ljava/lang/String;I
+?api/src/main/java/com/microsoft/gctoolkit/event/CPUSummary.java9 9("1*µ
+1: :(t
+r
+:! :(%
+%0double"__id*R
+
+__unknown_file (6*4*
+(com.microsoft.gctoolkit.event.CPUSummary"
+useri
+g
+: :(%
+%1java.lang.String"__concat*
+: :(
+[Times: user=*
+:! :(%
+
+%0doublek
+i
+: :(/
+%2java.lang.String"__concat*$
+: :(%
+
+%1java.lang.String*
+:( :(/	
+ sys=v
+t
+:2 :(8
+%3double"__id*T
+
+__unknown_file (8*6*
+(com.microsoft.gctoolkit.event.CPUSummary"
+kernelp
+n
+: :(8
+%4java.lang.String"__concat*$
+: :(/
+
+%2java.lang.String*
+:2 :(8
+
+%3doublem
+k
+: :(D
+%5java.lang.String"__concat*$
+: :(8
+
+%4java.lang.String*
+:; :(D	
+, real=y
+w
+:G :(P
+%6double"__id*W
+
+__unknown_file (;*9*
+(com.microsoft.gctoolkit.event.CPUSummary"
+	wallClockp
+n
+: :(P
+%7java.lang.String"__concat*$
+: :(D
+
+%5java.lang.String*
+:G :(P
+
+%6doublel
+j
+: :([
+%8java.lang.String"__concat*$
+: :(P
+
+%7java.lang.String*
+:S :([
+
+ secs]"$
+: :(\
+
+%8java.lang.StringB,*
+(com.microsoft.gctoolkit.event.CPUSummaryH

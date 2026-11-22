@@ -1,0 +1,641 @@
+
+kcom.microsoft.gctoolkit.parser.GenerationalHeapParser#ignoreFrequentButUnwantedEntries(Ljava/lang/String;)Z[
+Oparser/src/main/java/com/microsoft/gctoolkit/parser/GenerationalHeapParser.javaÀ À(4"62*ú
+24
+Þ Þ(ÕÒ
+
+Þ Þ()
+%24boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String**
+
+__unknown_file (
+
+eden space2startsWith(Ljava/lang/String;)*
+22
+23*$
+25
+Ý4 Ý(8"
+
+Ý- Ý(92*ü
+26
+Ý Ý(×Ô
+
+Ý Ý(+
+%23boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*,
+
+__unknown_file (
+object space2startsWith(Ljava/lang/String;)*
+24
+25*$
+27
+Ü= Ü(A"
+
+Ü6 Ü(B2*…
+28
+Ü Ü(àÝ
+
+Ü Ü(4
+%22boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*5
+
+__unknown_file (
+concurrent mark-sweep2startsWith(Ljava/lang/String;)*
+26
+27*$
+29
+Û1 Û(5"
+
+Û* Û(62*ù
+30
+Û Û(ÔÑ
+
+Û Û((
+%21boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*)
+
+__unknown_file (
+	PSPermGen2startsWith(Ljava/lang/String;)*
+28
+29*$
+31
+Ú0 Ú(4"
+
+Ú) Ú(52*ø
+32
+Ú Ú(ÓÐ
+
+Ú Ú('
+%20boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*(
+
+__unknown_file (
+
+PSOldGen2startsWith(Ljava/lang/String;)*
+30
+31*$
+33
+Ù1 Ù(5"
+
+Ù* Ù(62*ù
+34
+Ù Ù(ÔÑ
+
+Ù Ù((
+%19boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*)
+
+__unknown_file (
+	ParOldGen2startsWith(Ljava/lang/String;)*
+32
+33*$
+35
+Ø2 Ø(6"
+
+Ø+ Ø(72*ú
+36
+Ø Ø(ÕÒ
+
+Ø Ø()
+%18boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String**
+
+__unknown_file (
+
+PSYoungGen2startsWith(Ljava/lang/String;)*
+34
+35*$
+37
+×2 ×(6"
+
+×+ ×(72*ú
+38
+× ×(ÕÒ
+
+× ×()
+%17boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String**
+
+__unknown_file (
+
+Heap after2startsWith(Ljava/lang/String;)*
+36
+37*$
+39
+Ö, Ö(0"
+
+Ö% Ö(12*ô
+40
+Ö Ö(ÏÌ
+
+Ö Ö(#
+%16boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*$
+
+__unknown_file (
+Heap2startsWith(Ljava/lang/String;)*
+38
+39*$
+41
+Ó Ó("
+
+Ó Ó(2*é
+42
+Ò Ò(ÄÁ
+
+Ò Ò(
+%15boolean",java.lang.String#equals(Ljava/lang/Object;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*!
+
+__unknown_file (
+}2equals(Ljava/lang/Object;)*
+40
+41*$
+43
+Ð Ð("
+
+Ð Ð(2*ü
+44
+Ï Ï(×Ô
+
+Ï Ï(+
+%14boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*,
+
+__unknown_file (
+{Heap before2startsWith(Ljava/lang/String;)*
+42
+43*$
+45
+Í< Í(@"
+
+Í5 Í(A2*„
+46
+Í Í(ßÜ
+
+Í Í(3
+%13boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*4
+
+__unknown_file (
+TLAB totals: thrds: 2startsWith(Ljava/lang/String;)*
+44
+45*$
+47
+Ì9 Ì(="
+
+Ì2 Ì(>2*
+48
+Ì Ì(ÜÙ
+
+Ì Ì(0
+%12boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*1
+
+__unknown_file (
+TLAB: gc thread: 2startsWith(Ljava/lang/String;)*
+46
+47*$
+49
+ÊO Ê(S"
+
+ÊH Ê(T2*†
+50
+Ê Ê(b
+`
+
+Ê Ê(F
+%11"	__compare*
+
+Ê? Ê(A
+!=*
+
+Ê Ê(>
+""*
+
+ÊB Ê(F
+""*
+48
+49*$
+51
+ÉI É(M"
+
+ÉB É(N2*†
+52
+É É(b
+`
+
+É É(@
+%10"	__compare*
+
+É9 É(;
+!=*
+
+É É(8
+""*
+
+É< É(@
+""*
+50
+51*$
+53
+ÇQ Ç(U"
+
+ÇJ Ç(V2*Å
+54
+Ç Ç(>
+<
+
+Ç Ç(4
+%8"__id*"
+
+__unknown_file (
+""a
+_
+
+Ç Ç(H
+%9"	__compare*
+
+ÇA Ç(C
+!=*
+
+Ç Ç(@
+""*
+
+ÇD Ç(H
+""*
+52
+53*$
+10
+ç8 ç(<"
+
+ç1 ç(=2*$
+55
+Æ] Æ(a"
+
+ÆV Æ(b2*ÿ
+11
+ç ç(ÛØ
+
+ç ç(/
+%31boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*0
+
+__unknown_file (
+Java HotSpot(TM)2startsWith(Ljava/lang/String;)*
+9
+10*Å
+56
+Æ Æ(>
+<
+
+Æ Æ(@
+%6"__id*"
+
+__unknown_file (
+""a
+_
+
+Æ Æ(T
+%7"	__compare*
+
+ÆM Æ(O
+!=*
+
+Æ Æ(L
+""*
+
+ÆP Æ(T
+""*
+54
+55*$
+12
+åc å(g"
+
+å\ å(h2*$
+57
+ÅJ Å(N"
+
+ÅC Å(O2*«
+13
+å å(†ƒ
+
+å å(Z
+%30boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*[
+
+__unknown_file (?=
+;GC locker: Trying a full collection because scavenge failed2startsWith(Ljava/lang/String;)*
+11
+12*Å
+58
+Å Å(>
+<
+
+Å Å(-
+%4"__id*"
+
+__unknown_file (
+""a
+_
+
+Å Å(A
+%5"	__compare*
+
+Å: Å(<
+!=*
+
+Å Å(9
+""*
+
+Å= Å(A
+""*
+56
+57*$
+14
+ã1 ã(5"
+
+ã* ã(62*$
+59
+ÃL Ã(P"
+
+ÃE Ã(Q2*ù
+15
+ã ã(ÔÑ
+
+ã ã((
+%29boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*)
+
+__unknown_file (
+	Finished 2startsWith(Ljava/lang/String;)*
+13
+14*$
+16
+áF á(J"
+
+á? á(K2*ð
+17
+á( á(,ËÈ
+
+á( á(=
+%28boolean".java.lang.String#endsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*$
+
+__unknown_file (
+000)2endsWith(Ljava/lang/String;)*
+15
+16*ÿ
+18
+á á(Ú×
+
+á á($
+%27boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*'
+
+__unknown_file (	
+[0xffff2"contains(Ljava/lang/CharSequence;)*
+15
+17*$
+19
+à2 à(6"
+
+à+ à(72*”
+1
+ì ì(âß
+
+ì ì(9
+%36boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*7
+
+__unknown_file (
+avg_survived_padded_avg2startsWith(Ljava/lang/String;)"
+
+ì ì(:
+
+%36boolean*#
+2
+ë5 ë(9"
+
+ë. ë(:2*ú
+3
+ë ë(ØÕ
+
+ë ë(,
+%35boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*-
+
+__unknown_file (
+/proc/meminfo2startsWith(Ljava/lang/String;)*
+1
+2*#
+4
+ê; ê(?"
+
+ê4 ê(@2*€
+5
+ê ê(ÞÛ
+
+ê ê(2
+%34boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*3
+
+__unknown_file (
+CommandLine flags: 2startsWith(Ljava/lang/String;)*
+3
+4*#
+6
+é0 é(4"
+
+é) é(52*õ
+7
+é é(ÓÐ
+
+é é('
+%33boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*(
+
+__unknown_file (
+
+Memory: 2startsWith(Ljava/lang/String;)*
+5
+6*#
+8
+è2 è(6"
+
+è+ è(72*÷
+9
+è è(ÕÒ
+
+è è()
+%32boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String**
+
+__unknown_file (
+
+OpenJDK 642startsWith(Ljava/lang/String;)*
+7
+8*Å
+60
+Ã Ã(>
+<
+
+Ã Ã(/
+%2"__id*"
+
+__unknown_file (
+""a
+_
+
+Ã Ã(C
+%3"	__compare*
+
+Ã< Ã(>
+!=*
+
+Ã Ã(;
+""*
+
+Ã? Ã(C
+""*
+58
+59*$
+61
+ÂE Â(I"
+
+Â> Â(J2*Å
+62
+Â Â(>
+<
+
+Â Â((
+%0"__id*"
+
+__unknown_file (
+""a
+_
+
+Â Â(<
+%1"	__compare*
+
+Â5 Â(7
+!=*
+
+Â Â(4
+""*
+
+Â8 Â(<
+""*
+60
+61*ú
+20
+à à(ÕÒ
+
+à à()
+%26boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String**
+
+__unknown_file (
+
+to   space2startsWith(Ljava/lang/String;)*
+18
+19*$
+21
+ß2 ß(6"
+
+ß+ ß(72*ú
+22
+ß ß(ÕÒ
+
+ß ß()
+%25boolean"0java.lang.String#startsWith(Ljava/lang/String;)Z*6
+
+__unknown_file (
+
+linejava.lang.String**
+
+__unknown_file (
+
+from space2startsWith(Ljava/lang/String;)*
+20
+21*$
+23
+Þ2 Þ(6"
+
+Þ+ Þ(72:&
+
+À5 À(@
+linejava.lang.StringB97
+5com.microsoft.gctoolkit.parser.GenerationalHeapParserX

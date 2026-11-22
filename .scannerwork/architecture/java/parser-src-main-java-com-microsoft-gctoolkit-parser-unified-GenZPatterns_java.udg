@@ -1,0 +1,74 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218258*java2.B¶
+R
+Mparser/src/main/java/com/microsoft/gctoolkit/parser/unified/GenZPatterns.java2
+	
+type3
+	
+MAIN4
+
+package6
++
+&com.microsoft.gctoolkit.parser.unified7
+8
+3com.microsoft.gctoolkit.parser.unified.GenZPatterns9
+
+	interface10
+
+access11
+
+public12
+
+
+full-range13
+
+(3:1)-(133:2)14
+
+simple-name15
+
+GenZPatterns16
+-
+'Recovered#typeBindingLUnifiedPatterns;018
+
+unknown19
+
+
+implements20
+
+
+uses21J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j]
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+17
+171819r4
+
+81720*
+1' (6
+
+81721*
+1' (6

@@ -1,0 +1,211 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571217445*java2.Bì
+N
+Iparser/src/test/java/com/microsoft/gctoolkit/parser/CommonTestHelper.java2
+	
+type3
+	
+MAIN4
+
+package6
+#
+com.microsoft.gctoolkit.parser7
+4
+/com.microsoft.gctoolkit.parser.CommonTestHelper9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(6:1)-(16:2)14
+
+simple-name15
+
+CommonTestHelper16
+?
+9com.microsoft.gctoolkit.parser.CommonTestHelper#<init>()V18
+
+method19
+
+private20
+
+(7:5)-(8:6)21
+
+calls22
+d
+^com.microsoft.gctoolkit.parser.CommonTestHelper#captureTest(LGCParseRule;[Ljava/lang/String;)I24
+
+(10:5)-(15:6)25
+
+captureTest26
+)
+#Recovered#typeBindingLGCParseRule;028
+
+unknown29
+
+	has param30
+
+java.lang.String32
+
+is type33
+
+
+uses34
+
+java.util.stream.Stream36
+
+returns37
+
+
+references38
+Y
+Sjava.util.stream.Stream#map(Ljava/util/function/Function;)Ljava/util/stream/Stream;40
+
+java.util.Arrays42
+K
+Ejava.util.Arrays#stream([Ljava/lang/Object;)Ljava/util/stream/Stream;44
+
+java.util.Objects46J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jó
+M
+17G
+171819 *
+1 (28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+16
+
+45
+454629
+
+41
+414229
+
+35
+353629
+M
+23G
+232419 *
+1
+ 
+("28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+26
+
+27
+272829
+
+43
+434419
+G
+8B
+8910 *
+1 ($:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+31
+313229
+
+39
+394019r”
+
+17822*
+1 (
+
+232730*
+1
+# 
+(.
+
+233130*
+1
+5 
+(=
+
+232733*
+1
+/ 
+(3
+
+232734*
+1
+# 
+(.
+
+233133*
+1
+> 
+(C
+
+233134*
+1
+5 
+(;
+
+233537*
+1 (
+
+233538*
+1 (
+
+233922*
+1 (
+
+233537*
+1 (#
+
+234138*
+1 (#
+
+234322*
+1 (#
+
+234134*
+1 (
+
+234534*
+1 ( 

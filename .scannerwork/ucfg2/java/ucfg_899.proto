@@ -1,0 +1,25 @@
+
+>com.microsoft.gctoolkit.event.g1gc.G1FullGC#%field_initializerL
+Bapi/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1FullGC.java ("1*Ý
+1
+__unknown_file (b`
+? (R,
+%0&java.util.concurrent.ConcurrentHashMap"&java.util.concurrent.ConcurrentHashMap‘
+Ž
+; (T
+%1"0java.util.concurrent.ConcurrentHashMap#<init>()V*J
+
+__unknown_file (.
+,
+%0&java.util.concurrent.ConcurrentHashMap¦
+£
+ (UE-
++com.microsoft.gctoolkit.event.g1gc.G1FullGC"
+internalPhaseTimes"__id*J
+
+__unknown_file (.
+,
+%0&java.util.concurrent.ConcurrentHashMap"
+ $(
+implicit returnB/-
++com.microsoft.gctoolkit.event.g1gc.G1FullGC

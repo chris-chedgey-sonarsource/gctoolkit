@@ -1,0 +1,46 @@
+
+Acom.microsoft.gctoolkit.aggregator.Aggregation#%field_initializerO
+Eapi/src/main/java/com/microsoft/gctoolkit/aggregator/Aggregation.java[ [(!"1*˘
+1
+__unknown_file (~
+|
+] ](2F0
+.com.microsoft.gctoolkit.aggregator.Aggregation"
+timeOfFirstEvent"__id*"
+
+__unknown_file (
+""
+}
+^ ^(GG0
+.com.microsoft.gctoolkit.aggregator.Aggregation"
+timeOfTermination"__id*"
+
+__unknown_file (
+""ùö
+_E _(^I
+%0Ccom.microsoft.gctoolkit.online.statistics.WelfordVarianceCalculator"Ccom.microsoft.gctoolkit.online.statistics.WelfordVarianceCalculatorÀ
+»
+_A _(`
+%1"Mcom.microsoft.gctoolkit.online.statistics.WelfordVarianceCalculator#<init>()V*g
+
+__unknown_file (K
+I
+%0Ccom.microsoft.gctoolkit.online.statistics.WelfordVarianceCalculator∆
+√
+_ _(aH0
+.com.microsoft.gctoolkit.aggregator.Aggregation"
+varianceCalculator"__id*g
+
+__unknown_file (K
+I
+%0Ccom.microsoft.gctoolkit.online.statistics.WelfordVarianceCalculatorÅ
+
+` `(5I0
+.com.microsoft.gctoolkit.aggregator.Aggregation"
+timeOfLastSeenEvent"__id*"
+
+__unknown_file (
+"""
+[ ﬂ(
+implicit returnB20
+.com.microsoft.gctoolkit.aggregator.Aggregation

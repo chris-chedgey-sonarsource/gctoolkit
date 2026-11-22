@@ -1,0 +1,35 @@
+
+Wcom.microsoft.gctoolkit.parser.G1GCForwardReference#setHumongousSizeAfterCollection(J)ZY
+Mparser/src/main/java/com/microsoft/gctoolkit/parser/G1GCForwardReference.java’ ’(+"1*’
+1
+“ “('C
+A
+
+“( “(G	
+%0int"__id*"
+
+__unknown_file (
+""œ
+™
+
+“ “(O
+%1boolean"Qcom.microsoft.gctoolkit.parser.G1GCForwardReference#setMemoryPoolMeasurement(IJ)Z*S
+
+__unknown_file (75
+3com.microsoft.gctoolkit.parser.G1GCForwardReference*'
+
+__unknown_file (
+	
+%0int*+
+
+__unknown_file (
+
+valuelong"
+
+“ “(P
+
+%1boolean:
+
+’, ’(6
+valuelongB75
+3com.microsoft.gctoolkit.parser.G1GCForwardReferenceX

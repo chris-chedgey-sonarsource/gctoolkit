@@ -1,0 +1,23 @@
+
+Fcom.microsoft.gctoolkit.event.g1gc.G1Trap#toString()Ljava/lang/String;J
+@api/src/main/java/com/microsoft/gctoolkit/event/g1gc/G1Trap.java3 3("1*œ
+14 4(w
+u
+4 4(,
+%0java.lang.String"-java.lang.Object#toString()Ljava/lang/String;*"
+
+__unknown_file (
+""n
+l
+4 4(,
+%1java.lang.String"__concat*
+4 4(
+
+GCTrap: *$
+4 4(,
+
+%0java.lang.String"$
+4 4(-
+
+%1java.lang.StringB-+
+)com.microsoft.gctoolkit.event.g1gc.G1TrapH

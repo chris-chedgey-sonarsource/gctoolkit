@@ -1,0 +1,338 @@
+
+1.0gctoolkit-structure-probeJavaFrontend"1789571218334*java2.B¼
+[
+Vparser/src/main/java/com/microsoft/gctoolkit/parser/jvm/GarbageCollectorAlgorithm.java2
+	
+type3
+	
+MAIN4
+
+package6
+'
+"com.microsoft.gctoolkit.parser.jvm7
+A
+<com.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm9
+
+
+enum10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(26:2)14
+
+simple-name15
+
+GarbageCollectorAlgorithm16
+‹
+„com.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm#values()[Lcom/microsoft/gctoolkit/parser/jvm/GarbageCollectorAlgorithm;18
+
+method19
+
+values20
+
+–com.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm#valueOf(Ljava/lang/String;)Lcom/microsoft/gctoolkit/parser/jvm/GarbageCollectorAlgorithm;22
+
+valueOf23
+I
+Ccom.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm.DEFNEW25
+
+field26
+
+(7:5)-(7:12)27
+
+DEFNEW28
+
+calls29
+I
+Ccom.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm.PARNEW31
+
+(9:5)-(9:12)32
+
+PARNEW33
+F
+@com.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm.CMS35
+
+(11:5)-(11:9)36
+	
+CMS37
+G
+Acom.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm.ICMS39
+
+(13:5)-(13:10)40
+
+
+ICMS41
+M
+Gcom.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm.PARALLELGC43
+
+(15:5)-(15:16)44
+
+
+PARALLELGC45
+P
+Jcom.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm.PARALLELOLDGC47
+
+(17:5)-(17:19)48
+
+PARALLELOLDGC49
+I
+Ccom.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm.SERIAL51
+
+(19:5)-(19:12)52
+
+SERIAL53
+G
+Acom.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm.G1GC55
+
+(21:5)-(21:10)56
+
+
+G1GC57
+F
+@com.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm.ZGC59
+
+(23:5)-(23:9)60
+	
+ZGC61
+M
+Gcom.microsoft.gctoolkit.parser.jvm.GarbageCollectorAlgorithm.SHENANDOAH63
+
+(25:5)-(25:15)64
+
+
+SHENANDOAH65J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jí
+A
+38;
+383926 *
+1 (	28:5B
+
+
+13
+40
+
+
+15
+41
+A
+34;
+343526 *
+1 (28:5B
+
+
+13
+36
+
+
+15
+37
+A
+42;
+424326 *
+1 (28:5B
+
+
+13
+44
+
+
+15
+45
+A
+46;
+464726 *
+1 (28:5B
+
+
+13
+48
+
+
+15
+49
+G
+8B
+8910 *
+1 (&:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+A
+50;
+505126 *
+1 (28:5B
+
+
+13
+52
+
+
+15
+53
+A
+24;
+242526 *
+1 (28:5B
+
+
+13
+27
+
+
+15
+28
+A
+17;
+171819 *
+1 (&28:5B
+
+
+13
+14
+
+
+15
+20
+A
+21;
+212219 *
+1 (&28:5B
+
+
+13
+14
+
+
+15
+23
+A
+58;
+585926 *
+1 (28:5B
+
+
+13
+60
+
+
+15
+61
+A
+54;
+545526 *
+1 (	28:5B
+
+
+13
+56
+
+
+15
+57
+A
+62;
+626326 *
+1 (28:5B
+
+
+13
+64
+
+
+15
+65
+A
+30;
+303126 *
+1	 	(28:5B
+
+
+13
+32
+
+
+15
+33rˆ
+
+24829*
+1 (
+
+24829*
+1 (
+
+30829*
+1	 	(
+
+30829*
+1	 	(
+
+34829*
+1 (
+
+34829*
+1 (
+
+38829*
+1 (	
+
+38829*
+1 (	
+
+42829*
+1 (
+
+42829*
+1 (
+
+46829*
+1 (
+
+46829*
+1 (
+
+50829*
+1 (
+
+50829*
+1 (
+
+54829*
+1 (	
+
+54829*
+1 (	
+
+58829*
+1 (
+
+58829*
+1 (
+
+62829*
+1 (
+
+62829*
+1 (

@@ -1,0 +1,18 @@
+
+lcom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent#getSymbolAndStringTableProcessingTime()Df
+Zapi/src/main/java/com/microsoft/gctoolkit/event/generational/GenerationalGCPauseEvent.java‹ ‹(7"1*á
+1
+Œ Œ(±
+®
+
+Œ Œ(6
+%0double"__id*‹
+
+__unknown_file (o*mE
+Ccom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEvent"$
+"symbolAndStringTableProcessingTime"
+
+Œ Œ(7
+
+%0doubleBGE
+Ccom.microsoft.gctoolkit.event.generational.GenerationalGCPauseEventHX

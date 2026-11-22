@@ -1,0 +1,60 @@
+
+3com.microsoft.gctoolkit.jvm.Diary#isGenerational()ZD
+8api/src/main/java/com/microsoft/gctoolkit/jvm/Diary.java» »(!"7*`
+2
+¼% ¼(MH
+F
+
+¼% ¼(M
+%4boolean"__not*"
+
+__unknown_file (
+""*
+1*½
+3
+¼> ¼(J¤¡
+
+¼> ¼(L
+%3boolean"1com.microsoft.gctoolkit.jvm.Diary#isShenandoah()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isShenandoah()*
+2*´
+5
+¼3 ¼(8–“
+
+¼3 ¼(:
+%2boolean"*com.microsoft.gctoolkit.jvm.Diary#isZGC()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isZGC()*
+
+2
+3*Á
+6
+¼' ¼(-˜•
+
+¼' ¼(/
+%1boolean"+com.microsoft.gctoolkit.jvm.Diary#isG1GC()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isG1GC()*
+2
+3
+5*Î
+7
+¼ ¼(¬©
+
+¼ ¼(!
+%0boolean"5com.microsoft.gctoolkit.jvm.Diary#isCollectorKnown()Z*A
+
+__unknown_file (%#
+!com.microsoft.gctoolkit.jvm.Diary2isCollectorKnown()*
+1
+6*%
+1
+¼ ¼(N"
+
+¼ ¼(N
+""B%#
+!com.microsoft.gctoolkit.jvm.DiaryHX

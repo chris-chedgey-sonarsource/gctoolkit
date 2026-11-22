@@ -1,0 +1,109 @@
+
+rcom.microsoft.gctoolkit.parser.UnifiedGenerationalParser#ignoreFrequentlySeenButUnwantedLines(Ljava/lang/String;)Z^
+Rparser/src/main/java/com/microsoft/gctoolkit/parser/UnifiedGenerationalParser.javaş ş(8"10*#
+2
+ƒ- ƒ(1"
+
+ƒ& ƒ(22*û
+3
+ƒ ƒ(ÙÖ
+
+ƒ ƒ($
+%4boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*'
+
+__unknown_file (	
+workers2"contains(Ljava/lang/CharSequence;)*
+1
+2*#
+4
+‚. ‚(2"
+
+‚' ‚(32*ø
+5
+‚ ‚(ÖÓ
+
+‚ ‚(%
+%3boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*$
+
+__unknown_file (
+used2"contains(Ljava/lang/CharSequence;)*
+3
+4*ø
+6
+ (ÖÓ
+
+ (!
+%2boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*$
+
+__unknown_file (
+exit2"contains(Ljava/lang/CharSequence;)*
+3
+5*#
+7
+€6 €(:"
+
+€/ €(;2*„
+8
+€ €(âß
+
+€ €(-
+%1boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*0
+
+__unknown_file (
+Application time2"contains(Ljava/lang/CharSequence;)*
+6
+7*#
+9
+ÿ9 ÿ(="
+
+ÿ2 ÿ(>2*ˆ
+10
+ÿ ÿ(åâ
+
+ÿ ÿ(0
+%0boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*3
+
+__unknown_file (
+application threads2"contains(Ljava/lang/CharSequence;)*
+8
+9*
+1
+„ „(ŞÛ
+
+„ „(,
+%5boolean"4java.lang.String#contains(Ljava/lang/CharSequence;)Z*6
+
+__unknown_file (
+
+linejava.lang.String*,
+
+__unknown_file (
+Heap address2"contains(Ljava/lang/CharSequence;)"
+
+„ „(-
+
+%5boolean:&
+
+ş9 ş(D
+linejava.lang.StringB<:
+8com.microsoft.gctoolkit.parser.UnifiedGenerationalParserX

@@ -1,0 +1,50 @@
+
+:com.microsoft.gctoolkit.event.GCEvent#withinThreshold(DD)ZF
+<api/src/main/java/com/microsoft/gctoolkit/event/GCEvent.java` `(#"1*ç
+1a a("D
+B
+a a("
+%0double"__id*"
+
+__unknown_file (
+""p
+n
+a. a(3
+%1double"__calculate*
+a0 a(1
+-*
+a. a(/
+
+xdouble*
+a2 a(3
+
+ydouble
+Œ
+a% a(4
+%2double"java.lang.Math#abs(D)D*.
+
+__unknown_file ("
+java.lang.Math**
+
+__unknown_file (
+
+%1doubleq
+o
+a a(4
+%3boolean"	__compare*
+a# a($
+>*
+a a("
+
+%0double*
+a% a(4
+
+%2double"
+a a(5
+
+%3boolean:
+`$ `(3
+xdouble:
+`4 `(B
+ydoubleB)'
+%com.microsoft.gctoolkit.event.GCEventX
